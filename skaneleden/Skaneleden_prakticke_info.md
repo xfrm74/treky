@@ -25,7 +25,7 @@ Stav k 29. 12. 2026. Cesta s kolií a tarpem z Prahy.
 | Beddinge strandhed | SL7 | zakázáno |
 | Falsterbo (několik rezervací), Nabben, Nyhamnsläge | SL5 | zakázáno |
 
-Na SL2 jsem neprošel všechny rezervace. Výjimky zjistíš na lansstyrelsen.se/skane.
+Rezervace na SL2 jsou v souboru `Skaneleden_SL2.md`. Výjimky zjistíš na lansstyrelsen.se/skane.
 
 ## 2. Vaření a oheň
 
@@ -68,9 +68,19 @@ Na SL2 jsem neprošel všechny rezervace. Výjimky zjistíš na lansstyrelsen.se
 | C | autem do Rostocku, trajekt do Trelleborgu | alternativa, neověřeno |
 
 - Do Świnoujście je to podle mého odhadu zhruba 500 km a 6 hodin.
-- TT-Line: psí kajuty jsou omezené, psa nahlas při rezervaci.
-- Unity Line: pes zdarma, na noční plavbě je potřeba speciální kajuta.
-- Ceny s autem a jízdní řády si ověř u dopravce.
+
+### Pes na trajektu
+
+Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj.
+
+| Dopravce | Pes a kajuta | Cena |
+|---|---|---|
+| Unity Line | pes zdarma (max. 2), potřeba kajuta pro zvířata, i na denní plavbě; rezervace telefonem +48 455 455 040 | kajuta pro zvířata cca 232 PLN (2lůžková) nebo 282 PLN (4lůžková) za cestu; rok platnosti ceníku neuveden |
+| TT-Line | psa nahlásit předem, nesmí zůstat v autě, kajuta pro zvířata za příplatek | cenu pro osobní dopravu jsem nenašel |
+
+- **Volnou kajutu na konkrétní termín** jsem ověřit nemohl. Zjistíš ji v rezervaci nebo telefonem.
+- **Cenu lístku s autem pro rok 2027** jsem nenašel.
+- Zdroje: [Unity Line: ceník](https://www.unityline.eu/price-list), [Unity Line: zvířata](https://www.unityline.pl/oferty/oferty-indywidualne/zwierzak-na-pokladzie), [TT-Line: FAQ](https://www.ttline.com/en/faq/).
 
 ## 7. Parkování
 
@@ -79,8 +89,13 @@ Na SL2 jsem neprošel všechny rezervace. Výjimky zjistíš na lansstyrelsen.se
 | Trelleborg | Svenstorpsgatan 11 (Aimo) | 60 SEK/den, 240 SEK/7 dní, 500 SEK/30 dní |
 | Trelleborg | přístav (Aimo) | 600 SEK/7 dní |
 | Sölvesborg | dlouhodobé | zdarma do 14 dnů, někde s parkovacím kotoučem |
-| Ystad | parkovací domy a dlouhodobé | cenu ověř |
-| Vittsjö, Kristianstad | nedohledáno | |
+| Vittsjö | u nádraží, nejvýš 7 dní v kuse | poplatek neuveden |
+| Kristianstad | Norra Kasern, Norra Kaserngatan 1, do 14 dnů | 30 SEK/den |
+| Ystad | obecní dlouhodobá parkoviště, do 30 dnů | 5 SEK/h, 20 SEK/den |
+
+**Pozor: limit 7 dní ve Vittsjö je kratší než 10–12 dní chůze.** Pro plán „auto v Trelleborgu, vlakem na start“ to nevadí.
+
+Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj. Zdroje: [Hässleholm](https://www.hassleholm.se/trafik-och-gator/parkering/centrala-parkeringsplatser), [Kristianstad](https://www.kristianstad.se/trafikochresor/trafikochgator/parkering.1048.html), [Ystad](https://ystad.se/samhallsutveckling-och-trafik/trafik-gator-och-torg/parkera-i-ystad/avgift-for-parkering).
 
 V Trelleborgu mimo placené zóny platí často limit 24 hodin, čti značky.
 
@@ -93,7 +108,8 @@ V Trelleborgu mimo placené zóny platí často limit 24 hodin, čti značky.
 | SL6 + SL3 (cca 251 km) | nutné dořešit | start v Simontorpu neověřen |
 
 - Spoje: skanetrafiken.se nebo aplikace.
-- **Pravidla Skånetrafiken pro psa se mi nepodařilo dohledat.** Ověř je před cestou (vyhrazené vozy, jízdenka).
+- **Pes ve vlaku a autobuse Skånetrafiken:** zdarma, nejvýš 2 zvířata na cestujícího, pokud neobtěžují ostatní. Na zemi, ne na sedadle, v místě vyhrazeném pro zvířata. Přes Öresundský most platí jiná pravidla.
+- Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj. Zdroje: [pravidla ve vozech](https://www.skanetrafiken.se/sa-reser-du-med-oss/sa-funkar-det-ombord/), [přepravní podmínky 02/2026](https://www.skanetrafiken.se/globalassets/dokumentbank/resevillkor/villkor/till-webben-villkor-vid-resa-i-skanetrafikens-biljettsystem-februari-2026.pdf).
 - Na 250 km počítej zhruba s 10–12 dny chůze při 20–25 km denně.
 
 ## Zdroje

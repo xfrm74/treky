@@ -13,12 +13,13 @@ Zhruba 250 km sólo po Skåneleden (jižní Švédsko), se psem (hladkosrstá ko
 ## Stav (29. 12. 2026)
 Seznamy etap SL1 až SL7 jsou porovnané se skaneleden.se. Detail u variant a neprošlých úseků není stejný jako u hlavních etap.
 
+Pravidla pro psa ve Skånetrafiken, parkování (Vittsjö, Kristianstad, Ystad), kajuty Unity Line a hlavní rezervace na SL2 jsou doplněné, ale jen z výsledků vyhledávání.
+
 ## Otevřené body
-- pravidla Skånetrafiken pro psa
-- cena trajektu a volná kajuta pro psa
-- zbývající rezervace na SL2
-- parkování Vittsjö, Kristianstad a cena v Ystadu
-- voda, přístřešky a zajímavosti u variant a neprošlých úseků
+- cena trajektu s autem pro 2027, cena psí kajuty u TT-Line, volná kajuta na konkrétní termín
+- Risen (rozpor ve zdrojích), Göingeåsen a Bjäret: pravidla stanování; zkontrolovat, zda seznam rezervací na SL2 je úplný
+- voda a přístřešky: SL6 10A, SL3 etapa 13, SL2 13A, 14, 15, 15A, 16; zajímavosti u variant
+- přečíst přímo zdrojové stránky (síť cloudové session je blokuje)
 
 ## Pravidla práce
 - Neověřené údaje označuj jako neověřené a u faktů uváděj zdroj.

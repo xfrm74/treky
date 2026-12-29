@@ -120,6 +120,23 @@ Seznam etap odpovídá skaneleden.se. Délky jsou z Wikipedie. Vodu, spaní a hi
 | 21 | Ängelsbäcksstrand – Båstad | 14 | červená |
 | 23 | Ängelholm – Utvälinge | 7,5 | zelená |
 
+## Přístřešky a voda u variant a dalších míst
+
+Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj.
+
+| Místo | Přístřešek | Voda |
+|---|---|---|
+| Grundsjön | ano, ohniště | ano |
+| Näsums bokskogar | ano, ohniště | neověřeno |
+| Östafors | ano („Split“) | pensionat Strömbacken |
+| Lärkesholm | ano, u jezera | neověřeno |
+| Grytåsa | ano | neověřeno |
+| Hålehall | ano | u sousední spolkové chaty |
+| Örlid | ano, ohniště | neověřeno |
+| Båstad | ano, ohniště | ano |
+
+Zdroje: [etapa 2](https://www.skaneleden.se/en/etapp/2-grundsjon-ostafors), [Grytåsa](https://www.skaneleden.se/en/plats/lagerplats-grytasa), [Lärkesholm](https://www.skaneleden.se/en/plats/lagerplats-larkesholm), [Hålehall](https://www.skaneleden.se/en/plats/lagerplats-halehall), [etapa 20](https://www.skaneleden.se/en/etapp/20-halehall-orlid), [etapa 21](https://www.skaneleden.se/en/etapp/21-angelsbacksstrand-bastad).
+
 ## Zdroje
 
 - [Skåneleden: SL1](https://skaneleden.se/en/delled/sl1-kust-till-kust)
