@@ -48,6 +48,14 @@ Neověřené: Verum (den 7) a Göingeåsen (den 10). Filtr s sebou.
 - so 22. 5.: vlak z Höör zpět k autu (spoj neověřen), pak na trajekt.
 - Sölvesborg: parkování zdarma do 14 dnů. Od 8. do 22. 5. je to na hraně, ověř přesná pravidla.
 
+## Spaní, hmyz a klíšťata
+
+- **Přístřešek:** celta Solognac 2,95 × 2,8 m (khaki), asi 0,5 kg podle Decathlonu; vodní sloupec ověřit na štítku. Záloha ke zvážení: stan Nemo Dagger OSMO 2P (asi 1,8 kg).
+- **K celtě:** kolíky, šňůry, podložka pod sebe i pro psa, lehká moskytiéra nebo síťka na hlavu, repelent.
+- **Komáři:** vrchol bývá až po slunovratu (komerční web krypfritt.se); v květnu je čekej spíš u vody, hlavně večer a ráno (odhad). Konkrétní údaje pro trasu nemám.
+- **Klíšťata:** každý večer prohlédnout sebe i psa; psovi přípravek od veterináře; očkování proti klíšťové encefalitidě řešit s lékařem už v zimě (více dávek).
+- **Před odjezdem:** zkušební noc pod celtou se psem.
+
 ## Háčky
 - Den 10 má 34,5 km. Když bude pes unavený, přespěte s tarpem dřív za Hässleholmem (allemansrätten, jedna noc).
 - Pro celou SL1 jeden turista odhadl asi polovinu po cestách a silnicích, včetně štěrkových.
