@@ -1,31 +1,29 @@
 # 1000miles Adventure
 
-Stav k 29. 12. 2026. Údaje jsou jen ze shrnutí výsledků vyhledávání, stránky se nepodařilo otevřít. Před registrací ověřit na https://www.1000miles.cz/en.
+Ověřeno 29. 12. 2026 na webu závodu (propozice, pravidla, registrace).
 
 ## O závodu
-- Český dálkový závod bez vnější podpory: pěšky (chůze, běh), na kole nebo na koloběžce. Elektrokola a motory jsou zakázané.
-- Klasická trasa má 1000 mil (asi 1600 km) přes Česko a Slovensko. Lze skončit i v polovině (500 mil).
-- Podle pravidel bez časového limitu. Nejlepší dojedou zhruba za týden, většina asi za 14 dní.
-- Trasa není značená, dostává se jako GPX. Po odbočení se vrací na stejné místo.
-- Cílená podpora je zakázaná. Alespoň jednou denně se posílá SMS se stavem.
-- Pěší a běžci mají podle webu jen povinné body a cestu mezi nimi si volí sami (ověřit v pravidlech).
+- Závod vlastní silou bez cílené podpory: horské kolo, tandem, koloběžka, chodec/běžec.
+- Bez časového limitu. Věk alespoň 18 let.
+- Chodci a běžci mají jen povinné body, cestu mezi nimi si volí sami. Cyklisté musí dodržet celou trasu.
+- Povinný tracker od pořadatele, denně SMS (ideálně 18.00 až 20.00).
+- Povinná výbava: kompas, píšťalka, nůž, zrcátko, šňůra, podpal, sirky nebo zapalovač, dezinfekce, pepřový sprej, čelovka, spacák, izotermická fólie, GPS, telefon, USB-C kabel.
+- Zákaz táboření v NP, CHKO, NPR (mimo vyhrazená místa) a v lese.
+- Ve slovenských horách se nesmí pohybovat ani bivakovat od hodiny před setměním do hodiny po rozednění.
 
-## Ročník 2027 (17.)
-- Po šesti letech znovu okruh kolem Česka.
-- Vzdálenosti 500, 1000 a nově 1500 mil.
-- Severní a jižní varianta, mají se potkávat.
-- Registrace od **1. 1. 2027 00:00 SEČ**, rozhoduje pořadí přihlášek. Dřívější účastníci a dobrovolníci mají přednost.
-- Startovné 11 000 Kč (450 EUR).
-- 150 míst na severní a 150 na jižní trasu (jiné shrnutí uvádí limit 150 celkem).
+## Ročník 2027
+- Start **4. 7. 2027 v 15:00, Hranice u Aše**. Okruh kolem Česka, severní a jižní varianta.
+- 500 mil: cíl Františkov (sever) nebo Jevišovka (jih).
+- 1150 a 1500 mil: cíl Bramborárna Třebeň.
+- Registrace od **1. 1. 2027 00:00**, rozhoduje pořadí. Trasu nelze po přihlášení změnit.
+- Startovné 11 000 Kč (460 EUR). Registrace platí až po zaplacení.
+- Kapacita 170 sever + 170 jih, pro online registraci zbývá 100 a 120 míst.
+- Přesná trasa (GPX) přijde nejpozději týden před startem.
 
-## Neověřeno
-- Termín a místo startu: jeden portál uvádí 27. 6. 2027 v Karlových Varech, sám jako nepotvrzené.
-- Start a cíl okruhu: pravidlo pro liché roky (start na západě Česka, cíl na východě Slovenska) s okruhem kolem Česka nesedí.
-- Přesná trasa a délka 1500 mil.
-- Pes na trati, povinná výbava, pravidla pro noc.
+## Pes
+Web psy nezmiňuje, ani povolení, ani zákaz. Nutné ověřit u pořadatele: asistent@1000miles.cz, +420 731 547 860.
 
 ## Odkazy
-- Registrace: https://www.1000miles.cz/en/registration-2027
-- Pravidla: https://www.1000miles.cz/en/rules
-- Trasa: https://www.1000miles.cz/en/route
-- Závod: https://www.1000miles.cz/en/race
+- https://www.1000miles.cz/propozice
+- https://www.1000miles.cz/pravidla
+- https://www.1000miles.cz/registrace-aktualni
