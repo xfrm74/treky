@@ -81,6 +81,8 @@ Stav k 29. 12. 2026. Podmínky Unity Line pro zvíře jsem četl na webu dopravc
 - **Volnou kajutu na konkrétní termín** jsem ověřit nemohl. Zjistíš ji v rezervaci nebo telefonem.
 - **Cenu lístku s autem na jaro, léto a podzim 2027** jsem nenašel.
 
+**Pes v autě během plavby nesmí zůstat, ani v přepravním boxu.** Na autopalubu se během plavby nesmí. Zdroje: [TT-Line: FAQ](https://www.ttline.com/en/faq/) (z vyhledávání), [Unity Line: blog z roku 2020](https://www.unityline.pl/blog/promem-z-psem-do-szwecji-jak-zorganizowac-podroz-ze-zwierzakiem).
+
 **Lze být na palubě bez kajuty?**
 - Unity Line: počítej, že ne. Anglická stránka i polský úvod uvádějí výjimku pro denní plavby jen do 22. 8. 2026. Polské podmínky níže na téže stránce ale denní plavbu bez kajuty stále zmiňují. Ověř telefonem.
 - TT-Line: neověřeno. Zdroje si odporují.
