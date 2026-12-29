@@ -15,7 +15,7 @@ Květen 2027 (volný celý měsíc), v červnu už ne. Návrh: odjezd 7. 5., tre
 - `Skaneleden_SL1.md` až `Skaneleden_SL7.md`: jednotlivé větve
 - `Skaneleden_SL4_az_SL7_highlights.md`: zajímavosti SL4 až SL7
 - `Skaneleden_plan_E.md`: vybraná varianta po dnech (hodně zeleně, Åstorp – Trelleborg)
-- `Skaneleden_plan_F.md`: méně osídlená varianta po dnech (Sölvesborg – Höör); zatím nevybráno mezi E a F
+- `Skaneleden_plan_F.md`: **vybraná varianta** po dnech (Sölvesborg – Höör), mapa https://mapy.com/s/daruvuluze
 - `Skaneleden_prehled.md`: srovnání větví a tras na 250 km
 - `Skaneleden_prakticke_info.md`: spaní, vaření, zásoby, pes, cesta, parkování, návrat
 
