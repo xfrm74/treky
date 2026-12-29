@@ -1,0 +1,109 @@
+# Skåneleden: spaní, vaření, zásoby, cesta
+
+Stav k 29. 12. 2026. Cesta s kolií a tarpem z Prahy.
+
+## 1. Spaní: stan a tarp
+
+| Kde | Pravidlo |
+|---|---|
+| Volná krajina | allemansrätten, obecně 1–2 noci, ne u domů, na polích a pastvinách |
+| Přístřešky na trase | obvykle jeden na místě, 6–8 lidí, bez rezervace |
+| Rezervace | každá má vlastní pravidla, čti ceduli |
+| Národní parky | jen vyhrazená místa, pes na vodítku |
+
+**Tarp:** úřad v Hallandu vykládá zákaz stanování tak, že platí i pro tarp a přístřešek. Výjimky jsou tam, kde to pravidla výslovně dovolují.
+
+| Místo | Větev | Stan / tarp |
+|---|---|---|
+| Söderåsen NP | SL3 | jen Liagården a Dahlbergs, nic nevázat na stromy |
+| Stenshuvud NP | SL4 | jen vyhrazená místa |
+| Häckeberga, rezervace | SL2 | kempování zakázáno, přespat v přístřešku lze |
+| Häckeberga, širší chráněné území | SL2 | jedna noc ve stanu; déle jen se souhlasem vlastníka |
+| Ekastiga | Höör | jen vyhrazené místo |
+| Haväng–Vitemölla, Hagestad, Sandhammaren | SL4 | zakázáno |
+| Äspet, Gropahålet | SL6 | zakázáno |
+| Beddinge strandhed | SL7 | zakázáno |
+| Falsterbo (několik rezervací), Nabben, Nyhamnsläge | SL5 | zakázáno |
+
+Na SL2 jsem neprošel všechny rezervace. Výjimky zjistíš na lansstyrelsen.se/skane.
+
+## 2. Vaření a oheň
+
+- **Plynový nebo lihový vařič** je nejjistější.
+- Při „eldningsförbud“ se nesmí pálit dřevo a uhlí mimo pevná ohniště. Vařič na plyn nebo líh bývá dovolený.
+- Při „skärpt eldningsförbud“ se pravidla zpřísňují. V roce 2018 platil ve Skåne úplný zákaz včetně vařičů. Před cestou i během ní sleduj aktuální vyhlášení.
+- Některé rezervace povolují jen vařič, Stenshuvud jen na vyhrazených místech.
+- Jednorázové grily nepoužívej.
+- Kartuše: prodávají je outdoorové obchody. Konkrétní prodejny na trase jsem neověřil, start s vlastní zásobou.
+- Líh se ve Švédsku prodává jako **T-sprit** nebo T-röd.
+- Plyn na trajektu: ověř podmínky dopravce.
+
+## 3. Sušená jídla a lidské zásoby
+
+- **Vezmi sušená jídla na celou cestu z Česka.** Je to nejjistější.
+- Ve Švédsku je běžná značka Real Turmat, orientačně 110–130 SEK za porci.
+- Outdoorové řetězce: Naturkompaniet, Outnorth (e-shop). Pobočky na trase jsem neověřil.
+- Průběžně dokupuj v ICA, Coop a Willys.
+- Na SL2 leží přímo na trase Hässleholm (km 42) a Höör (km 94,5).
+
+## 4. Granule pro psa
+
+- **Vezmi vlastní granule, na které je zvyklý.**
+- Dokoupení: supermarkety, Granngården (řetězec se zvířecím zbožím, přes 100 prodejen ve Švédsku), Dogman v Helsingborgu a Malmö.
+- Stejnou značku z Česka tam seženeš jen s trochou štěstí.
+- Možnost: poslat nebo ukrýt druhý balík v autě podél trasy, na SL2 například u Hässleholmu.
+
+## 5. Pes: vstup do Švédska
+
+- EU pas, čip, platné očkování proti vzteklině.
+- **Před překročením hranice psa nahlas švédské celní správě** online (tullverket.se). Po nahlášení projdeš zeleným pruhem.
+- Ověř aktuální pravidla na jordbruksverket.se. Od 22. 4. 2026 platí změny.
+
+## 6. Cesta z Prahy
+
+| Varianta | Trasa | Poznámka |
+|---|---|---|
+| A | autem do Świnoujście, trajekt do Trelleborgu | TT-Line cca 6 h |
+| B | autem do Świnoujście, trajekt do Ystadu | noční plavby |
+| C | autem do Rostocku, trajekt do Trelleborgu | alternativa, neověřeno |
+
+- Do Świnoujście je to podle mého odhadu zhruba 500 km a 6 hodin.
+- TT-Line: psí kajuty jsou omezené, psa nahlas při rezervaci.
+- Unity Line: pes zdarma, na noční plavbě je potřeba speciální kajuta.
+- Ceny s autem a jízdní řády si ověř u dopravce.
+
+## 7. Parkování
+
+| Místo | Parkoviště | Cena |
+|---|---|---|
+| Trelleborg | Svenstorpsgatan 11 (Aimo) | 60 SEK/den, 240 SEK/7 dní, 500 SEK/30 dní |
+| Trelleborg | přístav (Aimo) | 600 SEK/7 dní |
+| Sölvesborg | dlouhodobé | zdarma do 14 dnů, někde s parkovacím kotoučem |
+| Ystad | parkovací domy a dlouhodobé | cenu ověř |
+| Vittsjö, Kristianstad | nedohledáno | |
+
+V Trelleborgu mimo placené zóny platí často limit 24 hodin, čti značky.
+
+## 8. Návrat k autu
+
+| Trasa | Auto | Návrat |
+|---|---|---|
+| SL2: Vittsjö → Trelleborg (cca 244 km) | Trelleborg | nejdřív vlakem na start, pak pěšky k autu |
+| SL1: Sölvesborg → Torekov (cca 249 km) | Sölvesborg | bus do Båstadu a vlaky |
+| SL6 + SL3 (cca 251 km) | nutné dořešit | start v Simontorpu neověřen |
+
+- Spoje: skanetrafiken.se nebo aplikace.
+- **Pravidla Skånetrafiken pro psa se mi nepodařilo dohledat.** Ověř je před cestou (vyhrazené vozy, jízdenka).
+- Na 250 km počítej zhruba s 10–12 dny chůze při 20–25 km denně.
+
+## Zdroje
+
+- [Tullverket: pes a kočka](https://www.tullverket.se/en/private/travelling/travellingwithanimals/travellingwithdogsorcats.4.311bf4f016e69d6ea0d93c.html)
+- [Jordbruksverket](https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets/travel-guide-for-dogs-and-cats)
+- [Unity Line: zvířata](https://www.unityline.eu/offer/pets-on-board)
+- [Trajekty Świnoujście – Trelleborg](https://www.ferryhopper.com/en/ferry-routes/direct/trelleborg-swinoujscie)
+- [Aimo: Trelleborg](https://aimopark.se/en/cities/trelleborg/svenstorpsgatan-11)
+- [Sölvesborg: parkování](https://www.visitblekinge.se/en/parking-solvesborg)
+- [Eldningsförbud Skåne](https://www.lansstyrelsen.se/skane/samhalle/sakerhet-och-beredskap/brandrisk-och-eldningsforbud.html)
+- [Häckeberga](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/lund/hackeberga.html)
+- [Halland: pravidla rezervací](https://www.lansstyrelsen.se/halland/natur-och-landsbygd/skyddad-natur/vanliga-fragor-och-svar-om-naturreservaten.html)
