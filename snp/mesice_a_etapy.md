@@ -1,6 +1,6 @@
 # SNP: měsíce a etapy
 
-Stav k 29. 12. 2026. Se psem a tarpem.
+Stav k 29. 12. 2026. Se psem a tarpem. Spaní po etapách: [spani_po_etapach.md](spani_po_etapach.md).
 
 ## Doporučení
 
@@ -66,7 +66,7 @@ Mezi prameny se dá často doplnit v hospodě nebo chatě. Se všemi možnostmi 
 | Déšť a vítr na hřebeni | slabší | lepší |
 | Klíšťata a hmyz | jen s moskytiérou | chráněný |
 | Pes | víc místa, ale vidí ven a může vyběhnout | uvnitř klid |
-| Legalita | stejná: ve 3.–5. stupni ochrany zakázáno obojí | stejná |
+| Legalita | stejná: ve 3.–5. stupni ochrany zakázáno obojí mimo vyhrazená místa | stejná |
 
 **Doporučení:** v září tarp s moskytiérou a plachtou pod sebe, v květnu a v říjnu spíš lehký stan. Medvěda nezastaví ani jedno. V Nízkych Tatrách spi v útulnách.
 
@@ -80,7 +80,8 @@ Mezi prameny se dá často doplnit v hospodě nebo chatě. Se všemi možnostmi 
 | Lihový vařič | možná | vařič v 3.–5. stupni: zákon zakazuje oheň, výklad pro vařiče není jistý |
 | Filtr na vodu | ano | |
 | Vak a šňůra na jídlo | ano | jídlo a granule dál od spaní |
-| Píšťalka, rolnička | ano | na nepřehledných místech spíš hlas |
+| Píšťalka | ano | na nepřehledných místech spíš hlas |
+| Rolnička | není nutná | medvěda včas neupozorní ([NPS](https://www.nps.gov/articles/000/idkt_bears.htm)) |
 | Náhubek | ano | Nízke Tatry a doprava |
 | Lékárnička pro psa, kleštičky na klíšťata | ano | |
 | Offline mapy, powerbanka | ano | |
