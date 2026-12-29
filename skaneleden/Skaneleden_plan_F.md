@@ -43,6 +43,16 @@ Adresy jsou z vyhledávání, otevírací dobu ověř. Zdroje se u některých l
 
 Zbývá neověřený jen Verum (den 7). Filtr s sebou.
 
+## Nocleh v Hässleholmu se psem (18. 5.)
+
+Z vyhledávání 29. 12. 2026, kurz cca 2,18 Kč/SEK. Cenu pokoje neznám, podmínky ověř u ubytování.
+
+| Kde | Poplatek za psa | Poznámka |
+|---|---|---|
+| [Hotell Göingehof](https://www.goingehof.se/food/husdjur/), Frykholmsgatan 23 | cca 220 Kč (100 SEK) za pobyt | ve městě |
+| [Hotel Statt](https://hundresa.se/hundvanligt-hotell/hotel-statt-hassleholm/), Frykholmsgatan 13 | cca 650–870 Kč (300–400 SEK) | zdroje se liší |
+| [Tostarpsgårdens camping](https://www.tostarpscamping.com/en/camping-stugor), Finjasjön | neověřeno | stan u jezera; zda bere psy a jak daleko je od trasy, ověř |
+
 ## Cesta a auto
 - pá 7. – so 8. 5.: jízda do Świnoujście a noční trajekt, ve Švédsku přejezd do Sölvesborgu.
 - so 22. 5.: vlak z Höör zpět k autu (spoj neověřen), pak na trajekt.
