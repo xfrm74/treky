@@ -8,6 +8,7 @@ Zhruba 250 km sólo po Skåneleden (jižní Švédsko), se psem (hladkosrstá ko
 ## Soubory
 - `Skaneleden_SL1.md` až `Skaneleden_SL7.md`: jednotlivé větve
 - `Skaneleden_SL4_az_SL7_highlights.md`: zajímavosti SL4 až SL7
+- `Skaneleden_prehled.md`: srovnání větví a tras na 250 km
 - `Skaneleden_prakticke_info.md`: spaní, vaření, zásoby, pes, cesta, parkování, návrat
 
 ## Stav (29. 12. 2026)
@@ -22,5 +23,6 @@ Ověřeno přímo na zdrojích: pes ve Skånetrafiken, parkování (Vittsjö, Kr
 - úplný ceník Unity Line (on-line.unityline.pl) spojení z cloudu přerušuje; ttline.com vrací 403
 
 ## Pravidla práce
+- Náklady uváděj v Kč, u ceny v cizí měně uveď kurz.
 - Neověřené údaje označuj jako neověřené a u faktů uváděj zdroj.
 - Pravidla, ceny a jízdní řády před použitím znovu ověř.

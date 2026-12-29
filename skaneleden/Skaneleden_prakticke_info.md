@@ -41,7 +41,7 @@ Rezervace na SL2 jsou v souboru `Skaneleden_SL2.md`. Výjimky zjistíš na lanss
 ## 3. Sušená jídla a lidské zásoby
 
 - **Vezmi sušená jídla na celou cestu z Česka.** Je to nejjistější.
-- Ve Švédsku je běžná značka Real Turmat, orientačně 110–130 SEK za porci.
+- Ve Švédsku je běžná značka Real Turmat, orientačně 240–285 Kč za porci.
 - Outdoorové řetězce: Naturkompaniet, Outnorth (e-shop). Pobočky na trase jsem neověřil.
 - Průběžně dokupuj v ICA, Coop a Willys.
 - Na SL2 leží přímo na trase Hässleholm (km 42) a Höör (km 94,5).
@@ -75,11 +75,17 @@ Stav k 29. 12. 2026. Podmínky Unity Line pro zvíře jsem četl na webu dopravc
 
 | Dopravce | Pes a kajuta | Cena |
 |---|---|---|
-| Unity Line | pes zdarma (max. 2), potřeba kajuta pro zvířata, i na denní plavbě; rezervace telefonem +48 455 455 040 | kajuta pro zvířata cca 232 PLN (2lůžková) nebo 282 PLN (4lůžková) za cestu; rok platnosti ceníku neuveden |
+| Unity Line | pes zdarma (max. 2), potřeba kajuta pro zvířata, i na denní plavbě; rezervace telefonem +48 455 455 040 | kajuta pro zvířata cca 1 280 Kč (2lůžková, 232 PLN) nebo 1 560 Kč (4lůžková, 282 PLN) za cestu; rok platnosti ceníku neuveden |
 | TT-Line | psa nahlásit předem, nesmí zůstat v autě, kajuta pro zvířata za příplatek | cenu pro osobní dopravu jsem nenašel |
 
 - **Volnou kajutu na konkrétní termín** jsem ověřit nemohl. Zjistíš ji v rezervaci nebo telefonem.
 - **Cenu lístku s autem na jaro, léto a podzim 2027** jsem nenašel.
+
+**Lze být na palubě bez kajuty?**
+- Unity Line: počítej, že ne. Anglická stránka i polský úvod uvádějí výjimku pro denní plavby jen do 22. 8. 2026. Polské podmínky níže na téže stránce ale denní plavbu bez kajuty stále zmiňují. Ověř telefonem.
+- TT-Line: neověřeno. Zdroje si odporují.
+
+Přepočty: kurz cca 5,53 Kč/PLN a 2,18 Kč/SEK (ČNB kolem 22. 12. 2026, z vyhledávání).
 
 ### Cena s autem (jedna osoba)
 
@@ -87,9 +93,9 @@ Stav k 29. 12. 2026. Kajuta pro psa je navíc.
 
 | Nabídka | Jedna cesta | Obě cesty | Platnost | Zdroj |
 |---|---|---|---|---|
-| Unity Line „Hej Trelleborg“, Świnoujście – Trelleborg, lodě Jantar Unity, Mazovia, Epsilon | 299 PLN | 499 PLN | podmínky: plavby do 28. 2. 2027 (stránka uvádí i termín do 10. 12. 2026) | [web dopravce](https://www.unityline.pl/oferty/oferty-indywidualne/hej-trelleborg) |
-| Unity Line „W dzień taniej“, denní plavby do Ystadu nebo Trelleborgu | od 400 PLN | od 680 PLN | konec neuveden | [web dopravce](https://www.unityline.pl/oferty/oferty-indywidualne/w-dzien-taniej) |
-| Polferries a Unity Line (POLSCA), Świnoujście – Ystad, nízká sezóna | od 300 PLN | neuvedeno | do 31. 1. 2027; jen z vyhledávání | [Polferries](https://polferries.pl/promocje/polsca-jesien.html) |
+| Unity Line „Hej Trelleborg“, Świnoujście – Trelleborg, lodě Jantar Unity, Mazovia, Epsilon | 1 650 Kč (299 PLN) | 2 760 Kč (499 PLN) | podmínky: plavby do 28. 2. 2027 (stránka uvádí i termín do 10. 12. 2026) | [web dopravce](https://www.unityline.pl/oferty/oferty-indywidualne/hej-trelleborg) |
+| Unity Line „W dzień taniej“, denní plavby do Ystadu nebo Trelleborgu | od 2 210 Kč (400 PLN) | od 3 760 Kč (680 PLN) | konec neuveden | [web dopravce](https://www.unityline.pl/oferty/oferty-indywidualne/w-dzien-taniej) |
+| Polferries a Unity Line (POLSCA), Świnoujście – Ystad, nízká sezóna | od 1 660 Kč (300 PLN) | neuvedeno | do 31. 1. 2027; jen z vyhledávání | [Polferries](https://polferries.pl/promocje/polsca-jesien.html) |
 
 - Auto do výšky 2,5 m a délky 6 m.
 - Ceny „od“ se liší podle termínu. Na termín treku si je ověř v rezervaci.
@@ -100,12 +106,12 @@ Stav k 29. 12. 2026. Kajuta pro psa je navíc.
 
 | Místo | Parkoviště | Cena |
 |---|---|---|
-| Trelleborg | Svenstorpsgatan 11 (Aimo) | 60 SEK/den, 240 SEK/7 dní, 500 SEK/30 dní |
-| Trelleborg | přístav (Aimo) | 600 SEK/7 dní |
+| Trelleborg | Svenstorpsgatan 11 (Aimo) | 130 Kč/den, 520 Kč/7 dní, 1 090 Kč/30 dní |
+| Trelleborg | přístav (Aimo) | 1 310 Kč/7 dní |
 | Sölvesborg | dlouhodobé | zdarma do 14 dnů, někde s parkovacím kotoučem |
 | Vittsjö | u nádraží, nejvýš 7 dní v kuse | poplatek neuveden |
-| Kristianstad | Norra Kasern, Norra Kaserngatan 1, do 14 dnů | 30 SEK/den |
-| Ystad | obecní dlouhodobá parkoviště, do 30 dnů | 5 SEK/h, 20 SEK/den |
+| Kristianstad | Norra Kasern, Norra Kaserngatan 1, do 14 dnů | 65 Kč/den |
+| Ystad | obecní dlouhodobá parkoviště, do 30 dnů | 11 Kč/h, 44 Kč/den |
 
 **Pozor: limit 7 dní ve Vittsjö je kratší než 10–12 dní chůze.** Pro plán „auto v Trelleborgu, vlakem na start“ to nevadí.
 
