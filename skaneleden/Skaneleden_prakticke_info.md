@@ -79,7 +79,21 @@ Stav k 29. 12. 2026. Podmínky Unity Line pro zvíře jsem četl na webu dopravc
 | TT-Line | psa nahlásit předem, nesmí zůstat v autě, kajuta pro zvířata za příplatek | cenu pro osobní dopravu jsem nenašel |
 
 - **Volnou kajutu na konkrétní termín** jsem ověřit nemohl. Zjistíš ji v rezervaci nebo telefonem.
-- **Cenu lístku s autem pro rok 2027** jsem nenašel.
+- **Cenu lístku s autem na jaro, léto a podzim 2027** jsem nenašel.
+
+### Cena s autem (jedna osoba)
+
+Stav k 29. 12. 2026. Kajuta pro psa je navíc.
+
+| Nabídka | Jedna cesta | Obě cesty | Platnost | Zdroj |
+|---|---|---|---|---|
+| Unity Line „Hej Trelleborg“, Świnoujście – Trelleborg, lodě Jantar Unity, Mazovia, Epsilon | 299 PLN | 499 PLN | podmínky: plavby do 28. 2. 2027 (stránka uvádí i termín do 10. 12. 2026) | [web dopravce](https://www.unityline.pl/oferty/oferty-indywidualne/hej-trelleborg) |
+| Unity Line „W dzień taniej“, denní plavby do Ystadu nebo Trelleborgu | od 400 PLN | od 680 PLN | konec neuveden | [web dopravce](https://www.unityline.pl/oferty/oferty-indywidualne/w-dzien-taniej) |
+| Polferries a Unity Line (POLSCA), Świnoujście – Ystad, nízká sezóna | od 300 PLN | neuvedeno | do 31. 1. 2027; jen z vyhledávání | [Polferries](https://polferries.pl/promocje/polsca-jesien.html) |
+
+- Auto do výšky 2,5 m a délky 6 m.
+- Ceny „od“ se liší podle termínu. Na termín treku si je ověř v rezervaci.
+- TT-Line: cenu s autem jsem nenašel, web čtení odmítá.
 - Zdroje: [Unity Line: ceník](https://www.unityline.eu/price-list), [Unity Line: zvířata](https://www.unityline.pl/oferty/oferty-indywidualne/zwierzak-na-pokladzie), [TT-Line: FAQ](https://www.ttline.com/en/faq/).
 
 ## 7. Parkování
