@@ -31,7 +31,7 @@ Stav k 29. 12. 2026. Åstorp → Brösarp, **162 km, 16 úseků**. Pro tarp a ps
 
 Oficiální seznam má 16 úseků: kromě tabulky ještě krátkou odbočku k Onsvalakällan (1 km) a k autobusovému nádraží v Brösarpu (0,3 km).
 
-**Frostavallen-Ullstorp:** stanování je zakázané ([Länsstyrelsen](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hoor/frostavallen-ullstorp.html), z výsledků vyhledávání 29. 12. 2026).
+**Frostavallen-Ullstorp:** stanování je zakázané ([Länsstyrelsen](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hoor/frostavallen-ullstorp.html), ověřeno 29. 12. 2026).
 
 ## Zásobování
 

@@ -71,7 +71,7 @@ Rezervace na SL2 jsou v souboru `Skaneleden_SL2.md`. Výjimky zjistíš na lanss
 
 ### Pes na trajektu
 
-Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj.
+Stav k 29. 12. 2026. Podmínky Unity Line pro zvíře jsem četl na webu dopravce. Ceny kajut a TT-Line jsou jen z výsledků vyhledávání.
 
 | Dopravce | Pes a kajuta | Cena |
 |---|---|---|
@@ -95,7 +95,7 @@ Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepo
 
 **Pozor: limit 7 dní ve Vittsjö je kratší než 10–12 dní chůze.** Pro plán „auto v Trelleborgu, vlakem na start“ to nevadí.
 
-Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj. Zdroje: [Hässleholm](https://www.hassleholm.se/trafik-och-gator/parkering/centrala-parkeringsplatser), [Kristianstad](https://www.kristianstad.se/trafikochresor/trafikochgator/parkering.1048.html), [Ystad](https://ystad.se/samhallsutveckling-och-trafik/trafik-gator-och-torg/parkera-i-ystad/avgift-for-parkering).
+Parkování ve Vittsjö, Kristianstadu a Ystadu ověřeno 29. 12. 2026 na webech obcí. Zdroje: [Hässleholm](https://www.hassleholm.se/trafik-och-gator/parkering/centrala-parkeringsplatser), [Kristianstad](https://www.kristianstad.se/trafikochresor/trafikochgator/parkering.1048.html), [Ystad](https://ystad.se/samhallsutveckling-och-trafik/trafik-gator-och-torg/parkera-i-ystad/avgift-for-parkering).
 
 V Trelleborgu mimo placené zóny platí často limit 24 hodin, čti značky.
 
@@ -108,8 +108,9 @@ V Trelleborgu mimo placené zóny platí často limit 24 hodin, čti značky.
 | SL6 + SL3 (cca 251 km) | nutné dořešit | start v Simontorpu neověřen |
 
 - Spoje: skanetrafiken.se nebo aplikace.
-- **Pes ve vlaku a autobuse Skånetrafiken:** zdarma, nejvýš 2 zvířata na cestujícího, pokud neobtěžují ostatní. Na zemi, ne na sedadle, v místě vyhrazeném pro zvířata. Přes Öresundský most platí jiná pravidla.
-- Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj. Zdroje: [pravidla ve vozech](https://www.skanetrafiken.se/sa-reser-du-med-oss/sa-funkar-det-ombord/), [přepravní podmínky 02/2026](https://www.skanetrafiken.se/globalassets/dokumentbank/resevillkor/villkor/till-webben-villkor-vid-resa-i-skanetrafikens-biljettsystem-februari-2026.pdf).
+- **Pes ve vlaku a autobuse Skånetrafiken:** zdarma, nejvýš 2 zvířata na cestujícího, pokud neobtěžují ostatní. Na zemi, ne na sedadle, v místě vyhrazeném pro zvířata. Jede ve vyznačeném prostoru.
+- Přes Öresundský most: malý pes v přepravce zdarma, větší za dětskou jízdenku, nejvýš 1 pes.
+- Ověřeno 29. 12. 2026 v přepravních podmínkách (body 10.27–10.30). Zdroje: [pravidla ve vozech](https://www.skanetrafiken.se/sa-reser-du-med-oss/sa-funkar-det-ombord/), [přepravní podmínky 02/2026](https://www.skanetrafiken.se/globalassets/dokumentbank/resevillkor/villkor/till-webben-villkor-vid-resa-i-skanetrafikens-biljettsystem-februari-2026.pdf).
 - Na 250 km počítej zhruba s 10–12 dny chůze při 20–25 km denně.
 
 ## Zdroje

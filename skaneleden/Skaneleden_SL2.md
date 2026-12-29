@@ -73,38 +73,39 @@ Mezi Hässleholmem a Höörem je asi 52 km, mezi Höörem a Torupem asi 110 km, 
 
 ## Rezervace na SL2
 
-Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj. Seznam není nutně úplný.
+Ověřeno 29. 12. 2026 na stránkách Länsstyrelsen a obce Eslöv. Seznam není nutně úplný.
 
-| Území | Stan | Pes a oheň | Zdroj |
+| Území | Stan a přespání | Pes a oheň | Zdroj |
 |---|---|---|---|
-| Frostavallen-Ullstorp | zakázán | oheň jen na vyhrazených místech | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hoor/frostavallen-ullstorp.html) |
-| Bjäret (Frostavallen) | neověřeno | pes na vodítku | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hoor/bjaret.html) |
-| Fulltofta | zakázán | pes na vodítku | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/horby/fulltofta.html) |
-| Rövarekulan | zakázán | pes na vodítku 1. 3. – 30. 9., oheň jen na vyhrazených místech | [Eslöv](https://eslov.se/uppleva-gora/idrott-motion-och-friluftsliv/friluftsliv-och-motion/naturreservat-och-naturomraden/rovarekulan/) |
-| Klingavälsåns dalgång (u Krankesjön) | zakázán | části nepřístupné | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/lund-sjobo/klingavalsans-dalgang.html) |
-| Risen | **zdroje si odporují:** web povoluje 1 noc u ohnišť, starší cedule zakazuje | neověřeno | [web](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/lund/risen.html), [cedule](https://www.lansstyrelsen.se/download/18.2e0f9f621636c84402728548/1677594014219/skylt_Risen_NR.pdf) |
-| Häckeberga (rezervace) | zakázán | pes na vodítku, zákaz ohně | [cedule](https://www.lansstyrelsen.se/download/18.2e0f9f621636c8440272839f/1528360818394/skylt_H%C3%A4ckeberga_NR.pdf) |
+| Göingeåsen | zákaz stanu v předpisech není; přístřešek na místě | pes na vodítku; oheň jen na vyhrazeném místě nebo na vařiči | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hassleholm/goingeasen.html) |
+| Frostavallen-Ullstorp | stan zakázán | oheň jen na vyznačených místech | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hoor/frostavallen-ullstorp.html) |
+| Bjäret (Frostavallen) | zákaz stanu v předpisech není; přístřešek u Dagstorpssjön | pes na vodítku; vařič, jinak jen vyhrazené místo | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/hoor/bjaret.html) |
+| Fulltofta | Fulltofta gård: stan jen na vyhrazených místech; Fulltofta-Häggenäs: zakázán | pes na vodítku | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/horby/fulltofta.html) |
+| Rövarekulan | stan zakázán | pes na vodítku 1. 3. – 30. 9., oheň jen na vyhrazených místech | [Eslöv](https://eslov.se/uppleva-gora/idrott-motion-och-friluftsliv/friluftsliv-och-motion/naturreservat-och-naturomraden/rovarekulan/) |
+| Klingavälsåns dalgång (u Krankesjön) | stan zakázán | části nepřístupné | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/lund-sjobo/klingavalsans-dalgang.html) |
+| Risen | 1 noc ve stanu těsně u vyhrazených ohnišť | pes na vodítku; oheň jen na vyhrazeném místě | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/lund/risen.html) |
+| Häckeberga (rezervace) | kempovat se nesmí, přespat v přístřešku ano | pes na vodítku, oheň jen v ohništích | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/lund/hackeberga.html) |
 | Torups bokskog | stan a tarp nejvýš 2 dny | pes na vodítku | [LS](https://www.lansstyrelsen.se/skane/besoksmal/naturreservat/svedala/torups-bokskog.html) |
-| Göingeåsen | neověřeno | neověřeno | |
 
-Zda leží konkrétní přístřešek uvnitř rezervace, ověř na mapě.
+U Risenu web starší ceduli se zákazem stanu nepotvrzuje, na místě čti ceduli. Zda leží konkrétní přístřešek uvnitř rezervace, ověř na mapě.
 
 ## Přístřešky a voda
 
-Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj.
+Stav k 29. 12. 2026. „Web trasy“ znamená přečteno na skaneleden.se, „hledání“ jen z výsledků vyhledávání.
 
-| Místo | Přístřešek | Voda |
+| Místo | Stav | Zdroj |
 |---|---|---|
-| Vedema | ano, WC | kohoutek pod tábořištěm, 15. 4. – 15. 10. |
-| Lillsjödal | ano, WC, ohniště | neověřeno |
-| Rövarekulan | ano, ohniště | neověřeno (u parkoviště říčka Bråån) |
-| Höghult | neověřeno | **nepitná** |
-| Krankesjön, Skrylle, Väderkullen, Häckeberga, Glamberga (Sturup) | ano | podle obce Lund ano; Väderkullen duben–říjen |
-| Eksholmssjön | ano, hlášen jako poškozený | kohoutek severně od Yddingesjön, jen v létě |
-| Torup | u Friluftsgården | neověřeno |
-| Genarp IP | neověřeno | duben–říjen |
+| **Häckeberga** | **studna vyschlá (záznam 14. 9. 2026)** | web trasy |
+| **Höghult** | **voda nepitná** | web trasy |
+| Eksholmssjön | přístřešek poškozený; kohoutek severně od Yddingesjön jen v létě | web trasy |
+| Blentarp | pitná voda celoročně u sportovní haly, 700 m jižně | web trasy |
+| Göingeåsen | přístřešek, WC | web trasy |
+| Lillsjödal | přístřešek, WC | hledání |
+| Rövarekulan, Sturup, Väderkullen, Torup | přístřešek; voda neověřena | web trasy |
+| Vedema | dvě chaty na přespání; kohoutek 15. 4. – 15. 10. | web trasy, voda z hledání |
+| Krankesjön | stránka uvádí vodu celoročně, ale její souřadnice k místu nesedí, **neověřeno** | web trasy |
 
-Zdroje: [Vedema](https://www.skaneleden.se/en/plats/lagerplats-vedema), [Rövarekulan](https://www.skaneleden.se/en/plats/lagerplats-rovarekulan), [Höghult](https://www.skaneleden.se/en/etapp/11-rovarekulan-hoghult), [Eksholmssjön](https://www.skaneleden.se/en/plats/lagerplats-eksholmssjon), [Torup](https://www.skaneleden.se/en/plats/lagerplats-torup), [Väderkullen](https://www.skaneleden.se/en/plats/vaderkullen), [Genarp IP](https://www.skaneleden.se/en/plats/genarp-ip), [Lund](https://lund.se/uppleva-och-gora/idrott-motion-aktiviteter/motionsspar-och-vandringsleder).
+Zdroje: [Häckeberga](https://www.skaneleden.se/en/plats/lagerplats-hackeberga), [Höghult](https://www.skaneleden.se/en/plats/lagerplats-hoghult), [Eksholmssjön](https://www.skaneleden.se/en/plats/lagerplats-eksholmssjon), [Blentarp](https://www.skaneleden.se/en/plats/lagerplats-blentarp), [Göingeåsen](https://www.skaneleden.se/en/plats/lagerplats-goingeasen), [Vedema](https://www.skaneleden.se/en/plats/lagerplats-vedema), [Krankesjön](https://www.skaneleden.se/en/plats/lagerplats-krankesjon).
 
 ## Pes
 
@@ -153,7 +154,7 @@ Häckeberga (etapy 14–15A): v rezervaci se nesmí kempovat, přespat v příst
 
 ## Varianty: co se podařilo dohledat
 
-Doplněno 29. 12. 2026 z výsledků vyhledávání. Samotné stránky se mi nepodařilo otevřít, před cestou je zkontroluj.
+Z výsledků vyhledávání k 29. 12. 2026, stránky jsem nečetl.
 
 - **4A:** přístřešek s ohništěm, voda neověřena. U zámku Hovdala je voda, WC a kavárna.
 - **4B:** přístřešky Birk, Birka a Ronja (rezervace). Ve Skyrupu lze doplnit vodu u přístřešku vedle školy.
