@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3d2b">
+<title>Treky</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root { color-scheme: light dark; --bg:#fbfaf7; --fg:#1c1f1c; --line:#d8d5cc; --soft:#efede6; --link:#1b6b3f; }
+@media (prefers-color-scheme: dark) { :root { --bg:#131613; --fg:#e6e8e4; --line:#343a34; --soft:#1e231e; --link:#7fd3a0; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 system-ui, sans-serif; }
+header { position:sticky; top:0; display:flex; gap:8px; align-items:center; background:#1f3d2b; color:#fff;
+  padding:calc(8px + env(safe-area-inset-top)) 12px 8px; }
+header strong { flex:1; }
+button { font:inherit; border:1px solid #fff8; background:transparent; color:#fff; border-radius:8px; padding:6px 12px; min-height:40px; }
+button:disabled { opacity:.5; }
+#status { font-size:13px; padding:6px 12px; background:var(--soft); }
+main { max-width:760px; margin:0 auto; padding:12px 14px calc(32px + env(safe-area-inset-bottom)); overflow-wrap:break-word; }
+a { color:var(--link); }
+h1 { font-size:1.5rem; line-height:1.25; } h2 { font-size:1.2rem; margin-top:1.6em; } h3 { font-size:1.05rem; }
+.table { overflow-x:auto; }
+table { border-collapse:collapse; font-size:15px; min-width:100%; }
+th, td { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; min-width:3.5em; }
+th { background:var(--soft); }
+pre { overflow-x:auto; background:var(--soft); padding:10px; }
+ul.files { list-style:none; padding:0; }
+ul.files a { display:block; padding:11px 2px; border-bottom:1px solid var(--line); text-decoration:none; }
+</style>
+</head>
+<body>
+<header>
+  <button id="home" aria-label="Seznam">☰</button>
+  <strong>Treky</strong>
+  <button id="update">Aktualizovat</button>
+</header>
+<div id="status" role="status"></div>
+<main id="main"></main>
+<script src="marked.min.js"></script>
+<script>
+const REPO = 'xfrm74/treky', BRANCH = 'main', KEY = 'treky-data';
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let data = JSON.parse(localStorage.getItem(KEY) || 'null');
+
+marked.use({ renderer: { html: t => esc(t.text) } });
+
+const title = path => (data.files[path].match(/^#\s+(.+)$/m) || [, path])[1];
+const encodePath = p => p.split('/').map(encodeURIComponent).join('/');
+
+function showStatus(msg) {
+  $('status').textContent = msg || (data
+    ? 'Staženo ' + new Date(data.time).toLocaleString('cs-CZ') + ', verze ' + data.sha.slice(0, 7)
+    : 'Zatím nic staženo.');
+}
+
+function render() {
+  const main = $('main');
+  if (!data) { main.innerHTML = '<p>Klepni na <b>Aktualizovat</b> (potřebuje internet).</p>'; return; }
+  const [path, anchor] = decodeURIComponent(location.hash.slice(1)).split('#');
+  if (!data.files[path]) {
+    const dirs = {};
+    for (const p of Object.keys(data.files).sort()) {
+      const dir = p.includes('/') ? p.split('/')[0] : '';
+      if (dir) (dirs[dir] ||= []).push(p);
+    }
+    main.innerHTML = Object.entries(dirs).map(([dir, list]) => `<h2>${esc(dir)}</h2><ul class="files">` +
+      list.map(p => `<li><a href="#${encodePath(p)}">${esc(title(p))}</a></li>`).join('') + '</ul>').join('');
+    scrollTo(0, 0);
+    return;
+  }
+  main.innerHTML = marked.parse(data.files[path]);
+  for (const t of main.querySelectorAll('table')) {
+    const box = document.createElement('div'); box.className = 'table'; t.replaceWith(box); box.append(t);
+  }
+  for (const a of main.querySelectorAll('a[href]')) {
+    const url = new URL(a.getAttribute('href'), 'https://x/' + encodePath(path));
+    const target = decodeURIComponent(url.pathname.slice(1));
+    if (url.host === 'x' && data.files[target]) a.href = '#' + encodePath(target);
+    else if (url.protocol === 'http:' || url.protocol === 'https:') { a.target = '_blank'; a.rel = 'noopener'; }
+    else a.removeAttribute('href');
+  }
+  scrollTo(0, 0);
+}
+
+async function get(url, type) {
+  const res = await fetch(url, { cache: 'no-store' });
+  if (!res.ok) throw new Error(res.status === 403 || res.status === 429
+    ? 'GitHub dočasně omezil počet dotazů, zkus to za hodinu' : 'chyba ' + res.status);
+  return res[type]();
+}
+
+async function update() {
+  const btn = $('update');
+  btn.disabled = true;
+  showStatus('Stahuji…');
+  try {
+    const api = 'https://api.github.com/repos/' + REPO;
+    const sha = (await get(`${api}/commits/${BRANCH}`, 'json')).sha;
+    const tree = (await get(`${api}/git/trees/${sha}?recursive=1`, 'json')).tree;
+    const paths = tree.map(f => f.path).filter(p => /^[^.].*\/.*\.md$/.test(p) && !p.endsWith('CLAUDE.md'));
+    const texts = await Promise.all(paths.map(p =>
+      get(`https://raw.githubusercontent.com/${REPO}/${sha}/${encodePath(p)}`, 'text')));
+    const next = { sha, time: Date.now(), files: Object.fromEntries(paths.map((p, i) => [p, texts[i]])) };
+    localStorage.setItem(KEY, JSON.stringify(next)); // ukládá se vše najednou, nikdy napůl
+    data = next;
+    render();
+    showStatus();
+    navigator.serviceWorker?.getRegistration().then(r => r?.update()).catch(() => {});
+  } catch (e) {
+    showStatus('Nepodařilo se: ' + (navigator.onLine ? e.message : 'nejsi online') + '. Zůstává předchozí verze.');
+  }
+  btn.disabled = false;
+}
+
+$('update').onclick = update;
+$('home').onclick = () => { location.hash = ''; };
+addEventListener('hashchange', render);
+navigator.serviceWorker?.register('sw.js');
+navigator.storage?.persist?.();
+render();
+showStatus();
+</script>
+</body>
+</html>
