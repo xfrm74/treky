@@ -66,7 +66,7 @@ Síť útulen, přístřešků a chat umožňuje projít trasu i bez stanu. V GP
 | Kde | Pravidlo |
 |---|---|
 | 3.–5. stupeň ochrany | **zakázáno tábořit, stanovat, bivakovat a dělat oheň** mimo uzavřené stavby, výjimkou jsou vyhrazená místa; nesmí se ani mimo značenou cestu |
-| Národní parky (Nízke Tatry, Veľká Fatra) | převážně 3. a vyšší stupeň |
+| Národní parky (Nízke Tatry, Veľká Fatra) | převážně 3. a vyšší stupeň; ve Veľké Fatře je nouzový bivak možný u vyjmenovaných míst, viz [oficiální doporučení](oficialni_doporuceni.md) |
 | Lesní pozemky | lesní zákon zakazuje tábořit mimo vyznačená místa |
 | 1. a 2. stupeň mimo les | zákon o ochraně přírody obecný zákaz nemá, rozhoduje i vlastník pozemku |
 | Česká část (Bílé Karpaty) | pravidla CHKO, neověřeno |
