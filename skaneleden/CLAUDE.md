@@ -5,6 +5,9 @@ Jazyk: česky.
 ## Záměr
 Zhruba 250 km sólo po Skåneleden (jižní Švédsko), se psem (hladkosrstá kolie) a tarpem, autem z Prahy.
 
+## Cesta
+Řídí sám, spotřeba auta 10 l/100 km. Možná bude přes den pracovat na dálku a řídit jen odpoledne.
+
 ## Soubory
 - `Skaneleden_SL1.md` až `Skaneleden_SL7.md`: jednotlivé větve
 - `Skaneleden_SL4_az_SL7_highlights.md`: zajímavosti SL4 až SL7

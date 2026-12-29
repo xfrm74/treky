@@ -115,6 +115,15 @@ Trasa: Praha – Berlín – Hamburk – Odense – Kodaň – Malmö. Pes zůst
 
 Kurz cca 3,28 Kč/DKK (odvozeno z EUR). Ceny jsou z vyhledávání: [Storebælt](https://storebaelt.dk/en/prices-and-discounts/private/), [Öresundsbron](https://www.oresundsbron.com/en/prices), [Pro-Street](https://www.pro-street.dk/en/oeresundsbroen-prices-2026-car-motorcycle-and-motorhome-en/). Do Trelleborgu je to podle mého odhadu cca 1 150 km.
 
+### Mosty a trajekt s palivem (tam i zpět)
+
+Spotřeba 10 l/100 km, cena paliva 38 Kč/l je předpoklad. Kilometry jsou odhad.
+
+| | km | Palivo | Mýto nebo lístek | Celkem |
+|---|---|---|---|---|
+| Mosty | 2 300 | 8 740 Kč | 4 180–4 720 Kč | cca 12 900–13 500 Kč |
+| Trajekt ze Świnoujście | 1 000 | 3 800 Kč | 5 330–5 640 Kč (zimní nabídka) | cca 9 100–9 400 Kč |
+
 ## 7. Parkování
 
 | Místo | Parkoviště | Cena |
