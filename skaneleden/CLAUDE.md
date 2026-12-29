@@ -8,6 +8,9 @@ Zhruba 250 km sólo po Skåneleden (jižní Švédsko), se psem (hladkosrstá ko
 ## Cesta
 Řídí sám, spotřeba auta 10 l/100 km. Po cestě tam a zpět možná bude přes den pracovat na dálku a řídit jen odpoledne. Na treku nepracuje, chodí celé dny.
 
+## Termín
+Květen 2027 (volný celý měsíc), v červnu už ne. Návrh: odjezd 7. 5., trek 10.–21. 5., rezerva do 31. 5.
+
 ## Soubory
 - `Skaneleden_SL1.md` až `Skaneleden_SL7.md`: jednotlivé větve
 - `Skaneleden_SL4_az_SL7_highlights.md`: zajímavosti SL4 až SL7
