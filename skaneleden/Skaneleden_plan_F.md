@@ -13,8 +13,8 @@ Stav k 29. 12. 2026. Cca 240 km, 13 dní. SL1 etapy 1–10 a SL2 etapy 1–7. Se
 | 7, so 15. 5. | Osby – Verum | 24 | 126 | [přístřešek u říčky](https://www.skaneleden.se/en/plats/lagerplats-verum) | neověřeno, filtrovat z říčky | 23.9 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=14.00058,56.36659&end=13.78030,56.35964&routeType=foot_hiking&waypoints=14.00374,56.37566;13.98936,56.38127;13.96859,56.38474;13.95103,56.39082;13.94517,56.39767;13.92882,56.39994;13.90985,56.39510;13.89407,56.39114;13.88253,56.38575;13.86918,56.37926;13.85202,56.37695;13.83792,56.37518;13.82203,56.37408;13.80424,56.37208;13.79822,56.36308) |
 | 8, ne 16. 5. | Verum – Vittsjö – Hårsjö | 20 | 146 | [přístřešek](https://www.skaneleden.se/en/plats/lagerplats-harsjo) | kohoutek u školy celoročně | 19.7 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.78050,56.35926&end=13.58162,56.31306&routeType=foot_hiking&waypoints=13.76438,56.36228;13.74731,56.36257;13.73481,56.35747;13.71688,56.35822;13.69977,56.35831;13.69885,56.34977;13.68445,56.34883;13.68594,56.33990;13.67050,56.33828;13.65702,56.33626;13.64733,56.32935;13.63511,56.32110;13.61961,56.32104;13.60758,56.31402;13.59520,56.31560) |
 | 9, po 17. 5. | Hårsjö – Hillarp – Vedema | 20 | 166 | [chaty na přespání](https://www.skaneleden.se/en/plats/lagerplats-vedema) | [Hillarp](https://www.skaneleden.se/en/plats/lagerplats-hillarp) u stáje; Vedema kohoutek od 15. 4. (z vyhledávání) | 16.8 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.58162,56.31306&end=13.62587,56.21502&routeType=foot_hiking&waypoints=13.58840,56.30788;13.59812,56.30285;13.61161,56.30027;13.61686,56.29189;13.62958,56.29106;13.63764,56.28416;13.63928,56.27602;13.63655,56.26731;13.63609,56.26187;13.63718,56.25372;13.64357,56.24515;13.64929,56.23634;13.63926,56.23370;13.63759,56.22677;13.63815,56.21853) |
-| 10, út 18. 5. | Vedema – Hässleholm | 22 | 188 | **neověřeno**, ubytování ve městě | město | 21.7 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.62587,56.21502&end=13.76189,56.15845&routeType=foot_hiking&waypoints=13.64112,56.21128;13.64255,56.20191;13.64482,56.19511;13.64856,56.18887;13.65183,56.18047;13.65847,56.17248;13.67625,56.17346;13.69530,56.17017;13.69858,56.16079;13.70615,56.15430;13.71182,56.14357;13.72341,56.13720;13.73730,56.14209;13.73362,56.14974;13.75125,56.15135) |
-| 11, st 19. 5. | Hässleholm – Lillsjödal | 24,5 | 212,5 | [přístřešek u jezera](https://www.skaneleden.se/en/plats/lagerplats-lillsjodal) | [upravit](https://www.skaneleden.se/en/plats/lillsjodal), duben–říjen | 24.7 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.76400,56.15806&end=13.66838,56.05828&routeType=foot_hiking&waypoints=13.76738,56.14938;13.76564,56.14100;13.77176,56.13562;13.76865,56.13255;13.75415,56.12410;13.74708,56.11836;13.75337,56.11096;13.75413,56.09978;13.74797,56.09436;13.73440,56.08943;13.71644,56.08457;13.72521,56.07382;13.71826,56.06579;13.70122,56.06458;13.68424,56.06266) |
+| 10, út 18. 5. | Vedema – Hässleholm – Göingeåsen | 34,5 | 200,5 | [přístřešek](https://www.skaneleden.se/en/plats/lagerplats-goingeasen), WC | naber v Hässleholmu na večer i ráno | 34.2 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.62587,56.21502&end=13.75444,56.10015&routeType=foot_hiking&waypoints=13.64293,56.20606;13.64768,56.19436;13.64826,56.18316;13.66331,56.17145;13.69352,56.17029;13.70601,56.16010;13.71215,56.14329;13.73534,56.13799;13.73536,56.15116;13.76151,56.15658;13.76707,56.14927;13.76363,56.13799;13.76997,56.13112;13.74948,56.12359;13.75090,56.11276) |
+| 11, st 19. 5. | Göingeåsen – Lillsjödal | 12 | 212,5 | [přístřešek u jezera](https://www.skaneleden.se/en/plats/lagerplats-lillsjodal) | [upravit](https://www.skaneleden.se/en/plats/lillsjodal), duben–říjen | 12.4 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.75444,56.10015&end=13.66838,56.05828&routeType=foot_hiking&waypoints=13.74993,56.09845;13.74762,56.09484;13.74606,56.08939;13.73499,56.08971;13.72468,56.08841;13.71663,56.08484;13.72165,56.07978;13.72518,56.07403;13.72781,56.06760;13.71843,56.06575;13.70831,56.06823;13.70123,56.06468;13.69509,56.06134;13.68439,56.06262;13.67422,56.06325) |
 | 12, čt 20. 5. | Lillsjödal – Frostavallen | 21 | 233,5 | [přístřešek](https://www.skaneleden.se/en/plats/lagerplats-frostavallen) | pitná duben–říjen | 21.2 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.66838,56.05828&end=13.51352,55.97035&routeType=foot_hiking&waypoints=13.65321,56.05732;13.64262,56.04957;13.62555,56.04990;13.61046,56.04334;13.60282,56.03278;13.60533,56.02464;13.61118,56.01868;13.60251,56.01314;13.58684,56.00684;13.57182,56.00093;13.56101,55.99419;13.54782,55.98951;13.54173,55.98291;13.53280,55.97613;13.52598,55.96744) |
 | 13, pá 21. 5. | Frostavallen – Höör | 7 | 240,5 | cíl, vlak | město | 7.1 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.51352,55.97035&end=13.54085,55.93698&routeType=foot_hiking&waypoints=13.51786,55.96915;13.52233,55.96854;13.52675,55.96837;13.53264,55.97056;13.54020,55.97135;13.54423,55.96985;13.54625,55.96685;13.54467,55.96319;13.54405,55.95928;13.54416,55.95622;13.54397,55.95224;13.54345,55.94827;13.54207,55.94433;13.53706,55.94181;13.53866,55.93732) |
 
@@ -41,17 +41,7 @@ Adresy jsou z vyhledávání, otevírací dobu ověř. Zdroje se u některých l
 
 ## Voda
 
-Zbývá neověřený jen Verum (den 7). Filtr s sebou.
-
-## Nocleh v Hässleholmu se psem (18. 5.)
-
-Z vyhledávání 29. 12. 2026, kurz cca 2,18 Kč/SEK. Cenu pokoje neznám, podmínky ověř u ubytování.
-
-| Kde | Poplatek za psa | Poznámka |
-|---|---|---|
-| [Hotell Göingehof](https://www.goingehof.se/food/husdjur/), Frykholmsgatan 23 | cca 220 Kč (100 SEK) za pobyt | ve městě |
-| [Hotel Statt](https://hundresa.se/hundvanligt-hotell/hotel-statt-hassleholm/), Frykholmsgatan 13 | cca 650–870 Kč (300–400 SEK) | zdroje se liší |
-| [Tostarpsgårdens camping](https://www.tostarpscamping.com/en/camping-stugor), Finjasjön | neověřeno | stan u jezera; zda bere psy a jak daleko je od trasy, ověř |
+Neověřené: Verum (den 7) a Göingeåsen (den 10). Filtr s sebou.
 
 ## Cesta a auto
 - pá 7. – so 8. 5.: jízda do Świnoujście a noční trajekt, ve Švédsku přejezd do Sölvesborgu.
@@ -59,6 +49,7 @@ Z vyhledávání 29. 12. 2026, kurz cca 2,18 Kč/SEK. Cenu pokoje neznám, podm�
 - Sölvesborg: parkování zdarma do 14 dnů. Od 8. do 22. 5. je to na hraně, ověř přesná pravidla.
 
 ## Háčky
+- Den 10 má 34,5 km. Když bude pes unavený, přespěte s tarpem dřív za Hässleholmem (allemansrätten, jedna noc).
 - Pro celou SL1 jeden turista odhadl asi polovinu po cestách a silnicích, včetně štěrkových.
 - Tábořiště Hässleholmsgården je podle skaneleden.se zrušené (záznam 12. 3. 2025).
 - Přístřešky se nedají rezervovat (chaty ve Vedemě ověř). Tarp měj s sebou.
