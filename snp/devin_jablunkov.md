@@ -8,9 +8,12 @@ Stav k 30. 12. 2026. Se psem (23 kg, brašny) a tarpem. Termín pátek 7. 5. –
 
 ## Mapy
 
-**[Celá trasa v mapy.com](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fsnp%2Fdevin_jablunkov.gpx)** (GPX: [devin_jablunkov.gpx](https://raw.githubusercontent.com/xfrm74/treky/main/snp/devin_jablunkov.gpx), konce dnů jsou v něm jako body)
+- **[Přehled 1: Devín → Machnáč](https://mapy.com/fnc/v1/route?mapset=outdoor&start=16.97996,48.17554&end=17.88920,48.92606&routeType=foot_hiking&waypoints=17.05397,48.16612;17.10187,48.18707;17.15225,48.25985;17.18469,48.33066;17.23918,48.38978;17.26787,48.46014;17.34757,48.50921;17.42604,48.54661;17.50754,48.58518;17.52258,48.63371;17.56488,48.69822;17.59067,48.77187;17.63788,48.85519;17.65674,48.91042;17.77549,48.95202)**
+- **[Přehled 2: Machnáč → Jablunkov](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.88920,48.92606&end=18.76455,49.57754&routeType=foot_hiking&waypoints=17.87531,48.97935;17.94948,49.02441;18.04639,49.02006;18.11306,49.05076;18.10958,49.11769;18.10639,49.17525;18.13083,49.22648;18.18844,49.28383;18.28443,49.30324;18.39106,49.32525;18.40991,49.38436;18.47793,49.41354;18.53815,49.46437;18.61454,49.49674;18.71744,49.51862)**
 
-Odkazy po dnech si mapy.com přeplánuje po pěších cestách přes 15 bodů, mohou se od GPX místy lišit.
+**Přesná trasa:** stáhni [devin_jablunkov.gpx](https://raw.githubusercontent.com/xfrm74/treky/main/snp/devin_jablunkov.gpx) a otevři ho v aplikaci Mapy.com (na webu přes Moje mapy a import). Konce dnů jsou v souboru jako body.
+
+Přehledy i odkazy po dnech si mapy.com přeplánuje po pěších cestách přes 15 bodů, mohou se od GPX místy lišit.
 
 | Den | km od Devína | Mapa |
 |---|---|---|
