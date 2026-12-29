@@ -86,7 +86,7 @@ Síť útulen, přístřešků a chat umožňuje projít trasu i bez stanu. V GP
 
 ## Medvědi
 
-Riziko je skutečné: podle zpráv šlo k 19. 8. 2026 o devátý útok na člověka na Slovensku v tom roce.
+Riziko je skutečné: do začátku října 2026 evidovala Štátna ochrana prírody 26 útoků a 13 zraněných ([Netky](https://www.netky.sk/clanok/pocet-utokov-medvedov-sa-zvysil-kde-ich-je-najviac-kolko-odstrelili)). Podrobnosti po měsících a etapách: [mesice_a_etapy.md](mesice_a_etapy.md).
 
 - Nechoď za svítání, za soumraku a v noci.
 - V nepřehledném terénu o sobě dávej vědět hlasem.
