@@ -26,8 +26,14 @@ table { border-collapse:collapse; font-size:15px; min-width:100%; }
 th, td { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; min-width:3.5em; }
 th { background:var(--soft); }
 pre { overflow-x:auto; background:var(--soft); padding:10px; }
-ul.files { list-style:none; padding:0; }
-ul.files a { display:block; padding:11px 2px; border-bottom:1px solid var(--line); text-decoration:none; }
+ul.tree { list-style:none; margin:0; padding:0; }
+ul.tree ul.tree { margin-left:9px; padding-left:12px; border-left:1px solid var(--line); }
+ul.tree a, summary { display:block; padding:11px 2px; border-bottom:1px solid var(--line); }
+ul.tree a { text-decoration:none; }
+summary { cursor:pointer; font-weight:600; list-style:none; }
+summary::-webkit-details-marker { display:none; }
+summary::before { content:"▸ 📁 "; }
+details[open] > summary::before { content:"▾ 📂 "; }
 </style>
 </head>
 <body>
@@ -56,18 +62,35 @@ function showStatus(msg) {
     : 'Zatím nic staženo.');
 }
 
+const opened = new Set(JSON.parse(localStorage.getItem('treky-open') || '[]'));
+
+// Strom podle složek v repu; rozbalené složky se pamatují.
+function showTree(main) {
+  const root = { dirs: {}, files: [] };
+  for (const path of Object.keys(data.files).sort((a, b) => a.localeCompare(b, 'cs'))) {
+    let node = root;
+    for (const part of path.split('/').slice(0, -1)) node = node.dirs[part] ||= { dirs: {}, files: [] };
+    node.files.push(path);
+  }
+  const html = (node, prefix) => '<ul class="tree">' +
+    Object.entries(node.dirs).map(([name, child]) => {
+      const dir = prefix + name + '/';
+      return `<li><details data-dir="${esc(dir)}"${opened.has(dir) ? ' open' : ''}><summary>${esc(name)}</summary>${html(child, dir)}</details></li>`;
+    }).join('') +
+    node.files.map(p => `<li><a href="#${encodePath(p)}">${esc(title(p))}</a></li>`).join('') + '</ul>';
+  main.innerHTML = html(root, '');
+  for (const d of main.querySelectorAll('details')) d.ontoggle = () => {
+    d.open ? opened.add(d.dataset.dir) : opened.delete(d.dataset.dir);
+    localStorage.setItem('treky-open', JSON.stringify([...opened]));
+  };
+}
+
 function render() {
   const main = $('main');
   if (!data) { main.innerHTML = '<p>Klepni na <b>Aktualizovat</b> (potřebuje internet).</p>'; return; }
   const [path, anchor] = decodeURIComponent(location.hash.slice(1)).split('#');
   if (!data.files[path]) {
-    const dirs = {};
-    for (const p of Object.keys(data.files).sort()) {
-      const dir = p.includes('/') ? p.split('/')[0] : '';
-      if (dir) (dirs[dir] ||= []).push(p);
-    }
-    main.innerHTML = Object.entries(dirs).map(([dir, list]) => `<h2>${esc(dir)}</h2><ul class="files">` +
-      list.map(p => `<li><a href="#${encodePath(p)}">${esc(title(p))}</a></li>`).join('') + '</ul>').join('');
+    showTree(main);
     scrollTo(0, 0);
     return;
   }
@@ -100,7 +123,7 @@ async function update() {
     const api = 'https://api.github.com/repos/' + REPO;
     const sha = (await get(`${api}/commits/${BRANCH}`, 'json')).sha;
     const tree = (await get(`${api}/git/trees/${sha}?recursive=1`, 'json')).tree;
-    const paths = tree.map(f => f.path).filter(p => /^[^.].*\/.*\.md$/.test(p) && !p.endsWith('CLAUDE.md'));
+    const paths = tree.map(f => f.path).filter(p => p.endsWith('.md') && !/(^|\/)(\.|CLAUDE\.md$)/.test(p));
     const texts = await Promise.all(paths.map(p =>
       get(`https://raw.githubusercontent.com/${REPO}/${sha}/${encodePath(p)}`, 'text')));
     const next = { sha, time: Date.now(), files: Object.fromEntries(paths.map((p, i) => [p, texts[i]])) };
