@@ -40,6 +40,28 @@ Odkaz otevře na mapy.com pěší trasu s 15 průjezdními body ze stopy skanele
 | 12 | Torup – Fru Alstad | 18 | 17.3 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.21431,55.56679&end=13.24611,55.44568&routeType=foot_hiking&waypoints=13.22094,55.55982;13.21818,55.55183;13.22950,55.54579;13.22803,55.53780;13.22317,55.53025;13.23259,55.52360;13.23322,55.51383;13.23742,55.50613;13.23721,55.49640;13.24186,55.48867;13.24125,55.47975;13.25226,55.47359;13.26458,55.47036;13.25515,55.46324;13.24822,55.45442) |
 | 13 | Fru Alstad – Trelleborg | 13 | 13.2 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.24611,55.44568&end=13.15875,55.37210&routeType=foot_hiking&waypoints=13.24106,55.43506;13.23467,55.43469;13.22784,55.42880;13.23017,55.42193;13.23455,55.41535;13.23745,55.40767;13.23197,55.40223;13.22588,55.40011;13.21375,55.39935;13.20270,55.39545;13.19852,55.39063;13.19563,55.38373;13.18381,55.38397;13.17664,55.37758;13.16522,55.37770) |
 
+## Oficiální mapy (skaneleden.se)
+
+Na stránce etapy otevři „Open map planning tool“ nebo „Print map“; tisk jde uložit do PDF. Mapa vyžaduje souhlas s cookies. Lze vybrat víc etap najednou ([návod](https://skaneleden.se/en/item/nu-kan-du-spara-eller-skriva-ut-din-etapp/yk9tsozwa6rdbkqyntbqr4g4bormmgnc)).
+
+Tištěné mapy 1:50 000 existují pro SL2 a SL3 (z vyhledávání, prodej ověř).
+
+| Den | Etapy |
+|---|---|
+| 1 | [etapa 1](https://www.skaneleden.se/en/etapp/1-astorp-haleback), [etapa 2](https://www.skaneleden.se/en/etapp/2-haleback-krika-skog) |
+| 2 | [etapa 3](https://www.skaneleden.se/en/etapp/3-krika-skog-klaverod) |
+| 3 | [etapa 4](https://www.skaneleden.se/en/etapp/4-klaverod-soderasens-nationalpark), [etapa 5](https://www.skaneleden.se/en/etapp/5-soderasens-nationalpark-jallabjar) |
+| 4 | [etapa 6](https://www.skaneleden.se/en/etapp/6-jallabjar-s-hultarp), [etapa 7](https://www.skaneleden.se/en/etapp/7-s-hultarp-frostavallen) |
+| 5 | [etapa 8](https://www.skaneleden.se/en/etapp/8-frostavallen-hoor), [etapa 9](https://www.skaneleden.se/en/etapp/9-hoor-bjeverod) |
+| 6 | [etapa 9](https://www.skaneleden.se/en/etapp/9-bjeverod-horby-ringsjostrand) |
+| 7 | [etapa 10](https://www.skaneleden.se/en/etapp/10-ringsjostrand-rovarekulan) |
+| 8 | [etapa 11](https://www.skaneleden.se/en/etapp/11-rovarekulan-hoghult), [etapa 12](https://www.skaneleden.se/en/etapp/12-hoghult-krankesjon) |
+| 9 | [etapa 13](https://www.skaneleden.se/en/etapp/13-krankesjon-vaderkullen), [etapa 14](https://www.skaneleden.se/en/etapp/14-vaderkullen-hackeberga) |
+| 10 | [etapa 15](https://www.skaneleden.se/en/etapp/15-hackeberga-sturup) |
+| 11 | [etapa 16](https://www.skaneleden.se/en/etapp/16-sturup-eksholmssjon), [etapa 17](https://www.skaneleden.se/en/etapp/17-eksholmssjon-torup) |
+| 12 | [etapa 21](https://www.skaneleden.se/en/etapp/21-torup-fru-alstad) |
+| 13 | [etapa 22](https://www.skaneleden.se/en/etapp/22-fru-alstad-trelleborg) |
+
 ## Voda za Höörem
 
 Ze stránek míst na skaneleden.se, 29. 12. 2026. Aktuální stav ověř v „Ledstatus“ v mapě trasy.
