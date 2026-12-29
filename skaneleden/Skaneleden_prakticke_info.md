@@ -104,6 +104,17 @@ Stav k 29. 12. 2026. Kajuta pro psa je navíc.
 - TT-Line: cenu s autem jsem nenašel, web čtení odmítá.
 - Zdroje: [Unity Line: ceník](https://www.unityline.eu/price-list), [Unity Line: zvířata](https://www.unityline.pl/oferty/oferty-indywidualne/zwierzak-na-pokladzie), [TT-Line: FAQ](https://www.ttline.com/en/faq/).
 
+### Autem přes mosty (bez trajektu)
+
+Trasa: Praha – Berlín – Hamburk – Odense – Kodaň – Malmö. Pes zůstává celou cestu v autě, kajutu ani rezervaci nepotřebuje.
+
+| Mýto, osobní auto, 1 cesta, ceny 2027 | Levněji | Na místě |
+|---|---|---|
+| Storebælt | cca 690 Kč (209 DKK) | cca 790 Kč (240 DKK) |
+| Öresundský most | cca 1 400 Kč (428 DKK, online) | cca 1 570 Kč (480 DKK) |
+
+Kurz cca 3,28 Kč/DKK (odvozeno z EUR). Ceny jsou z vyhledávání: [Storebælt](https://storebaelt.dk/en/prices-and-discounts/private/), [Öresundsbron](https://www.oresundsbron.com/en/prices), [Pro-Street](https://www.pro-street.dk/en/oeresundsbroen-prices-2026-car-motorcycle-and-motorhome-en/). Do Trelleborgu je to podle mého odhadu cca 1 150 km.
+
 ## 7. Parkování
 
 | Místo | Parkoviště | Cena |
