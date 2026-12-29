@@ -56,6 +56,15 @@ Neověřené: Verum (den 7) a Göingeåsen (den 10). Filtr s sebou.
 - **Klíšťata:** každý večer prohlédnout sebe i psa; psovi přípravek od veterináře; očkování proti klíšťové encefalitidě řešit s lékařem už v zimě (více dávek).
 - **Před odjezdem:** zkušební noc pod celtou se psem.
 
+## Zkušenosti z videa
+
+Zdroj: Allan Kristensen, [Skåneleden 162 km](https://youtu.be/AmAu3lwf9qY), SL3 Åstorp – Brösarp, září 2026. Zapsáno ze souhrnu, který dodal uživatel; video samo neověřeno. Jiná trasa i roční doba než F.
+
+- **Obsazené přístřešky:** autor narazil na plné a stavěl za tmy. Choď k cíli za světla a měj připravené náhradní místo pro celtu.
+- **Bez signálu:** mapy a GPX stáhni offline ještě před trekem.
+- **Divočáci:** viděl je na Söderåsenu. Psa měj na vodítku, hlavně za šera (naše doporučení).
+- **Voda:** bral si zásobu navíc v Höör a používal filtr.
+
 ## Háčky
 - Den 10 má 34,5 km. Když bude pes unavený, přespěte s tarpem dřív za Hässleholmem (allemansrätten, jedna noc).
 - Pro celou SL1 jeden turista odhadl asi polovinu po cestách a silnicích, včetně štěrkových.
