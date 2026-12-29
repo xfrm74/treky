@@ -24,3 +24,15 @@ Stav k 29. 12. 2026. Shrnutí souborů jednotlivých větví, zdroje jsou v nich
 | D: SL3 + SL4 do Ystadu | cca 250 | Ystad, cca 44 Kč/den | hřebeny i moře | zákazy stanování a pastviny na SL4 |
 
 Jízdné vlakem a autobusem k variantám jsem nezjišťoval.
+
+## Výběr podle zeleně (listí a tráva, květen)
+
+Pořadí je úsudek z popisů větví, podíl lesa a luk jsem neměřil.
+
+| Pořadí | Varianta | km | Zeleň | Háčky |
+|---|---|---|---|---|
+| 1 | E: SL3 Åstorp – Höör a SL2 Höör – Trelleborg | cca 223 | bučiny Söderåsen a Romeleåsen, jalovcové pastviny | v NP stan jen na vyhrazených místech; voda na jihu; kratší než 250 km |
+| 2 | A: SL2 Vittsjö – Trelleborg | cca 244 | lesy Göinge, otevřené pastviny, bučiny na jihu | rezervace, voda |
+| 3 | B: SL1 Sölvesborg – Torekov | cca 249 | lesy a jezera, závěr u moře | hodně cest a silnic (odhad jednoho turisty) |
+
+C (SL6 + SL3) má víc mokřadů a písku, D (SL3 + SL4) končí na písčitém pobřeží.
