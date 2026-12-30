@@ -231,3 +231,4 @@ Voda, obchody, boxy a ubytování © přispěvatelé [OpenStreetMap](https://www
 
 - [Cesta hrdinov SNP 2020, Martin Mudrík](https://www.youtube.com/watch?v=_NRrgwcKL7M) (obsah jsem neviděl)
 - [Cesta hrdinov SNP: 760km naprieč Slovenskom, Patrik Paulinyi](https://www.youtube.com/watch?v=4PpF-BXVm5I) (obsah jsem neviděl)
+- [Cesta hrdinov SNP za 19 dní: Chodiť, jesť, spať a dokola, Roland Regely](https://www.youtube.com/watch?v=mYjkwJsW75A) (obsah jsem neviděl)
