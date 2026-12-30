@@ -11,7 +11,7 @@ Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorn
 1. **Dny 2–4 jsou bez obchodu** (km 10 → 100). Z Bratislavy nes jídlo na 4 dny.
 2. **Z Myjavy (13. 5.) nes jídlo na 4 dny.** **So 15. 5.** má obchod v Hrozenkově otevřeno jen do 10:00, **po 17. 5.** ve Střelné jen do 15:30.
 3. **10. den končí jen u přístřešku** a 3. den u altánu.
-4. **6. den je voda řídce:** od km 118 asi 20 km bez pramene v mapě. V Myjavě naplň vše.
+4. **6. den je voda řídce:** od km 115 do útulny (km 136) není v mapě žádný pramen, asi 21 km. Vodu na večer a ráno vezmi v Myjavě.
 5. **8. 5. je státní svátek** v ČR i na Slovensku.
 
 ## Doprava
