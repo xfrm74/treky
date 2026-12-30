@@ -2,7 +2,7 @@
 
 Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorníky a Beskydy do Jablunkova. Termín **pátek 7. 5. – neděle 23. 5. 2027**.
 
-- **311 km**, stoupání cca **10 000 m**, nejvýš 26 km denně.
+- **311 km**, stoupání cca **10 100 m**, nejvýš 26 km denně.
 - 14 dní chůze (8.–21. 5.), 22. 5. rezerva, 23. 5. domů.
 - Pes 23 kg s brašnami, žrádlo Platinum, tarp.
 
@@ -10,8 +10,8 @@ Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorn
 
 1. **Dny 2–4 jsou bez obchodu** (km 10 → 100). Z Bratislavy nes jídlo na 4 dny.
 2. **Z Myjavy (13. 5.) nes jídlo na 4 dny.** **So 15. 5.** má obchod v Hrozenkově otevřeno jen do 10:00, **po 17. 5.** ve Střelné jen do 15:30.
-3. **Dny 1 a 10 končí jen u přístřešku**, 3. den u altánu a 5. den je ubytování neověřené.
-4. **6. den je voda řídce:** od km 118 asi 20 km bez pramene v mapě. Ráno naplň vše a doplň v Myjavě.
+3. **10. den končí jen u přístřešku** a 3. den u altánu.
+4. **6. den je voda řídce:** od km 118 asi 20 km bez pramene v mapě. V Myjavě naplň vše.
 5. **8. 5. je státní svátek** v ČR i na Slovensku.
 
 ## Doprava
@@ -19,7 +19,7 @@ Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorn
 | Kdy | Spoj | Stav |
 |---|---|---|
 | pá 7. 5. | Praha – Bratislava přímým vlakem (asi 4 h), pak MHD na Devín | čas na květen 2027 neověřen |
-| pá 7. 5. | přespání v Bratislavě nebo na Devíně, pes povolen | nutné najít a rezervovat |
+| pá 7. 5. | přespání v Bratislavě nebo na Devíně se psem | nutné najít a rezervovat |
 | ne 23. 5. (nebo už so 22. 5.) | Jablunkov (stanice Návsí) – Praha; agregátor uvádí přímé spoje RegioJet, asi 3,5–4 h ([omio](https://www.omio.com/trains/prague/ostrava)) | neověřeno u dopravce |
 
 **Pes ve vlaku ([ČD](https://www.cd.cz/dalsi-sluzby/psi-kola-a-jina-zavazadla/-26528/)):** náhubek a vodítko nakrátko, jen 2. třída. Do zahraničí se za psa platí polovina mezinárodního jízdného 2. třídy a doklad nejde koupit v e-shopu. U RegioJetu podmínky ověř zvlášť.
@@ -68,21 +68,21 @@ Tarp, moskytiéra, spacák na noci kolem nuly (rezerva), nepromokavá bunda, fil
 
 Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u pramene je km od Devína. **Kvalitu vody nikdo neověřil**, filtruj ji.
 
-### Den 1: so 8. 5. (státní svátek) Devín → altánek na km 23
+### Den 1: so 8. 5. (státní svátek) Devín → Koliba (Hotel West)
 
-- **Trasa:** 23 km (km 0–23), nahoru cca 878 m, nejvýš 514 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=16.97996,48.17554&end=17.10777,48.19932&routeType=foot_hiking&waypoints=16.98845,48.17677;16.98852,48.18476;16.99614,48.19170;17.00921,48.18520;17.02473,48.17899;17.03486,48.16848;17.05043,48.16527;17.06177,48.16318;17.07310,48.15542;17.08911,48.15353;17.09413,48.15742;17.08256,48.16537;17.08044,48.17485;17.09388,48.18316;17.10237,48.18795)
-- **Voda:** míst s vodou v mapě: 12, nejdelší úsek bez nich cca 6 km (km 10–16). Například: Ladislavov prameň (2), Bohran (6), Štefániin prameň (19), Oškerda (20), Jánov prameň (22).
+- **Trasa:** 20 km (km 0–20), nahoru cca 807 m, nejvýš 514 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=16.97996,48.17554&end=17.09208,48.18259&routeType=foot_hiking&waypoints=16.98924,48.17533;16.99176,48.18305;16.99389,48.18891;17.00121,48.18878;17.01556,48.18403;17.02797,48.17697;17.03617,48.16780;17.05042,48.16480;17.06007,48.16503;17.06847,48.15819;17.08234,48.15294;17.09614,48.15262;17.08997,48.15991;17.08260,48.16718;17.08079,48.17531)
+- **Voda:** míst s vodou v mapě: 9, nejdelší úsek bez nich cca 6 km (km 10–16). Například: Ladislavov prameň (2), Studnička pod Kobylou (Biele skaly) (5), Bohran (6), Štefániin prameň (19), Oškerda (20).
 - **Jídlo:** Billa u km 10 (0,2 km stranou, podle OSM otevřeno i v neděli). Ve svátek neověřeno, jídlo vezmi z domova.
-- **Spaní:** **Jen přístřešek.** Jsi v bratislavském lesoparku a nocleh v lese tam nemusí být legální. Náhradou je ubytování v Bratislavě, nebo Horáreň Biely kríž na km 31 (den pak má 31 km).
+- **Spaní:** Hotel West, Kamzíkov vrch (km 20, u trasy), +421 948 907 835, [web](https://www.hotel-west.sk/). Rezervační portály uvádějí, že psy přijímá za poplatek (16 € za noc nebo 29 € za pobyt), ověř přímo.
 - **Pozor:** Start s plným batohem a velkým převýšením, nepřeháněj tempo. Město a silnice: pes na krátko.
 
 ### Den 2: ne 9. 5. → Pezinská Baba
 
-- **Trasa:** 23 km (km 23–46), nahoru cca 618 m, nejvýš 649 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.10777,48.19932&end=17.18980,48.35418&routeType=foot_hiking&waypoints=17.10320,48.21154;17.11423,48.21989;17.11533,48.23057;17.13087,48.23695;17.14308,48.24372;17.14792,48.25539;17.15649,48.26640;17.16279,48.27750;17.15510,48.28855;17.15172,48.30085;17.15827,48.31149;17.17499,48.31148;17.18597,48.32146;17.18287,48.33231;17.19079,48.34261)
-- **Voda:** míst s vodou v mapě: 11, nejdelší úsek bez nich cca 9 km (km 37–46). Například: Ondrejov prameň (24), Kvapkavka (27), Pánova lúka (27), Vydrica (31), Silnického prameň (33).
+- **Trasa:** 26 km (km 20–46), nahoru cca 698 m, nejvýš 649 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.09208,48.18259&end=17.18980,48.35418&routeType=foot_hiking&waypoints=17.10340,48.18798;17.10765,48.20161;17.10463,48.21477;17.11500,48.22467;17.12473,48.23536;17.13934,48.24135;17.14706,48.25365;17.15639,48.26598;17.16317,48.27850;17.15343,48.29123;17.15513,48.30454;17.16613,48.31144;17.18085,48.31791;17.18596,48.32937;17.19050,48.34093)
+- **Voda:** míst s vodou v mapě: 14, nejdelší úsek bez nich cca 9 km (km 37–46). Například: Oškerda (20), Jánov prameň (22), Kvapkavka (27), Pánova lúka (27), Silnického prameň (33).
 - **Jídlo:** **Obchod na trase žádný.** Jídlo nabízejí podniky na Pezinské Babě (neověřeno).
 - **Spaní:** Hotel Galéria Pezinská Baba, +421 911 750 170, [web](https://hotelgaleria.sk). Dále Na vrchu (motel), Chata Korenný vrch, Chata EBA.
-- **Pozor:** Neděle, u Bratislavy počítej s mnoha lidmi a cyklisty.
+- **Pozor:** Dlouhý den (26 km). Neděle, u Bratislavy počítej s mnoha lidmi a cyklisty.
 
 ### Den 3: po 10. 5. → Amonova lúka
 
@@ -98,35 +98,35 @@ Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u prame
 - **Voda:** míst s vodou v mapě: 8, nejdelší úsek bez nich cca 8 km (km 79–87). Například: Prameň Mon Repos (71), Račí studénka (71), Vyvieračka (71), Studénka pri obrázku (72).
 - **Jídlo:** **Žádný obchod.** Nejbližší je Dobrá Voda (km 100), druhý den.
 - **Spaní:** Útulňa Jozefa Maka (km 96, [popis](https://www.hikemates.com/utulne/#utulna-jozefa-maka)), před ní Zrub Lámaná skala (km 94).
-- **Pozor:** Nejdelší den (26 km). Útulna má omezená místa a nevím, jestli pustí psa. Buď připraven spát venku.
+- **Pozor:** Nejdelší den (26 km). Útulna má omezená místa, s psem počítej s nocí venku.
 
-### Den 5: st 12. 5. → Priepasné
+### Den 5: st 12. 5. → Brezová pod Bradlom
 
-- **Trasa:** 22 km (km 96–118), nahoru cca 581 m, nejvýš 512 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.50159,48.58290&end=17.56459,48.69801&routeType=foot_hiking&waypoints=17.51380,48.59018;17.52773,48.59304;17.53777,48.59972;17.52939,48.60535;17.51551,48.61188;17.50504,48.61790;17.50792,48.62631;17.52198,48.63121;17.53201,48.63852;17.54038,48.64498;17.53600,48.65456;17.54037,48.66550;17.54533,48.67573;17.55981,48.67893;17.56108,48.68909)
-- **Voda:** míst s vodou v mapě: 6, nejdelší úsek bez nich cca 12 km (km 100–112). Například: Studnička Ľahký kameň (97), Prameň Pod Dankech lúku (97), Hlávka (100), Studnička U Vodníka (113).
+- **Trasa:** 17 km (km 96–113), nahoru cca 311 m, nejvýš 456 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.50159,48.58290&end=17.54072,48.66961&routeType=foot_hiking&waypoints=17.51278,48.58807;17.51954,48.59331;17.53282,48.59453;17.53898,48.60014;17.53132,48.60510;17.52100,48.60964;17.50842,48.61280;17.50194,48.61966;17.50664,48.62622;17.51866,48.63017;17.52616,48.63581;17.53689,48.63934;17.54032,48.64551;17.53662,48.65247;17.54059,48.66005)
+- **Voda:** míst s vodou v mapě: 5, nejdelší úsek bez nich cca 12 km (km 100–112). Například: Studnička Ľahký kameň (97), Prameň Pod Dankech lúku (97), Hlávka (100), Studnička U Vodníka (113).
 - **Jídlo:** Dobrá Voda (km 100, všední dny do 17:00), Brezová pod Bradlom (km 111–113: Billa, Tesco, COOP). **Nakup na 2 dny.** Z-BOX na km 112–113.
-- **Spaní:** **Ubytování v obci** podle cestasnp, v mapě OSM ho nevidím. Před cestou ověř, jinak penzion Tvarožek (km 113).
-- **Pozor:** Mohyla na Bradle po cestě.
+- **Spaní:** Penzión Tvarožek na náměstí, +421 905 636 311, [web](https://penzion-tvarozek.sk/). Náhrada: Areál Dolina (km 112), +421 949 128 216, 15 € za noc (údaj cestasnp). **Psa ověř u obou.**
+- **Pozor:** Krátký den, vhodný na odpočinek a praní.
 
-### Den 6: čt 13. 5. → Holubyho chata
+### Den 6: čt 13. 5. → útulna nad Myjavou
 
-- **Trasa:** 25 km (km 118–143), nahoru cca 924 m, nejvýš 969 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.56459,48.69801&end=17.68209,48.85712&routeType=foot_hiking&waypoints=17.56453,48.71018;17.57587,48.72173;17.57932,48.73274;17.56378,48.74157;17.56707,48.75287;17.57983,48.76277;17.59167,48.77330;17.59629,48.78488;17.60082,48.79835;17.60277,48.81186;17.61038,48.82554;17.61834,48.83760;17.62516,48.85006;17.64217,48.85469;17.66350,48.85490)
-- **Voda:** míst s vodou v mapě: 3, nejdelší úsek bez nich cca 20 km (km 118–138). Například: Na Čapci (138), Studánka (140).
+- **Trasa:** 23 km (km 113–136), nahoru cca 848 m, nejvýš 693 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.54072,48.66961&end=17.61482,48.83148&routeType=foot_hiking&waypoints=17.55191,48.67767;17.56134,48.68324;17.56196,48.69484;17.56610,48.70390;17.57087,48.71400;17.57960,48.72396;17.57540,48.73475;17.56135,48.74285;17.56701,48.75383;17.57983,48.76277;17.59122,48.77221;17.59575,48.78306;17.59903,48.79545;17.60065,48.80774;17.60724,48.81999)
+- **Voda:** míst s vodou v mapě: 2, nejdelší úsek bez nich cca 21 km (km 115–136). Například: Studnička U Vodníka (113).
 - **Jídlo:** Myjava (km 125–127: Terno, Lidl, Billa, Tesco, COOP). **Nakup na 4 dny** (pá až po dopoledne). Z-BOXy na km 125–126.
-- **Spaní:** Holubyho chata, +421 32 370 03 38, [web](https://www.holubyhochata.eu/).
-- **Pozor:** Výstup pod Velkou Javořinu, nahoře vítr a chladněji.
+- **Spaní:** Útulna u km 136 (0,8 km stranou): starší, dřevěná podlaha, 4–5 lidí (cestasnp). Počítej s nocí pod tarpem, pokud bude plno.
+- **Pozor:** **V Myjavě naber vodu i na večer a ráno.** U útulny vodu v mapě nevidím, další pramen je u km 138.
 
-### Den 7: pá 14. 5. → chata Lopata
+### Den 7: pá 14. 5. → Kopánky
 
-- **Trasa:** 21 km (km 143–164), nahoru cca 444 m, nejvýš 962 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.68209,48.85712&end=17.80795,48.94702&routeType=foot_hiking&waypoints=17.67047,48.86366;17.66812,48.87461;17.66790,48.88601;17.65537,48.89422;17.65389,48.90607;17.66357,48.91369;17.68098,48.91511;17.69838,48.91708;17.71193,48.92427;17.72218,48.93310;17.73496,48.94029;17.74964,48.94674;17.76415,48.95242;17.77939,48.95090;17.79428,48.95424)
-- **Voda:** míst s vodou v mapě: 2, nejdelší úsek bez nich cca 8 km (km 150–158).
-- **Jídlo:** **Žádný obchod.** Penziony u Mikulčina vrchu mohou vařit (neověřeno).
-- **Spaní:** Chata Lopata. Poblíž Horská chata Jana (+420 720 041 121, [web](https://www.chatajana.com/)), penzion Mikulčin vrch ([web](https://mikulcinvrch.cz/)), Vyškovec (km 166).
-- **Pozor:** Přecházíš na hranici a českou stranu. Ubytování je tu hodně, pátek večer rezervuj.
+- **Trasa:** 26 km (km 136–162), nahoru cca 673 m, nejvýš 969 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.61482,48.83148&end=17.78788,48.95461&routeType=foot_hiking&waypoints=17.62077,48.84472;17.63469,48.85498;17.65574,48.85586;17.67649,48.85684;17.67133,48.86225;17.66842,48.87584;17.66333,48.88914;17.65366,48.90094;17.66092,48.91316;17.68197,48.91514;17.70220,48.91898;17.71646,48.92899;17.73095,48.93944;17.74964,48.94674;17.76806,48.95288)
+- **Voda:** míst s vodou v mapě: 5, nejdelší úsek bez nich cca 8 km (km 150–158). Například: Na Čapci (138), Studánka (140).
+- **Jídlo:** Po cestě Holubyho chata (km 143). Penziony u konce mohou vařit (neověřeno).
+- **Spaní:** Rekreační a školicí středisko Kopánky (km 162, 0,7 km stranou), +420 603 209 384, [web](https://kopanky.cz/). Poblíž Penzion Rosy a chata Lopata (km 163–164), Horská chata Jana (+420 720 041 121, [web](https://www.chatajana.com/)).
+- **Pozor:** Dlouhý den (26 km) přes Velkou Javořinu, nahoře vítr a chladněji. Pátek večer rezervuj.
 
 ### Den 8: so 15. 5. → Žítková
 
-- **Trasa:** 17 km (km 164–181), nahoru cca 409 m, nejvýš 787 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.80795,48.94702&end=17.88255,48.98130&routeType=foot_hiking&waypoints=17.82068,48.94262;17.83327,48.94074;17.83752,48.93393;17.84690,48.92784;17.86028,48.92465;17.87299,48.92419;17.88630,48.92751;17.88651,48.93085;17.88181,48.93971;17.87766,48.94547;17.87887,48.95392;17.87503,48.96003;17.86478,48.96553;17.87256,48.96727;17.87514,48.97635)
+- **Trasa:** 19 km (km 162–181), nahoru cca 536 m, nejvýš 787 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.78788,48.95461&end=17.88255,48.98130&routeType=foot_hiking&waypoints=17.79920,48.95071;17.81200,48.94510;17.82637,48.94106;17.83378,48.93690;17.84618,48.93031;17.85845,48.92518;17.87252,48.92392;17.88707,48.92730;17.88647,48.93250;17.88159,48.94214;17.87931,48.94927;17.87896,48.95833;17.86901,48.96449;17.87089,48.96523;17.87501,48.97514)
 - **Voda:** míst s vodou v mapě: 5, nejdelší úsek bez nich cca 6 km (km 172–178).
 - **Jídlo:** Starý Hrozenkov (km 178): Coop **v sobotu jen 7:00–10:00**, vedle Bala potraviny (doba neznámá). Nespoléhej na ně.
 - **Spaní:** Hotel Kopanice, +420 572 631 663. Dále Penzion Žítková a tábořiště Hutiska ([popis](https://www.mapotic.com/lokality-hnuti-brontosaurs/61226-zitkova-hutiska)).
@@ -174,7 +174,7 @@ Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u prame
 
 ### Den 14: pá 21. 5. → Jablunkov
 
-- **Trasa:** 23 km (km 288–311), nahoru cca 693 m, nejvýš 1067 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.57268,49.46500&end=18.76455,49.57754&routeType=foot_hiking&waypoints=18.57629,49.47352;18.58450,49.48374;18.59822,49.49134;18.61258,49.49683;18.63174,49.49873;18.64795,49.50120;18.66630,49.50284;18.68196,49.50660;18.69963,49.51114;18.71537,49.51727;18.71811,49.52853;18.72906,49.53636;18.73121,49.54717;18.73850,49.55765;18.74948,49.56673)
+- **Trasa:** 23 km (km 288–311), nahoru cca 693 m, nejvýš 1067 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.57268,49.46500&end=18.76455,49.57754&routeType=foot_hiking&waypoints=18.57629,49.47352;18.58479,49.48410;18.59869,49.49192;18.61365,49.49704;18.63284,49.49838;18.64978,49.50147;18.66798,49.50335;18.68409,49.50665;18.70191,49.51177;18.71728,49.51852;18.71960,49.53038;18.73175,49.53778;18.73099,49.54970;18.74035,49.55947;18.75335,49.56841)
 - **Voda:** míst s vodou v mapě: 6, nejdelší úsek bez nich cca 8 km (km 297–305). Například: prameniště (296), Prameniště Humanita (310), Prameniště V Arboretu (310).
 - **Jídlo:** Jablunkov: Albert, Penny (do 20:00), Billa a další.
 - **Spaní:** Cíl. Na noc Hotel Bullawa, Stará Ameryka ([web](https://www.hotelameryka.cz/)) nebo K3 (+420 775 100 651, [web](https://k3-instalmont.cz/)).
@@ -185,16 +185,14 @@ Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u prame
 - **[Přehled 1: Devín → Machnáč](https://mapy.com/fnc/v1/route?mapset=outdoor&start=16.97996,48.17554&end=17.88920,48.92606&routeType=foot_hiking&waypoints=17.05397,48.16612;17.10187,48.18707;17.15225,48.25985;17.18469,48.33066;17.23918,48.38978;17.26787,48.46014;17.34757,48.50921;17.42604,48.54661;17.50754,48.58518;17.52258,48.63371;17.56488,48.69822;17.59067,48.77187;17.63788,48.85519;17.65674,48.91042;17.77549,48.95202)**
 - **[Přehled 2: Machnáč → Jablunkov](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.88920,48.92606&end=18.76455,49.57754&routeType=foot_hiking&waypoints=17.87531,48.97935;17.94948,49.02441;18.04639,49.02006;18.11306,49.05076;18.10958,49.11769;18.10639,49.17525;18.13083,49.22648;18.18844,49.28383;18.28443,49.30324;18.39106,49.32525;18.40991,49.38436;18.47793,49.41354;18.53815,49.46437;18.61454,49.49674;18.71744,49.51862)**
 
-**Přesná trasa:** stáhni [devin_jablunkov.gpx](https://raw.githubusercontent.com/xfrm74/treky/main/snp/devin_jablunkov.gpx) a otevři ho v aplikaci Mapy.com (na webu přes Moje mapy a import). Konce dnů jsou v souboru jako body.
-
 **Přesná trasa:** [devin_jablunkov.gpx](https://raw.githubusercontent.com/xfrm74/treky/main/snp/devin_jablunkov.gpx) otevři v aplikaci Mapy.com (na webu Moje mapy, import) a stáhni offline mapy. Odkazy na mapy si trasu přeplánují přes 15 bodů a mohou se od GPX lišit.
 
 ## Ověřit před cestou
 
 - [ ] Vlaky na 7. a 23. 5. a pravidla pro psa u dopravce
-- [ ] Nocleh v Bratislavě 7. 5. a řešení 1. dne
-- [ ] Ubytování v Priepasném (5. den)
-- [ ] Rezervace a pes: Pezinská Baba, Holubyho chata, Lopata, Žítková, Brumov, Kohútka, Bumbálka, Studniar
+- [ ] Nocleh v Bratislavě 7. 5.
+- [ ] Pes v Hotelu West (1. den) a v Brezové (5. den)
+- [ ] Rezervace a pes: Pezinská Baba, Kopánky, Žítková, Brumov, Kohútka, Bumbálka, Studniar
 - [ ] Otevírací doby v Hrozenkově a Střelné
 - [ ] Český úsek na mapy.com proti turistickým značkám
 - [ ] Veterinář: pas, vzteklina, antiparazitikum

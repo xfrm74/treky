@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="treky">
 <metadata><name>Devín – Jablunkov</name><desc>Data: OpenStreetMap (ODbL), cestasnp.sk</desc></metadata>
-<wpt lat="48.19932" lon="17.10777"><name>Den 1: konec, km 23</name></wpt>
+<wpt lat="48.18259" lon="17.09208"><name>Den 1: konec, km 20</name></wpt>
 <wpt lat="48.35418" lon="17.18980"><name>Den 2: konec, km 46</name></wpt>
 <wpt lat="48.48379" lon="17.31266"><name>Den 3: konec, km 70</name></wpt>
 <wpt lat="48.58290" lon="17.50159"><name>Den 4: konec, km 96</name></wpt>
-<wpt lat="48.69801" lon="17.56459"><name>Den 5: konec, km 118</name></wpt>
-<wpt lat="48.85712" lon="17.68209"><name>Den 6: konec, km 143</name></wpt>
-<wpt lat="48.94702" lon="17.80795"><name>Den 7: konec, km 164</name></wpt>
+<wpt lat="48.66961" lon="17.54072"><name>Den 5: konec, km 113</name></wpt>
+<wpt lat="48.83148" lon="17.61482"><name>Den 6: konec, km 136</name></wpt>
+<wpt lat="48.95461" lon="17.78788"><name>Den 7: konec, km 162</name></wpt>
 <wpt lat="48.98130" lon="17.88255"><name>Den 8: konec, km 181</name></wpt>
 <wpt lat="49.03092" lon="18.05688"><name>Den 9: konec, km 201</name></wpt>
 <wpt lat="49.18159" lon="18.10518"><name>Den 10: konec, km 225</name></wpt>
