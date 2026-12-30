@@ -61,9 +61,24 @@ Když spíš venku (hlavně 3. den, případně 6. den):
 - **Česko:** táboření v lese mimo vyhrazená místa zakazuje [lesní zákon](https://www.zakonyprolidi.cz/cs/1995-289).
 - Vezmi **moskytiéru** a plachtu pod sebe. V květnu může v noci být chladno a pršet (obecná zkušenost, ne data pro tuhle trasu).
 
-## Výbava
+## Výbava nalehko
 
-Tarp, moskytiéra, spacák na noci kolem nuly (rezerva), nepromokavá bunda, filtr na vodu, kapacita 3 l + voda pro psa, plynový vařič, sprej na medvědy, lékárnička i pro psa, kleštičky na klíšťata, čelovka, powerbanka, offline mapa s GPX. Zbraň ne. Očkování proti klíšťové encefalitidě zařiď včas.
+Většinu nocí máš spát pod střechou. Venku počítej hlavně se 3. nocí (altán), 6. nocí (stará útulna) a možná 4. nocí (útulna Josefa Maka může být plná). Chaty ještě potvrzené nejsou, přístřeší proto neber pryč.
+
+| Co | Nalehko |
+|---|---|
+| Přístřeší | malý lehký tarp, podložka, moskytiéra, plachta pod sebe |
+| Spacák | lehký, komfort kolem 5 °C; venku si přiber vrstvu oblečení |
+| Oblečení | jedna sada na chůzi, jedna suchá na večer, teplá vrstva, nepromokavá bunda |
+| Vaření | vařič můžeš nechat doma a mít studené jídlo |
+| Voda | filtr, kapacita 3 l pro tebe + 1–2 l pro psa |
+| Bezpečnost | sprej na medvědy, lékárnička i pro psa, kleštičky na klíšťata, čelovka |
+| Elektro | telefon s offline mapou a GPX, powerbanka, nabíječka |
+| Pes | brašny, vodítko, náhubek, miska, doklady, antiparazitikum |
+
+**Váha (můj odhad):** základ bez vody a jídla 6–7 kg. Nejtěžší to bude 2. a 7.–8. den, kdy neseš jídlo na 3–4 dny, asi 10–12 kg i s vodou. Část žrádla (asi 2 kg) dej do brašen psovi.
+
+Očkování proti klíšťové encefalitidě zařiď včas. Zbraň ne.
 
 ## Rozpočet (hrubý odhad, ceny neověřené)
 
