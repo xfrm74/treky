@@ -226,3 +226,7 @@ Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u prame
 ## Zdroje
 
 Voda, obchody, boxy a ubytování © přispěvatelé [OpenStreetMap](https://www.openstreetmap.org/copyright). Trasa a převýšení [BRouter](https://brouter.de/), slovenská část [cestasnp.sk](https://cestasnp.sk/pred/itinerar). Údaje z mapy jsem na místě ani u provozovatelů neověřil. Obecné informace: [SNP_zakladni_info.md](SNP_zakladni_info.md).
+
+### Videa pro inspiraci
+
+- [Cesta hrdinov SNP 2020, Martin Mudrík](https://www.youtube.com/watch?v=_NRrgwcKL7M) (obsah jsem neviděl)
