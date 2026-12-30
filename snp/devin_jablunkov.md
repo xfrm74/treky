@@ -9,8 +9,8 @@ Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorn
 ## Na co nezapomenout
 
 1. **Dny 2–4 jsou bez obchodu** (km 10 → 100). Z Bratislavy nes jídlo na 4 dny.
-2. **Z Myjavy (13. 5.) nes jídlo na 4 dny.** **So 15. 5.** má obchod v Hrozenkově otevřeno jen do 10:00, **po 17. 5.** ve Střelné jen do 15:30.
-3. **10. den končí jen u přístřešku** a 3. den u altánu.
+2. **Z Myjavy (13. 5.) nes jídlo na 4 dny.** V Brumově-Bylnici v pondělí ráno dokup. **So 15. 5.** má obchod v Hrozenkově otevřeno jen do 10:00, **út 18. 5.** ve Střelné jen do 12:00.
+3. **3. den končí jen u altánu**, viz Medvědi.
 4. **6. den je voda řídce:** od km 115 do útulny (km 136) není v mapě žádný pramen, asi 21 km. Vodu na večer a ráno vezmi v Myjavě.
 5. **8. 5. je státní svátek** v ČR i na Slovensku.
 
@@ -28,7 +28,7 @@ Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorn
 ## Pes
 
 - **Doklady (obecné pravidlo EU, ověř u veterináře):** pas zvířete, čip, platné očkování proti vzteklině.
-- **Žrádlo:** 300 g denně, na 17 dní 5,1 kg. Vezmi 3,6 kg a 1,5 kg pošli do **Z-BOXu u km 224** (10. den), případně do Myjavy (6. den). Ověř, jak dlouho box zásilku drží.
+- **Žrádlo:** 300 g denně, na 17 dní 5,1 kg. Vezmi 3,6 kg a 1,5 kg pošli do **Z-BOXu u km 224** (11. den), případně do Myjavy (6. den). Ověř, jak dlouho box zásilku drží.
 - **Brašny:** orientačně do 10–15 % váhy, tedy 2,3–3,5 kg i s brašnami (obecné doporučení, neověřeno).
 - **Voda:** 1–2 l navíc v rezervě, hlavně na hřebenech.
 - **Vodítko** po celé trase (zvěř, medvědi, pastevečtí psi). Na 4. a 5. stupni ochrany na Slovensku ho zákon nedovolí pustit.
@@ -42,7 +42,18 @@ Stav k 30. 12. 2026. Trasa: po SNP z Devína k Machnáči, pak hranicí a Javorn
 | 6–8 | Myjava, Nové Mesto, Trenčín | jednotky hlášení (Myjava 1, Nové Mesto 3), okres Trenčín 17 ([kanal1.sk](https://kanal1.sk/mapa-v-tychto-okresoch-hlasia-vyskyt-medvedov-niekde-su-stovky-hlaseni-odbornici-varuju)) |
 | 9–14 | Bílé Karpaty, Javorníky, Beskydy | na jaře 2026 několik medvědů v severních Bílých Karpatech a Javorníkách, stopy v Kysuckých Beskydech ([selmy.cz](https://www.selmy.cz/clanky/vysledky-zimniho-mapovani-selem-v-beskydech-kysucich-v-roce-2026/)) |
 
-Sprej na medvědy na opasku, jídlo a žrádlo mimo místo spaní, nechodit za tmy.
+Sprej na medvědy na opasku, nechodit za tmy.
+
+### Útulny, altány a tarp
+
+Statistiku o útocích u útulen nebo na spící turisty jsem nenašel. Na Slovensku eviduje jeden zoolog za roky 1998–2025 asi 4–5 útoků ročně ([presovak.sk](https://www.presovak.sk/clanky/14033/pri-presove-objavil-slovensko-britsky-zoolog-30-rokov-hlada-cestu-medzi-medvedmi-a-ludmi-utokom-mozno-predist-tvrdi)), v roce 2026 jich do začátku října bylo 26. Celosvětově je nejčastější setkání s medvědicí s mláďaty ([studie 2000–2015](https://www.nature.com/articles/s41598-019-44341-w)).
+
+Ochrana podle místa (můj úsudek, ne data): chata a penzion prakticky úplná, uzavřená útulna s dveřmi dobrá, **altán, přístřešek a tarp před medvědem žádná**.
+
+Když spíš venku (hlavně 3. den, případně 6. den):
+- Vař a jez asi 100 m od místa spaní.
+- Jídlo, žrádlo, misku a odpadky pověs do stromu nebo ulož mimo spaní.
+- Psa měj uvázaného u sebe, sprej a čelovku u hlavy.
 
 ## Tarp a spaní
 
@@ -140,21 +151,21 @@ Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u prame
 - **Spaní:** Trail Angels Kosovi, +420 732 748 975, [web](https://kosovisidonie.cz/). Rekreační centrum Pohoda, +420 606 422 564, [web](https://www.rcpohoda.cz/).
 - **Pozor:** Zavolej předem, ať tě čekají i se psem.
 
-### Den 10: po 17. 5. → Střelná
+### Den 10: po 17. 5. → Študlov
 
-- **Trasa:** 24 km (km 201–225), nahoru cca 1060 m, nejvýš 782 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.05688,49.03092&end=18.10518,49.18159&routeType=foot_hiking&waypoints=18.07431,49.02984;18.08815,49.03476;18.10196,49.04450;18.11655,49.05407;18.12433,49.06517;18.12490,49.07525;18.11456,49.08541;18.11456,49.09665;18.10956,49.11060;18.10828,49.12349;18.09929,49.13433;18.09463,49.14486;18.09910,49.15375;18.09588,49.16464;18.10424,49.17507)
-- **Voda:** míst s vodou v mapě: 6, nejdelší úsek bez nich cca 11 km (km 211–222). Například: studánka U mloka (222), Střelenská voda (225).
-- **Jídlo:** Střelná: COOP (km 223) **v pondělí jen do 15:30**, pekařství (km 224). **Vyraz brzy** a nakup na 2–3 dny. Z-BOX na km 224 (žrádlo).
-- **Spaní:** **Jen přístřešek** (Turistická zvonice Střelná). Dál: Turistická ubytovna (km 219) nebo Antarik (km 233).
-- **Pozor:** Dlouhé stoupání. Javorníky: na jaře 2026 tu byli medvědi.
+- **Trasa:** 19 km (km 201–220), nahoru cca 966 m, nejvýš 782 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.05688,49.03092&end=18.09480,49.15280&routeType=foot_hiking&waypoints=18.07033,49.02994;18.08138,49.03384;18.09450,49.03812;18.10524,49.04749;18.11594,49.05380;18.12232,49.06208;18.12815,49.07190;18.12148,49.07859;18.11440,49.08689;18.11456,49.09665;18.11180,49.10780;18.10998,49.11740;18.10699,49.12746;18.09922,49.13527;18.09350,49.14406)
+- **Voda:** míst s vodou v mapě: 4, nejdelší úsek bez nich cca 9 km (km 211–220).
+- **Jídlo:** **Na trase žádný.** V Brumově-Bylnici dokup v pondělí ráno (obchody jsou dál od trasy, neověřeno).
+- **Spaní:** Obecní turistická ubytovna Študlov 162 (km 220, 0,8 km stranou), +420 731 761 138 (všední dny 8–15 h), [popis](https://www.visit-valassko.cz/turisticka-ubytovna-Studlov). 330 Kč za noc (údaj z katalogu), **pes po domluvě**.
+- **Pozor:** Krátký, ale kopcovitý den. Správce volej pár dní předem, ne až ten den.
 
 ### Den 11: út 18. 5. → Kohútka
 
-- **Trasa:** 21 km (km 225–246), nahoru cca 891 m, nejvýš 912 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.10518,49.18159&end=18.23162,49.29434&routeType=foot_hiking&waypoints=18.11166,49.19039;18.12743,49.19445;18.13036,49.20004;18.12335,49.20832;18.12572,49.21679;18.13202,49.22761;18.13839,49.23783;18.14476,49.24834;18.15933,49.25404;18.16979,49.26191;18.18199,49.26864;18.18463,49.27934;18.19366,49.28736;18.20025,49.29176;18.21570,49.29342)
-- **Voda:** míst s vodou v mapě: 3, nejdelší úsek bez nich cca 12 km (km 225–237). Například: Střelenská voda (225), Studánka u Fujeríků (237), Brtíška (238).
-- **Jídlo:** COOP Jednota a Enapo u km 226–232 (asi 1 km stranou). Potom až km 276 obchod není.
+- **Trasa:** 26 km (km 220–246), nahoru cca 985 m, nejvýš 912 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.09480,49.15280&end=18.23162,49.29434&routeType=foot_hiking&waypoints=18.09926,49.16287;18.10149,49.17416;18.10464,49.18023;18.11509,49.18999;18.13334,49.19560;18.12528,49.20612;18.12574,49.21515;18.13321,49.22852;18.13952,49.24151;18.15226,49.25204;18.16525,49.26089;18.18277,49.26878;18.18611,49.28193;18.19782,49.28742;18.21187,49.29335)
+- **Voda:** míst s vodou v mapě: 4, nejdelší úsek bez nich cca 12 km (km 225–237). Například: studánka U mloka (222), Střelenská voda (225), Studánka u Fujeríků (237), Brtíška (238).
+- **Jídlo:** Střelná: COOP (km 223) **v úterý jen 6:30–12:00**, pekařství (km 224). Z-BOX na km 224 (žrádlo). Dále COOP Jednota a Enapo u km 226–232 (asi 1 km stranou). Potom až km 276 obchod není.
 - **Spaní:** Horský hotel Kohútka, +420 571 451 790, [web](https://www.kohutka.cz/). Dále Portáš ([web](https://www.hotelportas.cz/), **v mapě označen bez psů**), Javorka ([web](http://javorka.cz/)), Jasoň ([web](https://www.rksting.cz/jason/)).
-- **Pozor:** Hřeben Javorníků, medvěda nelze vyloučit.
+- **Pozor:** Dlouhý den (26 km). Hřeben Javorníků, medvěda nelze vyloučit.
 
 ### Den 12: st 19. 5. → Bumbálka
 
@@ -191,9 +202,9 @@ Kilometry nezahrnují odbočky ke spaní a obchodům. Číslo v závorce u prame
 
 - [ ] Vlaky na 7. a 23. 5. a pravidla pro psa u dopravce
 - [ ] Nocleh v Bratislavě 7. 5.
-- [ ] Pes v Hotelu West (1. den) a v Brezové (5. den)
+- [ ] Pes v Hotelu West (1. den), v Brezové (5. den) a ve Študlově (10. den)
 - [ ] Rezervace a pes: Pezinská Baba, Kopánky, Žítková, Brumov, Kohútka, Bumbálka, Studniar
-- [ ] Otevírací doby v Hrozenkově a Střelné
+- [ ] Otevírací doby v Hrozenkově a Střelné, obchod v Brumově
 - [ ] Český úsek na mapy.com proti turistickým značkám
 - [ ] Veterinář: pas, vzteklina, antiparazitikum
 
