@@ -71,6 +71,7 @@ Většinu nocí máš spát pod střechou. Venku počítej hlavně se 3. nocí (
 | Spacák | lehký, komfort kolem 5 °C; venku si přiber vrstvu oblečení |
 | Oblečení | jedna sada na chůzi, jedna suchá na večer, teplá vrstva, nepromokavá bunda |
 | Vaření | vařič můžeš nechat doma a mít studené jídlo |
+| Chůze | turistické hole (poslouží i k tarpu), nízké návleky, nepromokavé ponožky, pončo (i jako podložka), špunty do uší |
 | Voda | filtr, kapacita 3 l pro tebe + 1–2 l pro psa |
 | Bezpečnost | sprej na medvědy, lékárnička i pro psa, kleštičky na klíšťata, čelovka |
 | Elektro | telefon s offline mapou a GPX, powerbanka, nabíječka |
