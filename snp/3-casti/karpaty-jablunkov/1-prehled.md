@@ -2,6 +2,8 @@
 
 **311 km za 14 dní: po SNP z Devína k Machnáči, pak hranicí, Javorníky a Beskydy do Jablunkova.** Stoupání cca 10 100 m, nejvýš 26 km denně.
 
+**[Přehledová mapa](0-mapa.md).** Z cíle v Jablunkově je to na nádraží **Návsí ještě cca 2 km**, tam staví IC do Prahy (GPX už tam vede).
+
 Dny: [Slovensko 1–7](2-slovensko.md), [Česko 8–14](3-cesko.md). Termín, telefony a rozpočet: [můj trek 2027](4-muj-trek-2027.md).
 
 ## Na co nezapomenout

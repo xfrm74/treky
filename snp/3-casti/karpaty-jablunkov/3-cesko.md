@@ -53,7 +53,7 @@ Kilometry jsou od Devína a nezahrnují odbočky. **Vodu nikdo neověřil**, fil
 ### Den 14: pá 21. 5. → Jablunkov
 
 - **Trasa:** 23 km (km 288–311), nahoru cca 693 m, nejvýš 1067 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.57268,49.46500&end=18.76455,49.57754&routeType=foot_hiking&waypoints=18.57629,49.47352;18.58479,49.48410;18.59869,49.49192;18.61365,49.49704;18.63284,49.49838;18.64978,49.50147;18.66798,49.50335;18.68409,49.50665;18.70191,49.51177;18.71728,49.51852;18.71960,49.53038;18.73175,49.53778;18.73099,49.54970;18.74035,49.55947;18.75335,49.56841)
-- **Pozor:** Poslední sestup.
+- **Pozor:** Poslední sestup. Na nádraží Návsí (IC do Prahy) je to z cíle ještě cca 2 km.
 - **Voda:** míst s vodou v mapě: 6, nejdelší úsek bez nich cca 8 km (km 297–305). Například: prameniště (296), Prameniště Humanita (310), Prameniště V Arboretu (310).
 - **Jídlo:** Jablunkov: Albert, Penny (do 20:00), Billa a další.
 - **Spaní:** Cíl. Na noc Hotel Bullawa, Stará Ameryka ([web](https://www.hotelameryka.cz/)) nebo K3 (+420 775 100 651, [web](https://k3-instalmont.cz/)).
