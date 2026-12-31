@@ -19,7 +19,22 @@ Všude se zeptej na psa a volné místo.
 |---|---|---|
 | pá 7. 5. | Praha – Bratislava přímým vlakem (asi 4 h), pak MHD na Devín | čas na květen 2027 neověřen |
 | pá 7. 5. | přespání v Bratislavě nebo na Devíně se psem | nutné najít a rezervovat |
-| ne 23. 5. (nebo už so 22. 5.) | Jablunkov (stanice Návsí) – Praha; agregátor uvádí přímé spoje RegioJet, asi 3,5–4 h ([omio](https://www.omio.com/trains/prague/ostrava)) | neověřeno u dopravce |
+| ne 23. 5. | Návsí (Jablunkov) – Praha: **IC 142 v 11:20** nebo IC 140 v 15:20 | ✔ jízdní řád 2027, ověř výluky |
+
+### Přímé vlaky do Prahy v neděli
+
+| Návsí | Třinec centrum | Vlak |
+|---|---|---|
+| 6:34 | 6:45 | RegioJet 1006 |
+| 7:20 | 7:26 | ČD IC 144 |
+| 7:53 | 8:05 | RegioJet 1008 |
+| nestaví | 10:03 | RegioJet 1010 |
+| nestaví | 10:20 | Leo Express 1258 |
+| **11:20** | 11:26 | **ČD IC 142** |
+| nestaví | 12:03 | RegioJet 1012 |
+| **15:20** | 15:26 | **ČD IC 140** |
+
+✔ [Jízdní řád 320 na rok 2027](https://www.cd.cz/jizdni-rad/tratove-jizdni-rady/files/k320-zmena-za-tisku.pdf). ? Jízda do Prahy asi 4–4,5 h. Pozdější rychlíky nemají v tabulce uvedenou Prahu, počítej s přestupem v Ostravě. U RegioJetu a Leo Expressu ověř pravidla pro psa.
 
 Pravidla pro psa: [doprava](../../1-obecne/7-doprava.md).
 
@@ -43,7 +58,7 @@ Výbava: [seznam nalehko](../../1-obecne/6-vybava.md). Venku počítej hlavně s
 
 ## Ověřit před cestou
 
-- [ ] Vlaky na 7. a 23. 5. a pravidla pro psa u dopravce
+- [ ] Vlak na 7. 5., výluky na 23. 5. a pravidla pro psa u dopravce
 - [ ] Nocleh v Bratislavě 7. 5.
 - [ ] Pes v Hotelu West (1. den), v Brezové (5. den) a ve Študlově (10. den)
 - [ ] Rezervace a pes: Pezinská Baba, Kopánky, Žítková, Brumov, Kohútka, Bumbálka, Studniar
