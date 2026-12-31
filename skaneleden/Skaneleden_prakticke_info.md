@@ -1,6 +1,6 @@
 # Skåneleden: spaní, vaření, zásoby, cesta
 
-Stav k 29. 12. 2026. Cesta s kolií a tarpem z Prahy.
+Stav k 31. 12. 2026. Cesta s kolií a tarpem z Prahy.
 
 ## 1. Spaní: stan a tarp
 
@@ -102,6 +102,7 @@ Stav k 29. 12. 2026. Kajuta pro psa je navíc.
 - Auto do výšky 2,5 m a délky 6 m.
 - Ceny „od“ se liší podle termínu. Na termín treku si je ověř v rezervaci.
 - TT-Line: cenu s autem jsem nenašel, web čtení odmítá.
+- **Běžný ceník (bez akce):** auto do 6 m s řidičem 479–616 PLN za cestu plus příplatky 45,22 PLN na osobu, tedy cca 2 900–3 660 Kč. Platí nejdéle do 31. 1. 2027 a vztahuje se k lodi Epsilon. Ceny na květen 2027 nejsou zveřejněné. Zdroj (čteno 31. 12. 2026): [Unity Line: passenger travel](https://www.unityline.eu/offer/passenger-travel-on-ferries-to-trelleborg).
 - Zdroje: [Unity Line: ceník](https://www.unityline.eu/price-list), [Unity Line: zvířata](https://www.unityline.pl/oferty/oferty-indywidualne/zwierzak-na-pokladzie), [TT-Line: FAQ](https://www.ttline.com/en/faq/).
 
 ### Autem přes mosty (bez trajektu)
@@ -123,6 +124,9 @@ Spotřeba 10 l/100 km, cena paliva 38 Kč/l je předpoklad. Kilometry jsou odhad
 |---|---|---|---|---|
 | Mosty | 2 300 | 8 740 Kč | 4 180–4 720 Kč | cca 12 900–13 500 Kč |
 | Trajekt ze Świnoujście | 1 000 | 3 800 Kč | 5 330–5 640 Kč (zimní nabídka) | cca 9 100–9 400 Kč |
+| Trajekt ze Świnoujście | 1 000 | 3 800 Kč | 8 360–9 870 Kč (běžný ceník) | cca 12 200–13 700 Kč |
+
+Lístek zahrnuje 2× kajutu pro psa za 1 280 Kč. **Za běžné ceny vychází trajekt zhruba stejně jako mosty.** Kilometry jsou počítané pro Trelleborg, ne pro Sölvesborg.
 
 ## 7. Parkování
 
@@ -130,7 +134,7 @@ Spotřeba 10 l/100 km, cena paliva 38 Kč/l je předpoklad. Kilometry jsou odhad
 |---|---|---|
 | Trelleborg | Svenstorpsgatan 11 (Aimo) | 130 Kč/den, 520 Kč/7 dní, 1 090 Kč/30 dní |
 | Trelleborg | přístav (Aimo) | 1 310 Kč/7 dní |
-| Sölvesborg | dlouhodobé | zdarma do 14 dnů, někde s parkovacím kotoučem |
+| Sölvesborg | jen zóny „2 veckor“ na [mapě obce](https://solvesborg.se/trafik-och-resor/trafik/parkering.html) | zdarma do 14 dnů (Visit Blekinge), jinde 3 h až 1 týden |
 | Vittsjö | u nádraží, nejvýš 7 dní v kuse | poplatek neuveden |
 | Kristianstad | Norra Kasern, Norra Kaserngatan 1, do 14 dnů | 65 Kč/den |
 | Ystad | obecní dlouhodobá parkoviště, do 30 dnů | 11 Kč/h, 44 Kč/den |

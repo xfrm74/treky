@@ -19,15 +19,21 @@ Květen 2027 (volný celý měsíc), v červnu už ne. Návrh: odjezd 7. 5., tre
 - `Skaneleden_prehled.md`: srovnání větví a tras na 250 km
 - `Skaneleden_prakticke_info.md`: spaní, vaření, zásoby, pes, cesta, parkování, návrat
 
-## Stav (29. 12. 2026)
+## Stav (31. 12. 2026)
 Seznamy etap SL1 až SL7 jsou porovnané se skaneleden.se. Detail u variant a neprošlých úseků není stejný jako u hlavních etap.
 
 Ověřeno přímo na zdrojích: pes ve Skånetrafiken, parkování (Vittsjö, Kristianstad, Ystad), rezervace na SL2. Ceny kajut, TT-Line a část vody a variant jsou jen z vyhledávání.
 
 ## Otevřené body
+Varianta F:
+- poloha dvoutýdenního parkoviště v Sölvesborgu (mapa obce; z cloudu neprošlo ověření certifikátu)
+- voda na tábořišti Göingeåsen (den 10) nenalezena
+- jízdní řád Höör – Sölvesborg na 22. 5. 2027
+
+Obecné:
 - cena trajektu s autem na termín treku (známé jsou jen zimní nabídky do 28. 2. 2027), cena psí kajuty u TT-Line, volná kajuta
 - zkontrolovat, zda je seznam rezervací na SL2 úplný
-- voda a přístřešky: SL2 mezi Höörem a Torupem (Häckeberga bez vody, Höghult nepitná), SL6 10A, SL3 etapa 13; zajímavosti u variant
+- jen pro jiné varianty než F, voda a přístřešky: SL2 mezi Höörem a Torupem (Häckeberga bez vody, Höghult nepitná), SL6 10A, SL3 etapa 13; zajímavosti u variant
 - úplný ceník Unity Line (on-line.unityline.pl) spojení z cloudu přerušuje; ttline.com vrací 403
 
 ## Pravidla práce
