@@ -75,7 +75,7 @@ Zatím ne, varianta není vybraná.
 | Lisabon (Sete Rios) → Porto Covo | přímý bus Rede Expressos nebo EVA, 4–5 h (ověř, zdá se to dlouhé) |
 | Uvnitř regionu | Rodoviária do Alentejo jen v pracovní dny, taxi cca 1 €/km |
 | Sagres → Lagos | 3 přímé spoje denně, cca 35 min (ověř jízdní řád) |
-| Lagos → Lisabon | spoj jede cca 1 h (ověř, na tu vzdálenost je to podezřele málo) |
+| Lagos → Lisabon | „hodinový spoj“: nejspíš odjezdy každou hodinu, ne hodina jízdy (ověř) |
 
 **Se psem [dohledáno]**
 - **Bus (Rede Expressos):** malý pes v boxu. Pravidlo pro velkého jsem nenašel, zavolej: +351 21 75 24 524 (ověř).
@@ -125,7 +125,7 @@ Kurz ČNB 31. 12. 2026: **1 € = 24,50 Kč** **[dohledáno]**.
 - **Délka Fishermen's:** 230 km a 11–13 dní proti oficiálním 226,5 km a 13 etapám. Počítej s oficiálními.
 - **Historical Way:** 120 km proti oficiálním 263 km.
 - **„Nesmí se stanovat“:** potvrzeno jako zákaz divokého kempování. Kempy jsou v pořádku.
-- **Doprava:** časy Lisabon → Porto Covo (dlouhé) a Lagos → Lisabon (krátké) vypadají podezřele.
+- **Doprava:** 4–5 h z Lisabonu do Porto Covo vypadá dlouhé. U Lagos → Lisabon není jasné, jestli „hodinový“ znamená četnost, nebo dobu jízdy.
 
 **Na trase**
 - Pád z útesu, nevhodné při závratích **[dohledáno]**.
