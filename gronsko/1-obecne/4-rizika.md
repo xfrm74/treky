@@ -19,7 +19,7 @@
 | Vedro | hlavně Kangerlussuaq v červenci (?) | voda, čepice |
 | Nemoc, úraz | daleko od lékaře | lékárnička, plán návratu |
 
-- **Sprej na medvěda je v Grónsku zakázán** (správa ACT). Zbraň na ACT ani podle správy neber.
+- **Sprej na medvěda je v Grónsku zakázán** (správa ACT). S puškou se na ACT podle správy nechodí.
 - Statistiku úrazů turistů jsem nenašel. Na ACT bylo v roce 2023 šest záchranných akcí, jedné se může účastnit až 18 lidí.
 
 ## Prevence

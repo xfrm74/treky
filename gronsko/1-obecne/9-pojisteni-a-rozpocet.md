@@ -24,7 +24,7 @@ Povolení a přísné limity platí pro expedice (národní park, ledovec, odleh
 
 | Položka | Kč |
 |---|---|
-| Lodě (Qaqortoq → Narsarsuaq → Qassiarsuk, Narsaq → Itilleq, ceny 2026) | ~6 200 |
+| Lodě (Qaqortoq → Narsarsuaq → Qassiarsuk, Narsaq → Itilleq, ceny 2026) | ~6 050 |
 | Letenky Praha – Qaqortoq | nezjištěno |
 | Hostely, kempy | nezjištěno |
 | Jídlo a palivo | nezjištěno |

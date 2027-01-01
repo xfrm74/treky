@@ -29,7 +29,7 @@
 | 20–21 | Qaqortoq → Praha |
 
 - Proti tvé rešerši: přílet je do **Qaqortoqu**, ne do Narsarsuaqu.
-- Druhý trek jdu obráceně (Igaliku → Qaqortoq), aby skončil u letiště. Popis Topas vede opačně, neznačené úseky si projdi v mapě (?).
+- Druhý trek navrhuju obráceně (Igaliku → Qaqortoq), aby skončil u letiště. Popis Topas vede opačně, neznačené úseky si projdi v mapě (?).
 - Termín letů a lodí přizpůsob dni. Icelandair nelétá denně.
 - Delší jih (Nanortalik, Tasermiut) jsem nezkoumal.
 
