@@ -99,6 +99,10 @@ function render() {
   for (const t of main.querySelectorAll('table')) {
     const box = document.createElement('div'); box.className = 'table'; t.replaceWith(box); box.append(t);
   }
+  for (const img of main.querySelectorAll('img[src]')) {
+    const url = new URL(img.getAttribute('src'), 'https://x/' + encodePath(path));
+    if (url.host === 'x') img.src = url.pathname.slice(1);
+  }
   for (const a of main.querySelectorAll('a[href]')) {
     const url = new URL(a.getAttribute('href'), 'https://x/' + encodePath(path));
     const target = decodeURIComponent(url.pathname.slice(1));

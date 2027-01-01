@@ -1,6 +1,6 @@
 // Ukládá samotnou aplikaci pro běh bez signálu. Texty treků drží stránka v localStorage.
-const CACHE = 'treky-app-v3';
-const SHELL = ['./', 'index.html', 'marked.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'treky-app-v4';
+const SHELL = ['./', 'index.html', 'marked.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'caminos/mapa-tras.jpg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

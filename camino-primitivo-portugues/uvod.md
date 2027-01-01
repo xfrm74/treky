@@ -1,6 +1,6 @@
 # Camino Primitivo a Portugués – trek se psem 2027
 
-Stav k 1. 1. 2027. Zpracováno z dodaného souhrnu (listopad 2026), jeho tvrzení nejsou znovu ověřená. **(ověř)** = nejisté, **(?)** = můj odhad nebo upozornění.
+Stav k 1. 1. 2027. Zpracováno z dodaného souhrnu (listopad 2026) a z [přehledu tras Camino](../caminos/uvod.md), jejich tvrzení nejsou znovu ověřená. **(ověř)** = nejisté, **(?)** = můj odhad nebo upozornění.
 
 ## TL;DR – co čekat
 
@@ -52,17 +52,23 @@ Stav k 1. 1. 2027. Zpracováno z dodaného souhrnu (listopad 2026), jeho tvrzen�
 
 | Varianta | Km | Dny (?) | Nahoru | Obtížnost (?) | V zimě se psem |
 |---|---|---|---|---|---|
-| A. Primitivo (Oviedo – Santiago) | cca 320 | 13–15 | nezjištěno | vyšší | náročné |
+| A. Primitivo (Oviedo – Santiago) | cca 290 | 13–15 | nezjištěno | vyšší | náročné |
 | B. Portugués centrální (z Porta) | cca 240 | 10–12 | nezjištěno | nízká | schůdnější |
 | C. Portugués pobřežní (z Porta) | cca 280 | 12–14 | nezjištěno | nízká | schůdnější |
 
 **A. Primitivo**
+- Původní a nejpřímější cesta z Ovieda přes Lugo; kopcovitá, počasí nepředvídatelné.
+- Asi 64 km před Santiagem se napojuje na Camino Francés (ověř; stopa níž jde až do Melide, cca 53 km před cílem (?)).
+- Délka: 290 km podle přehledu tras; etapy ve stopě dávají 259 km do Melide, celkem tedy spíš cca 310 km (?).
 - Hřeben Hospitales kolem 1 100 m (ověř, nejspíš i o něco víc (?)).
 - Za špatného počasí nižší varianta přes Pola de Allande.
 - Po listopadu otevřeno velmi málo. Jeden poutník v lednu 2022 přesto po každé etapě něco našel; volat předem.
 - Za Lugem bývají kolem Vánoc jen některé obecní albergues (San Román, As Seixas).
 
 **B a C. Portugués**
+- Celá trasa začíná v Lisabonu (cca 610 km), tady se počítá s úsekem z Porta.
+- Druhé nejoblíbenější Camino, vede přes Pontevedru a Padrón, poměrně rovinaté.
+- Centrální je lépe značená, s hustšími službami, vede vesnicemi a vinicemi; pobřežní je klidnější. Spojují se ve Španělsku.
 - Hustá síť obcí, obchod nebo bar každých pár km.
 - Pobřežní: obecní albergues bývají otevřené i v zimě, nejvíc kempů.
 - V Portugalsku dost levných pensão a residencial.
@@ -221,6 +227,7 @@ Zdroj stop: [OpenStreetMap](https://www.openstreetmap.org/relation/19298101) (OD
 
 ## Zdroje
 
+- [The Map Spy: přehled tras Camino (video)](http://www.youtube.com/watch?v=EegGb4on4Xw)
 - [Camino forum: December/January](https://www.caminodesantiago.me/community/threads/walking-the-camino-in-december-january.37261/post-359552)
 - [Camino forum: Primitivo February 2024](https://caminodesantiago.me/community/posts/1319472)
 - [Camino forum: Primitivo in December](https://www.caminodesantiago.me/community/goto/post?id=794174)
