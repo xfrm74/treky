@@ -49,9 +49,9 @@ Pravidla pro psa: [doprava](../../1-obecne/7-doprava.md).
 
 - **Žrádlo:** 300 g denně, na 17 dní 5,1 kg. Vezmi 3,6 kg a 1,5 kg pošli do **Z-BOXu u km 224** (11. den), případně do Myjavy (6. den). Ověř, jak dlouho box zásilku drží.
 
-- ? Nejtěžší budou 2. a 7.–8. den (jídlo na 3–4 dny), asi 10–12 kg i s vodou. Asi 2 kg žrádla dej do brašen psovi.
+- ? Nejtěžší budou 2. a 6.–7. den (jídlo na 3–4 dny), asi 10–12 kg i s vodou. Asi 2 kg žrádla dej do brašen psovi.
 
-Výbava: [seznam nalehko](../../1-obecne/6-vybava.md). Venku počítej hlavně se 3., 6. a možná 4. nocí.
+Výbava: [seznam nalehko](../../1-obecne/6-vybava.md). Venku počítej hlavně se 3., 6. a možná 4. nocí. **Tarp mimo vyhrazená místa v lese legální není** ([spaní](../../1-obecne/3-spani.md)), u altánu a útulen ověř, zda se tam smí stanovat, a měj náhradní nocleh.
 
 ## Rozpočet (?)
 

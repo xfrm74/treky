@@ -4,7 +4,7 @@
 
 - **Dny 8–14:** Kopánky → Jablunkov, km 162–311, po hranici, přes Javorníky a Beskydy.
 - **Nejtěžší:** 11. den (26 km, 985 m nahoru).
-- **Jídlo:** málo obchodů a krátké otevírací doby (Hrozenkov v sobotu do 10:00, Střelná v úterý do 12:00).
+- **Jídlo:** málo obchodů a krátké otevírací doby (Hrozenkov v sobotu do 10:00, s tím nepočítej; Střelná v úterý do 12:00).
 - **Voda:** nejdelší úsek bez ní cca 12 km (11. den).
 - **Spaní:** pod střechou každou noc, zavolat předem a zeptat se na psa.
 
@@ -15,7 +15,7 @@ Kilometry jsou od Devína a nezahrnují odbočky. **Vodu nikdo neověřil**, fil
 - **Trasa:** 19 km (km 162–181), nahoru cca 536 m, nejvýš 787 m n. m. [Mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=17.78788,48.95461&end=17.88255,48.98130&routeType=foot_hiking&waypoints=17.79920,48.95071;17.81200,48.94510;17.82637,48.94106;17.83378,48.93690;17.84618,48.93031;17.85845,48.92518;17.87252,48.92392;17.88707,48.92730;17.88647,48.93250;17.88159,48.94214;17.87931,48.94927;17.87896,48.95833;17.86901,48.96449;17.87089,48.96523;17.87501,48.97514)
 - **Pozor:** Útulna Míša (km 171) je dostupná po 18. hodině (cestasnp). Krátký den, vhodný i na odpočinek psa.
 - **Voda:** míst s vodou v mapě: 5, nejdelší úsek bez nich cca 6 km (km 172–178).
-- **Jídlo:** Starý Hrozenkov (km 178): Coop **v sobotu jen 7:00–10:00**, vedle Bala potraviny (doba neznámá). Nespoléhej na ně.
+- **Jídlo:** Starý Hrozenkov (km 178): Coop **v sobotu jen 7:00–10:00**, vedle Bala potraviny (doba neznámá). Na sobotní Coop bys musel vyjít velmi brzy (16 km od startu). Nespoléhej na ně, jídlo měj z Myjavy.
 - **Spaní:** Hotel Kopanice, +420 572 631 663. Dále Penzion Žítková a tábořiště Hutiska ([popis](https://www.mapotic.com/lokality-hnuti-brontosaurs/61226-zitkova-hutiska)).
 
 ### Den 9: ne 16. 5. → Brumov-Bylnice

@@ -56,7 +56,7 @@ Kilometry jsou od Devína a nezahrnují odbočky. **Vodu nikdo neověřil**, fil
 - **Pozor:** **V Myjavě naber vodu i na večer a ráno.** U útulny vodu v mapě nevidím, další pramen je u km 138.
 - **Voda:** míst s vodou v mapě: 2, nejdelší úsek bez nich cca 21 km (km 115–136). Například: Studnička U Vodníka (113).
 - **Jídlo:** Myjava (km 125–127: Terno, Lidl, Billa, Tesco, COOP). **Nakup na 4 dny** (pá až po dopoledne). Z-BOXy na km 125–126.
-- **Spaní:** Útulna u km 136 (0,8 km stranou): starší, dřevěná podlaha, 4–5 lidí (cestasnp). Počítej s nocí pod tarpem, pokud bude plno.
+- **Spaní:** Útulna u km 136 (0,8 km stranou): starší, dřevěná podlaha, 4–5 lidí (cestasnp). Pokud bude plno, hrozí noc pod tarpem; mimo vyhrazené místo to v lese legální není ([spaní](../../1-obecne/3-spani.md)), měj náhradu.
 
 ### Den 7: pá 14. 5. → Kopánky
 

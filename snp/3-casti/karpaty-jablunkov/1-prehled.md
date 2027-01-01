@@ -19,7 +19,7 @@ Dny: [Slovensko 1–7](2-slovensko.md), [Česko 8–14](3-cesko.md). Termín, te
 ## Na co nezapomenout
 
 1. **Dny 2–4 jsou bez obchodu** (km 10 → 100). Z Bratislavy nes jídlo na 4 dny.
-2. **Z Myjavy (13. 5.) nes jídlo na 4 dny.** V Brumově-Bylnici v pondělí ráno dokup. **So 15. 5.** má obchod v Hrozenkově otevřeno jen do 10:00, **út 18. 5.** ve Střelné jen do 12:00.
+2. **Z Myjavy (13. 5.) nes jídlo na 4 dny.** V Brumově-Bylnici v pondělí ráno dokup. **So 15. 5.** zavírá obchod v Hrozenkově v 10:00, je 16 km od startu etapy, takže s ním nepočítej (zásoba z Myjavy vystačí do pondělí). **út 18. 5.** ve Střelné jen do 12:00.
 3. **3. den končí jen u altánu**, viz [medvědi](../../1-obecne/4-medvedi-a-rizika.md).
 4. **6. den je voda řídce:** od km 115 do útulny (km 136) není v mapě žádný pramen, asi 21 km. Vodu na večer a ráno vezmi v Myjavě.
 5. **8. 5. je státní svátek** v ČR i na Slovensku.

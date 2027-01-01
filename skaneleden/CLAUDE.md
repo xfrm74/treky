@@ -9,12 +9,12 @@ Zhruba 250 km sólo po Skåneleden (jižní Švédsko), se psem (hladkosrstá ko
 Řídí sám, spotřeba auta 10 l/100 km. Po cestě tam a zpět možná bude přes den pracovat na dálku a řídit jen odpoledne. Na treku nepracuje, chodí celé dny.
 
 ## Termín
-Květen 2027 (volný celý měsíc), v červnu už ne. Návrh: odjezd 7. 5., trek 10.–21. 5., rezerva do 31. 5.
+Květen 2027 (volný celý měsíc), v červnu už ne. Návrh: odjezd 7. 5., trek 9.–21. 5. (varianta F), rezerva do 31. 5.
 
 ## Soubory
 - `Skaneleden_SL1.md` až `Skaneleden_SL7.md`: jednotlivé větve
 - `Skaneleden_SL4_az_SL7_highlights.md`: zajímavosti SL4 až SL7
-- `Skaneleden_plan_E.md`: vybraná varianta po dnech (hodně zeleně, Åstorp – Trelleborg)
+- `Skaneleden_plan_E.md`: náhradní varianta po dnech (hodně zeleně, Åstorp – Trelleborg)
 - `Skaneleden_plan_F.md`: **vybraná varianta** po dnech (Sölvesborg – Höör), mapa https://mapy.com/s/daruvuluze
 - `Skaneleden_prehled.md`: srovnání větví a tras na 250 km
 - `Skaneleden_prakticke_info.md`: spaní, vaření, zásoby, pes, cesta, parkování, návrat

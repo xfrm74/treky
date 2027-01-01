@@ -20,6 +20,8 @@ Stav k 31. 12. 2026. Cca 240 km, 13 dní. SL1 etapy 1–10 a SL2 etapy 1–7. Se
 
 **Vybraná varianta.** Tvoje mapa: https://mapy.com/s/daruvuluze
 
+Sloupec „km“ jsou délky etap z oficiálních přehledů, „km ze stopy“ délka podle GPX. Nejvíc se liší den 9 (20 vs. 16,8 km).
+
 Stopa dává cca 238 km. Odkaz „mapa“ vede body ze stopy a mezi nimi může jít jinudy. Přesné jsou soubory GPX.
 
 ## Obchody

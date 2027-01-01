@@ -16,8 +16,11 @@ Stav k 29. 12. 2026. Shrnutí souborů jednotlivých větví, zdroje jsou v nich
 
 ## Varianty na 250 km
 
+**Vybraná je [varianta F](Skaneleden_plan_F.md)**, ostatní jsou pro srovnání.
+
 | Varianta | km | Auto a parkování | Plusy | Mínusy |
 |---|---|---|---|---|
+| **F: SL1 Sölvesborg → Vittsjö, SL2 → Höör** | cca 240 | Sölvesborg, zóna na 2 týdny | severovýchod Skåne, méně osídlený (úsudek) | den 10 má 34,5 km; zpět k autu vlakem |
 | A: SL2 Vittsjö → Trelleborg | cca 244 | Trelleborg, cca 1 090 Kč za 30 dní | nejjednodušší logistika, končíš u auta | stanování a voda na jihu |
 | B: SL1 Sölvesborg → Torekov | cca 249 | Sölvesborg, zdarma do 14 dnů | klid, moře na konci | přejezd od trajektu; návrat busem a vlaky |
 | C: SL6 + SL3 | cca 251 | nedořešeno | pestrá krajina | start v Simontorpu neověřen; slabé zásobování |

@@ -128,6 +128,8 @@ Spotřeba 10 l/100 km, cena paliva 38 Kč/l je předpoklad. Kilometry jsou odhad
 
 Lístek zahrnuje 2× kajutu pro psa za 1 280 Kč. **Za běžné ceny vychází trajekt zhruba stejně jako mosty.** Kilometry jsou počítané pro Trelleborg, ne pro Sölvesborg.
 
+**Varianta F (start v Sölvesborgu), můj odhad:** k trajektu z Trelleborgu a zpět přibude asi 330 km, tedy cca 1 250 Kč paliva. Trajekt pak vychází cca 10 350–10 650 Kč (zimní nabídka) nebo 13 450–14 950 Kč (běžný ceník). Vlak Höör – Sölvesborg není započítán.
+
 ## 7. Parkování
 
 | Místo | Parkoviště | Cena |
