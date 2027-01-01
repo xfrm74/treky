@@ -6,7 +6,7 @@
 
 - ~ Potoky, řeky a jezírka jsou „pravděpodobně pitné, ale netestované“, doporučuje se převaření.
 - ~ V létě 2024 na severu Laponska vyschly všechny malé potoky a jezírka. Na fjellech nes zásobu (?).
-- ? Na osobu 2 l na cestu, v horku 3 l; pes 1 l a víc.
+- ? Na osobu 2 l na cestu, v horku 3 l.
 
 ## Jídlo a zásoby
 

@@ -1,6 +1,6 @@
 # Spaní, tarp a oheň
 
-**U Saariselkä a Kiilopää stanovat jen u chat, přístřešků a ohnišť. V odlehlé zóně skoro kdekoli. Se psem počítej jen se stanem nebo tarpem.**
+**U Saariselkä a Kiilopää stanovat jen u chat, přístřešků a ohnišť. V odlehlé zóně skoro kdekoli. Bez psa jdou využít i rezervovatelné chaty.**
 
 ## Kde stanovat ✔
 
@@ -17,7 +17,7 @@
 
 ## Tarp
 
-Legální je tam, kde stan (?). V srpnu s moskytiérou pod tarpem, jinak stan se sítí. Nad hranicí lesa vítr, stav v závětří (?).
+Legální je tam, kde stan (?). Výchozí přednost tarpu platí; s dětmi v srpnu s moskytiérou, jinak stan se sítí. Nad hranicí lesa vítr, stav v závětří (?).
 
 ## Chaty
 
@@ -29,10 +29,8 @@ Legální je tam, kde stan (?). V srpnu s moskytiérou pod tarpem, jinak stan se
 | Sauna | 12 € osoba | platí se předem |
 | Denní chata | zdarma | nespí se v ní |
 
-- ✔ Psi **zakázáni** v rezervovatelných chatách Suomunruoktu, Tuiskukuru a Luirojärvi (stránky Eräluvat).
-- ✔ U volných srubů se pravidla pro psy liší, u konkrétních jsem je **nezjistil**.
+- Na okruhu lze rezervovat lůžka v Suomunruoktu, Tuiskukuru a Luirojärvi přes Eräluvat; pro rodinu 80 € za noc (4 lůžka).
 - ✔ Správa parku: nespoléhej na volné místo, nes přístřešek.
-- ~ Některé pronajímatelné sruby psy povolují (Muorravaarakanruoktu, Tammakkolampi, 80 €).
 
 ## Zdroje
 

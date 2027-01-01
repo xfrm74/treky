@@ -1,6 +1,6 @@
 # Trasy: přehled
 
-**Pro rodinu se psem: jednodenní výlety z Kiilopää a dvoudenní okruh k Suomunruoktu. Velký okruh k Luirojärvi (70–80 km) jen se zkušenými dětmi.** (?)
+**Pro rodinu: jednodenní výlety z Kiilopää a dvoudenní okruh k Suomunruoktu. Velký okruh k Luirojärvi (70–80 km) jen se zkušenými dětmi.** (?)
 
 Park nemá jednu „hlavní trasu“. Za celou trasu beru nejznámější okruh k Luirojärvi.
 

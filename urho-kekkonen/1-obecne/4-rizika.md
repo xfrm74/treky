@@ -15,7 +15,6 @@ Sezóna od poloviny června do začátku srpna ✔, dozvuky do prvních mrazík�
 | Moskytiéra na hlavu, dlouhé světlé oblečení | (moje) muchničky lezou do všech škvír |
 | Repelent, u dětí podle věku | (moje) ne každý přípravek je pro malé děti |
 | Stan s jemnou sítí | (moje) jinak se nevyspíte |
-| Na psa jen veterinární repelent | (moje) lidské přípravky mu mohou uškodit |
 
 **Když je zle:** nahoru do větru, do stanu, po otoku obličeje nebo dušnosti volat 112 (moje).
 
@@ -29,7 +28,7 @@ Sezóna od poloviny června do začátku srpna ✔, dozvuky do prvních mrazík�
 | Ověřit stav u zákaznického servisu | (web) po deštích voda rychle stoupá |
 | Brodit v širokém mělkém místě | (moje) proud je tam slabší |
 | Rozepnout bederák, mít hůl a obuv na brod | (moje) po pádu se batoh musí dát shodit |
-| Děti převést jednotlivě, psa na postroji s volným vodítkem | (moje) nikdo se nesmí zamotat |
+| Děti převést jednotlivě a za ruku | (moje) dítě proud strhne dřív |
 | Když nevíš, vrátit se nebo počkat | (web) voda po deštích zase rychle klesá |
 
 **Po pádu:** na břeh, suché oblečení, teplo, jídlo (moje).
@@ -61,7 +60,7 @@ Sezóna od poloviny června do začátku srpna ✔, dozvuky do prvních mrazík�
 | Myší horečka (hlodavci ve srubech) | ? potraviny zavřít, srub vyvětrat, nevířit trus |
 | Klíšťata | ~ v Laponsku malé riziko |
 | Zmije, medvěd, rosomák | výskyt a incidenty v parku **nezjištěny** |
-| Soby | ✔ nepřibližovat se, se psem vůbec |
+| Soby | nepřibližovat se (?) |
 | Soby na silnici | ~ hlavní silniční riziko na severu, opatrně za šera |
 | Hranice s Ruskem | ✔ do hraničního pásma (žluté značky) ani krok bez povolení |
 | Lov | ✔ místní smějí v parku lovit; termíny **nezjištěny**. V září pestré oblečení |
@@ -71,7 +70,7 @@ Sezóna od poloviny června do začátku srpna ✔, dozvuky do prvních mrazík�
 - **112** – tíseň.
 - Zákaznický servis parku: **+358 206 39 7200**, ukpuisto@metsa.fi ~ (Wikivoyage píše, že hlavní centrum je zavřené; ověř).
 - Záchranu zajišťují státní složky ✔. Zda a kdy se platí, **nezjištěno**.
-- ? EHIC pro všechny a cestovní pojištění s převozem domů; u psa zvaž pojištění léčby.
+- ? EHIC pro všechny a cestovní pojištění s převozem domů.
 
 ## Zdroje
 

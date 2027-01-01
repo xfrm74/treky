@@ -1,6 +1,8 @@
 # Se psem
 
-**Pes smí, ale pořád na vodítku. Pro hladkosrstou kolii je červenec špatný, srpen od poloviny dobrý.**
+**Na tuto cestu pes nejede. Stránka zůstává pro případ, že se to změní.**
+
+Pes smí, ale pořád na vodítku. Pro hladkosrstou kolii je červenec špatný, srpen od poloviny lepší.
 
 ## Pravidla ✔
 

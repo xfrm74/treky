@@ -2,7 +2,7 @@
 
 **Kiilopää → Suomunruoktu → Tuiskukuru → Luirojärvi → Lankojärvi → Kiilopää, 70–80 km, 5–7 dní, neznačeno.** ~
 
-Se psem všude spíš venku u chat. Vzdálenosti jsou přibližné, před cestou je změř na retkikartta.fi.
+Lůžka v Suomunruoktu, Tuiskukuru a Luirojärvi lze rezervovat. Vzdálenosti jsou přibližné, před cestou je změř na retkikartta.fi.
 
 | Den | Úsek | km | Voda a brody | Co tam je |
 |---|---|---|---|---|
