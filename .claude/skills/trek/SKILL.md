@@ -94,6 +94,23 @@ Například část delší trasy, spojka do jiné země nebo vlastní okruh.
 - mapa a GPX podle `snp/3-casti/karpaty-jablunkov/0-mapa.md`; pokud je nelze poctivě vytvořit, napiš to
 - přidej odkazy do rozcestníku
 
-## 7. Na závěr
+## 7. Mapa na mapy.com
+
+U přehledu dej odkaz ke každé variantě, u trasy ke každému dni. Dokumentace: [Mapy.com URL](https://developer.mapy.com/further-uses-of-mapycz/mapy-cz-url/), klíč není potřeba. Souřadnice jsou vždy `délka,šířka` a ber je jen ze zdroje (GPX, oficiální web, OpenStreetMap), nikdy z paměti.
+
+| Co | Odkaz |
+|---|---|
+| místo (start, nocleh, voda) | `https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=LON,LAT&zoom=14&marker=true` |
+| trasa dne | `https://mapy.com/fnc/v1/route?mapset=outdoor&start=LON,LAT&end=LON,LAT&routeType=foot_hiking&waypoints=LON,LAT;LON,LAT` |
+| celá stopa z GPX | `https://mapy.com/fnc/v1/gpx?url=<URL-kódovaná adresa GPX>` |
+
+- Trasa bere nejvýš 15 průjezdních bodů. Plánuje si cestu sama, proto dej body na rozcestích, kde by mohla uhnout, a napiš, že se od značené trasy může lišit.
+- GPX ulož jako `<slozka>/trasa.gpx`, adresa pro odkaz je `https://raw.githubusercontent.com/xfrm74/treky/main/<slozka>/trasa.gpx`. Funguje až po uložení do `main` a import v mapy.com chce přihlášení.
+- Existuje-li oficiální mapa nebo GPX trasy, odkaž přednostně na ni.
+- Když souřadnice nemáš, odkaz nevytvářej a napiš to.
+
+## 8. Na závěr
+
+Doplň nebo aktualizuj řádek treku v tabulce „Treky v kostce“ v kořenovém `README.md`.
 
 Commitni a pushni do pracovní větve. Do `main` jen po souhlasu (offline čtečka čte jen `main`). V odpovědi stručně napiš, co je potřeba rozhodnout a ověřit.

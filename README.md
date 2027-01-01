@@ -1,5 +1,27 @@
 # treky
 
+## Treky v kostce
+
+Stav k 1. 1. 2027. Neověřené údaje jsou rozepsané u treku.
+
+| Trek | Délka | TL;DR | Pes | Hlavní háček |
+|---|---|---|---|---|
+| [SNP](snp/00-rozcestnik.md) (Slovensko) | cca 770 km, 26–30 dní | hřebeny z Devína na Duklu, útulny; část [Devín → Jablunkov](snp/3-casti/karpaty-jablunkov/1-prehled.md) na květen 2027 | vodítko, v Nízkých Tatrách i náhubek | medvědi, tarp mimo vyhrazená místa nelegální |
+| [Stezka Českem](stezka-ceskem/uvod.md) | cca 2 072 km, po etapách | okruh po hranicích Česka | ano, v parcích pod kontrolou | spaní v národních parcích |
+| [Skåneleden](skaneleden/uvod.md) (Švédsko) | cca 240 km, 13 dní | lesy a jezera, přístřešky, vybraná varianta na 9.–21. 5. | na vodítku 1. 3. – 20. 8. | den s 34,5 km, zásoby na 2–3 dny |
+| [Baltic Trail](baltic-trail/uvod.md) (Lotyšsko) | les a moře cca 305 km, nebo Kuronsko | pláže, duny, údolí Gauji, klid | vodítko, klíšťata | písek a dlouhé úseky bez obchodu |
+| [Urho Kekkonen](urho-kekkonen/00-rozcestnik.md) (Finsko) | výlety a vícedenní okruh, 8.–28. 8. | divočina, fjelly, sruby, brody | nejede | komáři, neznačené trasy, daleko |
+| [Hardangervidda](hardangervidda/uvod.md) (Norsko) | okruh cca 100 km (?) | náhorní plošina, chaty DNT, sobi | vodítko, v chatách málo míst | vítr, sníh v červnu, návrat lodí |
+| [Grónsko](gronsko/00-rozcestnik.md) | jih 55–65 km, ACT cca 160 km | fjordy a tundra, samota; návrh srpen | nejede | doprava, drahá a vzdálená pomoc |
+| [John Muir Trail](john-muir-trail/00-rozcestnik.md) (USA) | cca 356 km, 18–21 dní | High Sierra, sedla přes 3 000 m | nejede, zakázaný | losování permitu, zásobování |
+| [FrankenwaldSteig](frankenwaldsteig/uvod.md) (Německo) | 243 km, 9–13 dní | lesnatý okruh, trekkingové plošiny | na plošinách povolen | spaní netvoří řetěz, 7 000 m nahoru |
+| [Ampezzo](ampezzo/uvod.md) (Dolomity) | Alta Via 1 a kratší okruhy | skalní věže, rifugia, léto | vodítko, chaty různě | chaty do půli června zavřené, zákaz bivaku |
+| [GR11](gr11/uvod.md) (Pyreneje) | 840 km, cca 40 dní | od Atlantiku ke Středomoří | vodítko, místy omezení | doprava se psem, národní parky |
+| [Sierra Nevada](sierra-nevada/uvod.md) (Španělsko) | týden, říjen 2027 | Alpujarras, bílé vesnice, hory přes 3 000 m | vodítko, leishmanióza | cesta autem cca 2 500 km |
+| [Rota Vicentina](rota-vicentina/uvod.md) (Portugalsko) | 226,5 km, 13 etap | útesy a oceán, jaro a podzim | na vodítku | tarp neprojde, doprava se psem |
+| [Camino Primitivo a Portugués](camino-primitivo-portugues/uvod.md) | dvě cesty do Santiaga | v zimě Portugués, v květnu–září Primitivo | spaní pod střechou je problém | návrat z cíle se psem |
+| [Cammino del Salento](cammino-del-salento/uvod.md) (Itálie) | 6–7 dní | pobřeží Apulie, městečka po 20 km | limity váhy v ubytování | zima zavřeno, daleká cesta |
+
 ## Offline čtečka v telefonu
 
 Adresa: https://xfrm74.github.io/treky/

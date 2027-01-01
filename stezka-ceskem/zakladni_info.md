@@ -1,5 +1,7 @@
 # Stezka Českem: základní informace pro plánování okruhu
 
+Plný přehled (spaní, pes, termín, rozpočet): [Stezka Českem – trek 2027](uvod.md).
+
 ## TL;DR – co čekat
 
 - **Co to je:** okruh po hranicích Česka, cca 2 072 km, severní větev 981 km a jižní 1 090,6 km. Lze jít po etapách.
