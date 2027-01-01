@@ -1,5 +1,12 @@
 # Devín → Jablunkov: můj trek 2027
 
+## TL;DR
+
+- **Termín:** 7.–23. 5. 2027, chůze 8.–21. 5.
+- **Doprava:** vlakem do Bratislavy, zpět z Návsí (IC 142 v 11:20).
+- **Rozpočet (?):** 13 100–24 700 Kč bez žrádla a nové výbavy.
+- **Teď zařídit:** rezervace a pes v ubytování, nocleh v Bratislavě, veterinář.
+
 **Pátek 7. 5. – neděle 23. 5. 2027.** Chůze 8.–21. 5., rezerva 22. 5. Pes 23 kg s brašnami, žrádlo Platinum, tarp.
 
 ## Komu volat nejdřív

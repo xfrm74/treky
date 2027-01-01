@@ -1,5 +1,14 @@
 # Stezka Českem: základní informace pro plánování okruhu
 
+## TL;DR – co čekat
+
+- **Co to je:** okruh po hranicích Česka, cca 2 072 km, severní větev 981 km a jižní 1 090,6 km. Lze jít po etapách.
+- **Terén:** převážně značené trasy KČT, hory i nížiny. Nahoru cca 25 500 m (sever) a 20 600 m (jih).
+- **Čas:** cca 69–104 dní chůze podle tempa (20–30 km denně).
+- **Spaní:** pravidla se liší podle území, ověřit.
+- **Pes:** nezjištěno.
+- **Rozhodnout:** celý okruh, jedna větev, nebo pár etap; termín a tempo.
+
 Stav k 29. 12. 2026. Zdroj je oficiální web [stezkaceskem.cz](https://www.stezkaceskem.cz/) (autor Martin Úbl, spolupráce s KČT), není-li uvedeno jinak.
 
 ## Okruh

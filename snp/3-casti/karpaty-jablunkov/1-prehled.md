@@ -1,5 +1,15 @@
 # Devín → Jablunkov: přehled
 
+## TL;DR – co čekat
+
+- **Trek:** 311 km, 14 dní (8.–21. 5. 2027), nahoru cca 10 100 m, denně 17–26 km.
+- **Příroda a výhledy (?):** nižší zalesněné hory, louky a hřebeny Malých a Bílých Karpat, Javorníků a Beskyd. Žádné skalní štíty, výhledy spíš z luk a vrcholů, například z Velké Javořiny.
+- **Památky (?):** hrad Devín na startu, mohyla na Bradle u Brezové.
+- **Počasí:** květen, deště, klíšťata, na hřebenech chladněji a vítr.
+- **Spaní:** hlavně hotely, penziony a ubytovny; altán a útulny 3., 4. a 6. noc. Tarp mimo vyhrazená místa v lese legální není ([spaní](../../1-obecne/3-spani.md)).
+- **Pes:** na vodítku, v ubytování se vždy ptej. Na Portáši je v mapě označen zákaz psů.
+- **Největší háčky:** 1) jídlo na 4 dny z Bratislavy i z Myjavy, 2) 6. den asi 21 km bez pramene, 3) medvědi, hlavně od Myjavy dál.
+
 **311 km za 14 dní: po SNP z Devína k Machnáči, pak hranicí, Javorníky a Beskydy do Jablunkova.** Stoupání cca 10 100 m, nejvýš 26 km denně.
 
 **[Přehledová mapa](0-mapa.md).** Z cíle v Jablunkově je to na nádraží **Návsí ještě cca 2 km**, tam staví IC do Prahy (GPX už tam vede).

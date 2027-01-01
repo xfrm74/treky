@@ -10,6 +10,7 @@ Stav k 1. 1. 2027. Podle webových rešerší. Co je jen z obecné znalosti nebo
 - **Lidé:** hodně turistů, hlavně v červenci a srpnu, nejvíc u Lago di Braies, Tre Cime a Sorapis. Na dlouhé trase je klidněji a na chatách potkáváš pořád ty samé. Okolí Cortiny je italské (Ampezzo, ladinská kultura), Braies a Dobbiaco jsou německy mluvící Jižní Tyrolsko.
 - **Města:** Cortina d'Ampezzo (luxusní a drahé lyžařské středisko, olympijské město), Dobbiaco / Toblach (klidné jihotyrolské městečko), Belluno (historické město na konci trasy).
 - **Památky:** 1. světová válka v horách – Lagazuoi s tunely a Cinque Torri jako muzea pod širým nebem. Stará železnice Cortina–Dobbiaco s osvětlenými tunely.
+- **Pes:** obecně povolen, v parcích vodítko, v chatách se pravidla liší; lana a žebříky jsou pro něj rizikové.
 
 ### Tři největší háčky
 

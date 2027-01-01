@@ -1,5 +1,13 @@
 # 1000miles Adventure
 
+## TL;DR – co čekat
+
+- **Co to je:** závod vlastní silou bez podpory okolo Česka (kolo, koloběžka, pěšky), bez časového limitu.
+- **Start:** 4. 7. 2027, Hranice u Aše. Trasy 500, 1150 a 1500 mil.
+- **Registrace:** od 1. 1. 2027 00:00, rozhoduje pořadí, startovné 11 000 Kč.
+- **Spaní:** zákaz táboření v lese a chráněných územích.
+- **Pes:** web ho nezmiňuje, **před registrací ověř u pořadatele**.
+
 Ověřeno 29. 12. 2026 na webu závodu (propozice, pravidla, registrace).
 
 ## O závodu

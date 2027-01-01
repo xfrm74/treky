@@ -1,5 +1,13 @@
 # SNP: rozcestník
 
+## TL;DR – co čekat
+
+- **Cesta hrdinů SNP:** cca 770 km z Devína na Duklu, přes 31 000 m nahoru, obvykle 26–30 dní.
+- **Kdy:** celý přechod konec srpna až září (?), v květnu týden až dva po Karpatech.
+- **Spaní:** útulny, přístřešky a chaty. Tarp mimo vyhrazená místa v lese legální není.
+- **Rizika:** medvědi (nejvíc Veľká Fatra a Nízke Tatry), klíšťata, bouřky, v létě málo vody.
+- **Pes:** vodítko po celé trase, v Nízkych Tatrách i náhubek.
+
 Průvodce Cestou hrdinů SNP se psem. Stav k 30. 12. 2026.
 
 ## Chci…

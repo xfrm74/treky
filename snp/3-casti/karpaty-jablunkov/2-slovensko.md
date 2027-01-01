@@ -1,5 +1,13 @@
 # Devín → Jablunkov: Slovensko, dny 1–7
 
+## TL;DR
+
+- **Dny 1–7:** Devín → Kopánky, km 0–162.
+- **Nejtěžší:** 3. den (1 110 m nahoru), 2., 4. a 7. den (26 km).
+- **Jídlo:** obchody km 10, Dobrá Voda, Brezová a Myjava. Dny 2–4 bez obchodu.
+- **Voda:** 6. den mezi km 115 a 136 v mapě žádný pramen.
+- **Spaní:** 3. noc altán, 4. a 6. útulna, jinak hotel, penzion nebo středisko.
+
 Kilometry jsou od Devína a nezahrnují odbočky. **Vodu nikdo neověřil**, filtruj ji. Mapa je u každého dne.
 
 ### Den 1: so 8. 5. (státní svátek) Devín → Koliba (Hotel West)

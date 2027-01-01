@@ -13,6 +13,7 @@ Termín: 20. května až 10. června (náhradně první polovina září).
 - **Památky a zajímavosti (A):** hrady v Siguldě, Turaidě a Cēsis, papírenská vesnice Līgatne se sovětským bunkrem, skály Zvārtes a Ērģeļu, zámek Zvārtava. U moře skály Veczemju klintis.
 - **Památky a zajímavosti (B):** divocí koně u jezera Pape, Karosta (bývalé sovětské vojenské město v Liepāji), útesy u Jūrkalne, hrad ve Ventspils, livonské vesnice (Mazirbe), mys Kolka, kde se setkávají dvě moře.
 - **Náročnost:** převýšení malé, ale písek unaví tebe i psa. Některé lesní etapy jsou podle průvodce těžké a mají až 31 km.
+- **Pes:** vodítko na pobřeží a v chráněných územích, klíšťata (babezióza), před cestou test na MDR1.
 
 ## Varianta A: les a moře (asi 305 km)
 

@@ -1,5 +1,13 @@
 # Devín → Jablunkov: Česko a hranice, dny 8–14
 
+## TL;DR
+
+- **Dny 8–14:** Kopánky → Jablunkov, km 162–311, po hranici, přes Javorníky a Beskydy.
+- **Nejtěžší:** 11. den (26 km, 985 m nahoru).
+- **Jídlo:** málo obchodů a krátké otevírací doby (Hrozenkov v sobotu do 10:00, Střelná v úterý do 12:00).
+- **Voda:** nejdelší úsek bez ní cca 12 km (11. den).
+- **Spaní:** pod střechou každou noc, zavolat předem a zeptat se na psa.
+
 Kilometry jsou od Devína a nezahrnují odbočky. **Vodu nikdo neověřil**, filtruj ji. Mapa je u každého dne.
 
 ### Den 8: so 15. 5. → Žítková
