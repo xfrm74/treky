@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="treky">
+<metadata><name>E9 section 7: Jūrkalne - Sārnate</name><desc>Data: OpenStreetMap (ODbL)</desc></metadata>
+<trk><name>E9 section 7: Jūrkalne - Sārnate</name><trkseg>
+<trkpt lat="57.00689" lon="21.37875"/>
+<trkpt lat="57.00708" lon="21.37868"/>
+<trkpt lat="57.00719" lon="21.37822"/>
+<trkpt lat="57.00888" lon="21.37905"/>
+<trkpt lat="57.01237" lon="21.38153"/>
+<trkpt lat="57.01580" lon="21.38321"/>
+<trkpt lat="57.01720" lon="21.38415"/>
+<trkpt lat="57.01899" lon="21.38578"/>
+<trkpt lat="57.02218" lon="21.39005"/>
+<trkpt lat="57.02722" lon="21.39547"/>
+<trkpt lat="57.03138" lon="21.39859"/>
+<trkpt lat="57.03477" lon="21.40071"/>
+<trkpt lat="57.03966" lon="21.40267"/>
+<trkpt lat="57.04185" lon="21.40382"/>
+<trkpt lat="57.04630" lon="21.40761"/>
+<trkpt lat="57.05049" lon="21.41034"/>
+<trkpt lat="57.05227" lon="21.41114"/>
+<trkpt lat="57.05493" lon="21.41189"/>
+<trkpt lat="57.05973" lon="21.41275"/>
+<trkpt lat="57.06322" lon="21.41389"/>
+<trkpt lat="57.06436" lon="21.41438"/>
+<trkpt lat="57.06449" lon="21.41465"/>
+<trkpt lat="57.06448" lon="21.41582"/>
+<trkpt lat="57.06468" lon="21.41473"/>
+<trkpt lat="57.06504" lon="21.41451"/>
+<trkpt lat="57.06658" lon="21.41508"/>
+<trkpt lat="57.07374" lon="21.41632"/>
+<trkpt lat="57.07830" lon="21.41749"/>
+<trkpt lat="57.08438" lon="21.41793"/>
+<trkpt lat="57.09601" lon="21.41666"/>
+<trkpt lat="57.10654" lon="21.41675"/>
+<trkpt lat="57.11586" lon="21.41612"/>
+<trkpt lat="57.11786" lon="21.41589"/>
+<trkpt lat="57.12250" lon="21.41470"/>
+</trkseg></trk>
+</gpx>

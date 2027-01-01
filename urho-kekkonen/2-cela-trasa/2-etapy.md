@@ -22,6 +22,23 @@ Lůžka v Suomunruoktu, Tuiskukuru a Luirojärvi lze rezervovat. Vzdálenosti js
 
 Mapu a GPX jsem nevytvořil; udělám je, až vyberete trasu.
 
+## Mapy na mapy.com
+
+Odkazy vedou mezi body pěší trasou, kterou mapy.com naplánuje samy **(?)**. Od značené nebo doporučené cesty se mohou lišit.
+
+| Den / úsek | Odkud kam | Mapa | km v mapy.com |
+|---|---|---|---|
+| 1 | Kiilopää → Suomunruoktu | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=27.50253,68.34144&end=27.62439,68.25045&routeType=foot_hiking) | 14 |
+| 2 | Suomunruoktu → Tuiskukuru | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=27.62439,68.25045&end=27.79981,68.23517&routeType=foot_hiking) | 15 |
+| 3 | Tuiskukuru → Luirojärvi | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=27.79981,68.23517&end=28.02321,68.20975&routeType=foot_hiking) | 11 |
+| 5–6 | Luirojärvi → Lankojärvi | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=28.02321,68.20975&end=27.81362,68.30900&routeType=foot_hiking) | 32 |
+| 6–7 | Lankojärvi → Kiilopää přes Rautulampi | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=27.81362,68.30900&end=27.50253,68.34144&routeType=foot_hiking&waypoints=27.64919,68.31335) | 16 |
+| B | Kiilopää → Niilanpää → Suomunruoktu | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=27.50253,68.34144&end=27.62439,68.25045&routeType=foot_hiking&waypoints=27.53586,68.32208) | 16 |
+
+Brody a neznačené úseky ověř na retkikartta.fi.
+
+Dny 2 a 3 vycházejí o 2–3 km delší než v tabulce etap.
+
 ## Zdroje
 
 - ~ [Wikivoyage: trasy](https://en.wikivoyage.org/wiki/Urho_Kekkonen_National_Park)

@@ -108,6 +108,18 @@ Asi 58 km za 4 dny, nejdelší denní etapa kolem 16 km. Dobrá volba, když nec
 4. Koupit průvodce Gillian Price, *Alta Via 1*.
 5. Vyřešit dopravu (jednosměrná trasa).
 
+## Mapy na mapy.com
+
+**Trasa** si cestu mezi body plánuje sama a od značené stezky se může lišit. **Stopa** je GPX z OpenStreetMap, import v mapy.com chce přihlášení. Km v tabulce jsou spočítané ze stopy.
+
+| Část | Úsek | km | Trasa | Stopa |
+|---|---|---|---|---|
+| AV1 celá (A) | Braies → La Pissa | 118 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=12.08412,46.69871&end=12.21681,46.13799&routeType=foot_hiking&waypoints=12.07170,46.66308;12.03936,46.63112;12.01800,46.59145;12.01100,46.53930;12.03563,46.50046;12.08204,46.47062;12.12333,46.43399;12.07474,46.40549;12.02026,46.37521;12.04286,46.33900;12.09291,46.32488;12.12760,46.28701;12.16632,46.26630;12.18928,46.23198;12.19708,46.18611) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fampezzo%2Fgpx%2Fav1.gpx) |
+| AV1 sever | Braies → Rifugio Lagazuoi | 31 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=12.08412,46.69871&end=12.01118,46.53114&routeType=foot_hiking&waypoints=12.08693,46.68523;12.09237,46.67607;12.08385,46.66850;12.06855,46.66208;12.06152,46.65078;12.05202,46.64012;12.04351,46.63748;12.03920,46.62827;12.02366,46.61923;12.01362,46.61235;12.02184,46.59989;12.01103,46.58657;12.00762,46.57200;12.00631,46.55685;12.00738,46.54558) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fampezzo%2Fgpx%2Fav1-sever.gpx) |
+| AV1 jih | Rifugio Lagazuoi → La Pissa | 87 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=12.01118,46.53114&end=12.21681,46.13799&routeType=foot_hiking&waypoints=12.02916,46.50503;12.05699,46.48059;12.11122,46.46410;12.12269,46.42821;12.07500,46.41230;12.04808,46.38760;12.02197,46.35761;12.04305,46.33526;12.07912,46.32230;12.10940,46.30233;12.14540,46.28841;12.16977,46.26691;12.18832,46.24139;12.19140,46.20995;12.19045,46.17466) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fampezzo%2Fgpx%2Fav1-jih.gpx) |
+
+Severní část (B) končí v Cortině sestupem z Lagazuoi přes Passo Falzarego, ten ve stopě není. Okruhy C a trasy D zatím mapu nemají. Zdroj: [OpenStreetMap](https://www.openstreetmap.org/relation/177743) (ODbL).
+
 ## Zdroje
 
 - https://en.wikivoyage.org/wiki/Alta_Via_1

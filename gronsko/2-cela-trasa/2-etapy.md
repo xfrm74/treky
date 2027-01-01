@@ -50,6 +50,20 @@ Chaty od východu na západ (kapacita):
 - Km: nezjištěno, počítej den navíc a pod 2 km/h v těžkých úsecích.
 - Špatně značená (stav od 7/2024, opravy na roky), sesutá místa u Sarfannguit (někde po rukou a po zadku), dva těžké brody po dešti.
 
+## Mapy na mapy.com
+
+Jen body na mapě. Pěší trasy z mapy.com tu neodpovídají etapám (u Qassiarsuk–Sillisit 25 km místo 15), proto je neuvádím. Pro ACT mapu nemám.
+
+| Místo | Mapa |
+|---|---|
+| Qassiarsuk (start) | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-45.60660,61.16520&zoom=13&marker=true) |
+| Sillisit (hostel) | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-45.54150,61.06290&zoom=13&marker=true) |
+| Přístřešek nad Ipiutaq | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-45.74121,61.01351&zoom=13&marker=true) |
+| Přístřešek na horní trase | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-45.86583,60.99111&zoom=13&marker=true) |
+| Narsaq (cíl) | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-46.04530,60.91270&zoom=13&marker=true) |
+| Igaliku | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-45.42100,60.98910&zoom=13&marker=true) |
+| Qaqortoq | [mapa](https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=-46.03850,60.71820&zoom=13&marker=true) |
+
 ## Zdroje
 
 - ~ [Topas: Qassiarsuk–Narsaq](https://www.greenlandbytopas.com/hiking-route-from-qassiarsuk-to-narsaq/), [Qaqortoq–Igaliku](https://www.greenlandbytopas.com/hiking-route-from-qaqortoq-to-igaliku/)

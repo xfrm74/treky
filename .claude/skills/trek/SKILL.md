@@ -108,6 +108,9 @@ U přehledu dej odkaz ke každé variantě, u trasy ke každému dni. Dokumentac
 - GPX ulož jako `<slozka>/trasa.gpx`, adresa pro odkaz je `https://raw.githubusercontent.com/xfrm74/treky/main/<slozka>/trasa.gpx`. Funguje až po uložení do `main` a import v mapy.com chce přihlášení.
 - Stopu značené trasy najdeš na `https://hiking.waymarkedtrails.org/api/v1/list/search?query=<název>` (OpenStreetMap, detail `/details/relation/<id>` má geometrii v EPSG:3857). U dlouhé trasy dej GPX po etapách do `gpx/` a zkontroluj, že délky sedí s průvodcem.
 - Existuje-li oficiální mapa nebo GPX trasy, odkaž přednostně na ni.
+- Odkaz na trasu otevři v prohlížeči a porovnej km s etapou. Když nesedí, napiš to, nebo dej jen body.
+- Stopa z OpenStreetMap může mít mezery a odbočky, zkontroluj skoky mezi body.
+- Místo nalezené podle názvu ověř, že leží na trase (stejný název bývá i jinde).
 - Když souřadnice nemáš, odkaz nevytvářej a napiš to.
 
 ## 8. Na závěr

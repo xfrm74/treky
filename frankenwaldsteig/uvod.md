@@ -183,6 +183,30 @@ Kurz 1 EUR = 24,50 Kč (ČNB k 31. 12. 2026, z webového vyhledávání).
 
 Kontakt: +49 9261 601517, mail@frankenwald-tourismus.de
 
+## Mapy na mapy.com
+
+**Trasa** si cestu mezi body plánuje sama a od značené stezky se může lišit. **Stopa** je GPX z OpenStreetMap, import v mapy.com chce přihlášení. Km v tabulce jsou spočítané ze stopy.
+
+Stezka je v OpenStreetMap jen zčásti. U etap bez stopy vede odkaz přímo mezi obcemi, **nejde po FrankenwaldSteigu**. Etapy 1–4 vycházejí délkou podobně jako stezka, **etapy 12 a 13 jsou v mapy.com jen cca 12 a 6 km místo 20,5 a 12,2 km**.
+
+| Etapa | Úsek | km | Trasa | Stopa |
+|---|---|---|---|---|
+| 1 | Bad Steben → Nordhalben | — | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.64373,50.36613&end=11.52136,50.36216&routeType=foot_hiking) (?) | — |
+| 2 | Nordhalben → Ludwigsstadt | — | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.52136,50.36216&end=11.38950,50.48423&routeType=foot_hiking) (?) | — |
+| 3 | Ludwigsstadt → Teuschnitz | — | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.38950,50.48423&end=11.39904,50.39464&routeType=foot_hiking) (?) | — |
+| 4 | Teuschnitz → Kronach | — | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.39904,50.39464&end=11.31321,50.24841&routeType=foot_hiking) (?) | — |
+| 5 | Kronach → Gössersdorf | 14 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.31605,50.23182&end=11.40844,50.18710&routeType=foot_hiking&waypoints=11.32169,50.22204;11.32908,50.21535;11.34126,50.21303;11.34552,50.20524;11.35639,50.20047;11.37428,50.20348;11.39249,50.20549;11.40672,50.20478;11.41546,50.19748) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-05.gpx) |
+| 6 | Gössersdorf → Kulmbach | 19 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.40844,50.18710&end=11.46051,50.10790&routeType=foot_hiking&waypoints=11.39103,50.18309;11.37761,50.18193;11.36654,50.17850;11.36212,50.16861;11.37254,50.15974;11.38536,50.15157;11.38959,50.13945;11.39004,50.12896;11.40345,50.12698;11.42341,50.12185;11.43920,50.12002;11.45239,50.11614) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-06.gpx) |
+| 7 | Kulmbach → Stadtsteinach | 15 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.46051,50.10790&end=11.50615,50.16154&routeType=foot_hiking&waypoints=11.47919,50.10762;11.49446,50.11027;11.48692,50.11596;11.48713,50.12623;11.47697,50.12914;11.46587,50.13121;11.46133,50.13923;11.46991,50.14892;11.47400,50.15718;11.49217,50.16010) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-07.gpx) |
+| 8 | Stadtsteinach → Wirsberg | 17 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.50615,50.16154&end=11.60670,50.10699&routeType=foot_hiking&waypoints=11.51162,50.15294;11.52104,50.14510;11.52730,50.13447;11.53633,50.12730;11.55018,50.11915;11.56118,50.10956;11.56814,50.09755;11.57932,50.09336;11.59873,50.08990;11.60885,50.08314;11.60816,50.09466) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-08.gpx) |
+| 9 | Wirsberg → Hermes | 11 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.60670,50.10699&end=11.60494,50.14717&routeType=foot_hiking&waypoints=11.60632,50.11512;11.59622,50.11974;11.58982,50.12813;11.58446,50.13723;11.58859,50.14615;11.59142,50.15809;11.60344,50.15753) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-09.gpx) |
+| 10 | Hermes → Presseck | 26 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.60494,50.14717&end=11.55276,50.22960&routeType=foot_hiking&waypoints=11.61708,50.14913;11.63203,50.15665;11.64428,50.16186;11.65658,50.17152;11.64587,50.17533;11.62706,50.17373;11.61264,50.18384;11.59518,50.18734;11.57585,50.18579;11.55873,50.19328;11.55828,50.19679;11.56184,50.20908;11.56900,50.21647;11.56914,50.22263;11.57040,50.22932) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-10.gpx) |
+| 11 | Presseck → Culmitz | 28 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.55276,50.22960&end=11.66676,50.30252&routeType=foot_hiking&waypoints=11.56070,50.23765;11.54585,50.24473;11.53880,50.25204;11.54859,50.25495;11.56260,50.24755;11.58018,50.24926;11.58893,50.25830;11.60070,50.25594;11.60788,50.26197;11.61618,50.25597;11.63143,50.26095;11.64424,50.26916;11.65232,50.27693;11.64059,50.28370;11.65152,50.29196) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Ffrankenwaldsteig%2Fgpx%2Fetapa-11.gpx) |
+| 12 | Culmitz → Issigau | — | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.66696,50.30239&end=11.72093,50.37608&routeType=foot_hiking) (?) | — |
+| 13 | Issigau → Bad Steben | — | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.72093,50.37608&end=11.64373,50.36613&routeType=foot_hiking) (?) | — |
+
+Zdroj: [OpenStreetMap](https://www.openstreetmap.org/relation/6664215) (ODbL).
+
 ## Zdroje
 
 - [Trekkingplätze – přehled a stránky plošin](https://www.frankenwald-tourismus.de/draussen/trekking/trekkingplaetze)

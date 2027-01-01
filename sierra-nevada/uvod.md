@@ -78,6 +78,20 @@ Vzdálenosti a e-mail se mezi zdroji liší (2 km vs. 500 m). Ověř u správy p
 - **do poloviny září:** ohlášení tarpu, rezervace ubytování, veterinář (obojek)
 - **týden před odjezdem:** AEMET předpověď, rozhodnutí o tarpu vs. ubytování
 
+## Mapy na mapy.com
+
+Odkazy vedou mezi body pěší trasou, kterou mapy.com naplánuje samy **(?)**. Od značené nebo doporučené cesty se mohou lišit.
+
+| Den / úsek | Odkud kam | Mapa | km v mapy.com |
+|---|---|---|---|
+| 1–2 | Capileira → Trevélez | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.33821,37.00613&end=-3.26660,37.00240&routeType=foot_hiking) | 13 |
+| 3 | Trevélez → Busquístar | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.26660,37.00240&end=-3.27417,36.95850&routeType=foot_hiking) | 13 |
+| 4 | Busquístar → Capileira | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.27417,36.95850&end=-3.33821,37.00613&routeType=foot_hiking) | **21** |
+
+Dny 1–2 mají jít po GR240 vysoko nad vesnicemi, odkaz ukazuje jen spojnici.
+
+**Pozor:** den 4 má mít 11,5 km (GR7), mapy.com vede jinudy. Dny 1–2 mají mít 19 km po GR240, odkaz ukazuje jen kratší spojnici.
+
 ## Zdroje
 
 - https://www.miteco.gob.es/en/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-nevada/guia-visitante/normas-recomendaciones.html

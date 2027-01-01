@@ -162,6 +162,22 @@ Zatím ne, doplní se po výběru varianty a termínu.
 | nejméně 3 týdny před cestou | vzteklina, europas, pojištění |
 | 1–5 dní před vjezdem | odčervení proti tasemnici u veterináře |
 
+## Mapy na mapy.com
+
+Odkazy vedou mezi body pěší trasou, kterou mapy.com naplánuje samy **(?)**. Od značené nebo doporučené cesty se mohou lišit.
+
+| Den / úsek | Odkud kam | Mapa | km v mapy.com |
+|---|---|---|---|
+| 1 | Fagerheim – Krækkja – Stigstuv | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=7.78520,60.43964&end=7.65550,60.29746&routeType=foot_hiking&waypoints=7.71316,60.45136) | 25 |
+| 2 | Stigstuv – Sandhaug | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=7.65550,60.29746&end=7.48189,60.18393&routeType=foot_hiking) | 20 |
+| 3 | Sandhaug – Rauhelleren | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=7.48189,60.18393&end=7.84960,60.25609&routeType=foot_hiking) | 25 |
+| 4 | Rauhelleren – Heinseter | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=7.84960,60.25609&end=7.94148,60.35421&routeType=foot_hiking) | 14 |
+| 5 | Heinseter – Krækkja – Fagerheim | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=7.94148,60.35421&end=7.78520,60.43964&routeType=foot_hiking&waypoints=7.71316,60.45136) | 37 |
+
+Den 5 může počítat s lodí, pěší trasa ji neukáže.
+
+Dny 1–4 zhruba sedí s tabulkou variant. Den 5 v mapy.com vychází o dost delší, protože nepočítá s lodí.
+
 ## Zdroje
 
 - [Treky.cz – okruh v NP Hardangervidda](https://www.treky.cz/norsko/jizni-norsko/hardangervidda-np/sestidenni-okruh-v-narodnim-parku-hardangervidda)

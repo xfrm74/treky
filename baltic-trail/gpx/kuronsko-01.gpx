@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="treky">
+<metadata><name>E9 section 1: Nida - Pape</name><desc>Data: OpenStreetMap (ODbL)</desc></metadata>
+<trk><name>E9 section 1: Nida - Pape</name><trkseg>
+<trkpt lat="56.06926" lon="21.06480"/>
+<trkpt lat="56.07134" lon="21.06418"/>
+<trkpt lat="56.07761" lon="21.06176"/>
+<trkpt lat="56.07992" lon="21.06057"/>
+<trkpt lat="56.08521" lon="21.05843"/>
+<trkpt lat="56.09173" lon="21.05523"/>
+<trkpt lat="56.09428" lon="21.05433"/>
+<trkpt lat="56.09509" lon="21.05383"/>
+<trkpt lat="56.10591" lon="21.04911"/>
+<trkpt lat="56.11142" lon="21.04626"/>
+<trkpt lat="56.12210" lon="21.04139"/>
+<trkpt lat="56.13348" lon="21.03573"/>
+<trkpt lat="56.14348" lon="21.03011"/>
+<trkpt lat="56.14379" lon="21.03012"/>
+<trkpt lat="56.14442" lon="21.03057"/>
+<trkpt lat="56.14476" lon="21.03174"/>
+<trkpt lat="56.14586" lon="21.03400"/>
+<trkpt lat="56.14770" lon="21.03603"/>
+<trkpt lat="56.14808" lon="21.03613"/>
+<trkpt lat="56.15093" lon="21.03537"/>
+<trkpt lat="56.15076" lon="21.03147"/>
+<trkpt lat="56.15099" lon="21.03054"/>
+<trkpt lat="56.15222" lon="21.02940"/>
+<trkpt lat="56.15245" lon="21.02941"/>
+<trkpt lat="56.15301" lon="21.03003"/>
+<trkpt lat="56.15344" lon="21.02986"/>
+<trkpt lat="56.15406" lon="21.03006"/>
+<trkpt lat="56.15426" lon="21.02977"/>
+<trkpt lat="56.15433" lon="21.02843"/>
+<trkpt lat="56.15413" lon="21.02715"/>
+<trkpt lat="56.15429" lon="21.02351"/>
+<trkpt lat="56.15479" lon="21.02293"/>
+<trkpt lat="56.15814" lon="21.02089"/>
+<trkpt lat="56.16286" lon="21.01768"/>
+</trkseg></trk>
+</gpx>

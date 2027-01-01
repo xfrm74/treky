@@ -204,6 +204,22 @@ Termíny platí pro cestu na přelomu března a dubna (?). Při dřívějším o
 | 2–4 týdny předem | koupit jízdenky, rezervovat noclehy |
 | před odjezdem | GPX a offline mapy, jízdní řád z Leuky |
 
+## Mapy na mapy.com
+
+### Via del Mare po etapách
+
+**Trasa** si cestu mezi body plánuje sama a od značené stezky se může lišit. **Stopa** je GPX z OpenStreetMap, import v mapy.com chce přihlášení. Km v tabulce jsou spočítané ze stopy.
+
+| Etapa | Úsek | km | Trasa | Stopa |
+|---|---|---|---|---|
+| 1 | Lecce → San Foca | 25 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.16858,40.35644&end=18.40379,40.30199&routeType=foot_hiking&waypoints=18.18033,40.34880;18.19716,40.34333;18.21271,40.33672;18.22780,40.33267;18.24420,40.33660;18.26175,40.33567;18.28008,40.33624;18.29680,40.33341;18.31278,40.33812;18.32932,40.33912;18.34533,40.34103;18.35972,40.33668;18.37136,40.33169;18.38001,40.32024;18.39184,40.31012) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fcammino-del-salento%2Fgpx%2Fmare-1.gpx) |
+| 2 | San Foca → Otranto | 25 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.40379,40.30199&end=18.49074,40.14557&routeType=foot_hiking&waypoints=18.41777,40.29513;18.42686,40.28544;18.43027,40.27592;18.43533,40.26694;18.44335,40.26198;18.44697,40.25011;18.45218,40.23841;18.45708,40.22562;18.44546,40.21866;18.45490,40.21112;18.45831,40.20077;18.46552,40.19134;18.47064,40.17807;18.47617,40.16773;18.48194,40.15461) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fcammino-del-salento%2Fgpx%2Fmare-2.gpx) |
+| 3 | Otranto → Santa Cesarea Terme | 22 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.49074,40.14557&end=18.46104,40.03618&routeType=foot_hiking&waypoints=18.50414,40.14539;18.51303,40.13737;18.50546,40.13013;18.50302,40.12356;18.51176,40.11559;18.51352,40.10555;18.50554,40.09787;18.49620,40.09612;18.49145,40.08504;18.48360,40.08019;18.47007,40.07701;18.47208,40.06538;18.47277,40.05345;18.46609,40.04348) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fcammino-del-salento%2Fgpx%2Fmare-3.gpx) |
+| 4 | Santa Cesarea Terme → Marina Serra | 23 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.46104,40.03618&end=18.39296,39.91159&routeType=foot_hiking&waypoints=18.44954,40.03427;18.43607,40.02808;18.42790,40.01972;18.42676,40.00749;18.42295,39.99985;18.41275,39.99119;18.40342,39.98993;18.39958,39.98119;18.40287,39.97295;18.39677,39.96625;18.39824,39.95679;18.39294,39.94901;18.39098,39.93924;18.39440,39.93001;18.38977,39.92179) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fcammino-del-salento%2Fgpx%2Fmare-4.gpx) |
+| 5 | Marina Serra → Santa Maria di Leuca | 22 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.39296,39.91159&end=18.36853,39.79656&routeType=foot_hiking&waypoints=18.38224,39.90457;18.37021,39.90377;18.37046,39.89743;18.36864,39.88846;18.37764,39.87906;18.38499,39.87125;18.39039,39.86600;18.39048,39.85517;18.38583,39.84443;18.37244,39.84398;18.36324,39.83476;18.35749,39.82566;18.36144,39.81593;18.36388,39.80426) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fcammino-del-salento%2Fgpx%2Fmare-5.gpx) |
+
+Via dei Borghi jsem v OpenStreetMap nenašel, mapu nemá. Zdroj: [OpenStreetMap](https://www.openstreetmap.org/relation/15420645) (ODbL).
+
 ## Zdroje
 
 - [Cammini d'Italia: Via del Mare](https://camminiditalia.org/en/cammini/cammino-del-salento-via-del-mare/)
