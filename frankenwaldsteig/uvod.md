@@ -13,6 +13,7 @@ Předpoklady: start z Prahy autem (10 l/100 km), pes hladkosrstá kolie, spaní 
 - **Města a památky:** Kronach (pevnost Rosenberg, staré město), Kulmbach (hrad Plassenburg), lázně Bad Steben. Kraj se chlubí hustotou pivovarů, pekáren a řeznictví.
 - **Počasí:** nezjištěno. Čekej běžné středohorské počasí, na hřebenech chladněji **(ověř)**.
 - **Pes:** na všech osmi trekkingových plošinách je povolen. Pitnou vodu mu většinou musíš donést.
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=11.64373,50.36613&end=11.64373,50.36613&routeType=foot_hiking&waypoints=11.51192,50.37412;11.38950,50.48423;11.38087,50.39754;11.32435,50.24050;11.40814,50.18716;11.45818,50.10712;11.50477,50.16140;11.60666,50.10707;11.60598,50.14763;11.55511,50.22745;11.66696,50.30239;11.72093,50.37608) (orientační, jen mezi obcemi, kratší než stezka (185 místo 243 km))
 
 ### Tři největší háčky
 

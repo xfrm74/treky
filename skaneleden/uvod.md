@@ -11,6 +11,7 @@ Stav k 1. 1. 2027. Shrnutí souborů v této složce, zdroje jsou v nich.
 - **Pes:** 1. 3. – 20. 8. na vodítku, na pastvinách přelezy. Klíšťata.
 - **Doprava:** autem do Świnoujście, trajekt, zpět k autu vlakem z Höör.
 - **Největší háčky:** 1) den 10 má 34,5 km, 2) obsazené přístřešky, 3) dlouhodobé parkování v Sölvesborgu není dohledané na mapě.
+- **Mapa:** [celá varianta F](https://mapy.com/s/daruvuluze) (tvoje mapa)
 
 ## Kam dál
 

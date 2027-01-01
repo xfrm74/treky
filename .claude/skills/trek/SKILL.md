@@ -36,7 +36,7 @@ Platí, dokud vstup neříká jinak. Ve výsledku je uveď.
 ## 3. Osnova uvod.md
 
 1. Nadpis `# Oblast – trek <rok>`, datum stavu
-2. TL;DR – co čekat: příroda, výhledy, atmosféra, lidé, města a památky, počasí, pes
+2. TL;DR – co čekat: příroda, výhledy, atmosféra, lidé, města a památky, počasí, pes; poslední odrážka **Mapa:** s odkazem na celkovou mapu (oddíl 7)
 3. Největší háčky (nejvýš tři)
 4. Zadání a co rozhodnout (tabulka)
 5. Termín (kdy ano a kdy ne)
@@ -95,6 +95,8 @@ Například část delší trasy, spojka do jiné země nebo vlastní okruh.
 - přidej odkazy do rozcestníku
 
 ## 7. Mapa na mapy.com
+
+Každé TL;DR (v `uvod.md` i `00-rozcestnik.md`) končí odrážkou **Mapa:** a odkaz patří i do sloupce Mapa v `README.md`. U etapové trasy udělej vždy i celkovou mapu: etapy spoj do `<slozka>/trasa.gpx` a dej odkaz na celou stopu i přehlednou trasu (15 bodů, označ ji jako orientační).
 
 U přehledu dej odkaz ke každé variantě, u trasy ke každému dni. Dokumentace: [Mapy.com URL](https://developer.mapy.com/further-uses-of-mapycz/mapy-cz-url/), klíč není potřeba. Souřadnice jsou vždy `délka,šířka` a ber je jen ze zdroje (GPX, oficiální web, OpenStreetMap), nikdy z paměti.
 

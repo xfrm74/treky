@@ -14,6 +14,7 @@ Podrobnosti: [etapy obou větví s kilometry a mapami](zakladni_info.md).
 - **Města a památky:** po etapách nezjištěno.
 - **Počasí:** hlavní sezóna zhruba květen–září (?), na hřebenech sníh déle.
 - **Pes:** jde to, mít ho pod kontrolou, v parcích nejlépe na vodítku.
+- **Mapa:** [celý přechod na mapy.cz](https://mapy.cz/s/dapedobaco) (oficiální)
 
 ## Největší háčky
 

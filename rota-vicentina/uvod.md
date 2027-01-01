@@ -10,6 +10,7 @@ Stav k 1. 1. 2027. Hlavní zdroj je dodaná rešerše, znovu ověřená není. J
 - **Města a památky:** nezjištěno.
 - **Kdy:** září až červen, nejlíp březen–květen a říjen–listopad.
 - **Pes:** smí, na vodítku. Doma spíš v kempu nebo ubytování než pod tarpem.
+- **Mapa:** Fishermen's Trail: [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-8.80679,37.92756&end=-8.67171,37.10877&routeType=foot_hiking&waypoints=-8.79107,37.82537;-8.79366,37.73171;-8.79857,37.66732;-8.81655,37.60077;-8.79130,37.50309;-8.77120,37.43713;-8.79972,37.38678;-8.83176,37.32079;-8.85942,37.29282;-8.88574,37.21710;-8.91637,37.13507;-8.96930,37.06138;-8.93487,37.00903;-8.85684,37.06115;-8.75267,37.07555) (orientační) · [celá stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Frota-vicentina%2Ftrasa.gpx) (přesná, chce přihlášení)
 
 ## Největší háčky
 

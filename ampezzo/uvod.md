@@ -11,6 +11,7 @@ Stav k 1. 1. 2027. Podle webových rešerší. Co je jen z obecné znalosti nebo
 - **Města:** Cortina d'Ampezzo (luxusní a drahé lyžařské středisko, olympijské město), Dobbiaco / Toblach (klidné jihotyrolské městečko), Belluno (historické město na konci trasy).
 - **Památky:** 1. světová válka v horách – Lagazuoi s tunely a Cinque Torri jako muzea pod širým nebem. Stará železnice Cortina–Dobbiaco s osvětlenými tunely.
 - **Pes:** obecně povolen, v parcích vodítko, v chatách se pravidla liší; lana a žebříky jsou pro něj rizikové.
+- **Mapa:** Alta Via 1: [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=12.08412,46.69871&end=12.21681,46.13799&routeType=foot_hiking&waypoints=12.07053,46.66251;12.03905,46.63111;12.01719,46.59094;12.01243,46.53744;12.03893,46.49940;12.08711,46.46999;12.12491,46.43281;12.07396,46.40574;12.02050,46.37445;12.04313,46.33877;12.09362,46.32455;12.12760,46.28701;12.16704,46.26644;12.19049,46.23124;12.19748,46.18488) (orientační) · [celá stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fampezzo%2Fgpx%2Fav1.gpx) (přesná, chce přihlášení)
 
 ### Tři největší háčky
 

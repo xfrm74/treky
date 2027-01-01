@@ -8,6 +8,7 @@
 - **Počasí:** v létě přes den kolem 20 °C (ve 2 600 m), v noci u nuly, odpolední bouřky.
 - **Spaní:** na divoko s permitem, tarp jde.
 - **Pes:** nejde s námi (rozhodnuto), v národních parcích je stejně zakázaný.
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-119.55778,37.73282&end=-118.29214,36.57859&routeType=foot_hiking&waypoints=-119.43489,37.78940;-119.30032,37.86028;-119.21261,37.74409;-119.10557,37.66481;-119.02300,37.55171;-118.93183,37.48099;-118.91040,37.38253;-118.86616,37.25709;-118.75513,37.18993;-118.64613,37.12428;-118.51289,37.05469;-118.43915,36.96249;-118.41299,36.85004;-118.37589,36.73473;-118.37185,36.60350) (orientační) · [celá stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fjohn-muir-trail%2Ftrasa.gpx) (přesná, chce přihlášení), bez sestupu z Mt. Whitney
 
 Stav k 1. 1. 2027. Trek v roce 2027.
 

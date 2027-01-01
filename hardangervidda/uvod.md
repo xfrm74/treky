@@ -12,6 +12,7 @@ Stav k 1. 1. 2027. Základem je dodaný text (hlavně článek treky.cz z roku 2
 - **Města a památky:** na trase žádná města, památky nezjištěny.
 - **Počasí:** vítr, déšť, komáři, bez úkrytu. V červnu sněhová pole.
 - **Psi (dva):** celou dobu počítej s vodítkem, v chatách jen vyhrazená místa.
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=7.78520,60.43964&end=7.78520,60.43964&routeType=foot_hiking&waypoints=7.71316,60.45136;7.65550,60.29746;7.48189,60.18393;7.84960,60.25609;7.94148,60.35421;7.71316,60.45136) (orientační, mezi chatami, bez lodi)
 
 ## Největší háčky
 

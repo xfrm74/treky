@@ -13,6 +13,7 @@ Průvodce trekem v Grónsku, bez psa. Stav k 1. 1. 2027.
 - **Města a památky:** Qaqortoq, Narsaq, Igaliku (bývalé biskupské sídlo), kostel Hvalsey, Qassiarsuk (Erik Rudý).
 - **Počasí:** v srpnu na jihu kolem 11–14 °C přes den, prší; vítr foehn umí nárazy přes 50 m/s.
 - **Pes:** nejde s námi.
+- **Mapa:** [body na mapě po místech](2-cela-trasa/2-etapy.md) (celkovou trasu nemám)
 
 ## Tři největší háčky
 

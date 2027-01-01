@@ -7,6 +7,7 @@
 - **Lidé a města:** park má přes 400 000 návštěv ročně, nejvíc v září. Zázemí je v Saariselkä a Ivalu, nejde o památkový výlet.
 - **Počasí:** červenec kolem 18 / 9 °C, srpen 15 / 7 °C, umí být 30 °C i mlha a zima.
 - **Pes:** tentokrát **nejede** (výjimka z obvyklého nastavení).
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=27.50253,68.34144&end=27.50253,68.34144&routeType=foot_hiking&waypoints=27.62439,68.25045;27.79981,68.23517;28.02321,68.20975;27.81362,68.30900;27.64919,68.31335) (orientační, okruh k Luirojärvi mezi sruby)
 
 ### Tři největší háčky
 

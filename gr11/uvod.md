@@ -10,6 +10,7 @@ Stav k 1. 1. 2027. Zpracováno z dodaného textu, jeho tvrzení nejsou znovu ov�
 - **Atmosféra, lidé, města a památky:** nezjištěno.
 - **Počasí:** bouřky po celou dobu, na okrajích horko, ve vysokých horách možný sníh.
 - **Pes:** někde omezení (Ordesa), pozor na pastevecké psy, zmije, horko a tlapky.
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=3.32188,42.31930&end=-1.79238,43.39320&routeType=foot_hiking&waypoints=3.01005,42.41050;2.76850,42.36625;2.45725,42.32626;2.12557,42.34781;1.74594,42.47806;1.43607,42.58508;1.14918,42.59475;0.78611,42.63372;0.37702,42.66065;0.03031,42.65536;-0.23697,42.78938;-0.56695,42.77508;-0.92849,42.86132;-1.28611,43.00560;-1.54412,43.21442) (orientační) · [celá stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fgr11%2Ftrasa.gpx) (přesná, chce přihlášení)
 
 ## Největší háčky
 

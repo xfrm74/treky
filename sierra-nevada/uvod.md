@@ -9,6 +9,7 @@
 - **Města a památky:** Capileira (kostel 17. st. s barokním oltářem, muzeum P. A. de Alarcóna, dvě veřejné prádelny, tinaos – zastřešené uličky), Bubión (folklorní muzeum Casa Alpujarreña), Pampaneira (mudejarský kostel z 16. st., čokoládovna), Trevélez (nejvýš položená vesnice pevninského Španělska, 1 476 m, jamón IGP Trevélez), Soportújar (buddhistické centrum O Sel Ling). Granada a Alhambra jsou mimo trek (ověř, zda tam smí pes).
 - **Počasí:** denní max kolem 20 °C, noci kolem 9 °C, v 2 000 m 8–14 °C. Rekordní říjnové minimum bylo 0 °C. První sníh nad 3 000 m, v říjnu 2026 sněžilo až k Borreguiles (2 700 m).
 - **Pes:** na vodítku, do chat nejspíš ne, ochrana proti leishmanióze, pozor na pasteveckého psa.
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.35856,36.96136&end=-3.35856,36.96136&routeType=foot_hiking&waypoints=-3.26660,37.00240;-3.29412,36.93789;-3.31032,36.94230;-3.32596,36.93572;-3.36155,36.93996;-3.35700,36.94885) (orientační, okruh přes vesnice, dny po stopách níže v textu)
 
 ## Termín a logistika
 

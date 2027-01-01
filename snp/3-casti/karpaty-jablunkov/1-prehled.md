@@ -9,6 +9,7 @@
 - **Spaní:** hlavně hotely, penziony a ubytovny; altán a útulny 3., 4. a 6. noc. Tarp mimo vyhrazená místa v lese legální není ([spaní](../../1-obecne/3-spani.md)).
 - **Pes:** na vodítku, v ubytování se vždy ptej. Na Portáši je v mapě označen zákaz psů.
 - **Největší háčky:** 1) jídlo na 4 dny z Bratislavy i z Myjavy, 2) 6. den asi 21 km bez pramene, 3) medvědi, hlavně od Myjavy dál.
+- **Mapa:** [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=16.97996,48.17554&end=18.75434,49.58996&routeType=foot_hiking&waypoints=17.08681,48.17973;17.15970,48.31245;17.23932,48.42623;17.36881,48.52672;17.51354,48.59071;17.56230,48.69197;17.61709,48.83662;17.72218,48.93310;17.87902,48.95427;18.02533,49.01889;18.11068,49.11467;18.13956,49.24077;18.33415,49.31509;18.45407,49.40121;18.61135,49.49674) (orientační) · [celá stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fsnp%2F3-casti%2Fkarpaty-jablunkov%2Ftrasa.gpx) (přesná, chce přihlášení)
 
 **311 km za 14 dní: po SNP z Devína k Machnáči, pak hranicí, Javorníky a Beskydy do Jablunkova.** Stoupání cca 10 100 m, nejvýš 26 km denně.
 

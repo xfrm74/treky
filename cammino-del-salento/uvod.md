@@ -10,6 +10,7 @@ Stav k 1. 1. 2027. Zpracováno z dodaného plánu, ceny jsou orientační odhady
 - **Města a památky:** Lecce (start u Porta Napoli), cíl Santa Maria di Leuca.
 - **Počasí:** leden–únor přes den cca 10–14 °C, vítr, déšť, krátké dny. V létě horko.
 - **Pes:** jde to, ale část ubytování má limit váhy a v dopravě je potřeba náhubek.
+- **Mapa:** Via del Mare: [přehledná trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=18.16858,40.35644&end=18.36853,39.79656&routeType=foot_hiking&waypoints=18.24124,40.33612;18.31931,40.33829;18.38098,40.31909;18.42951,40.27715;18.45875,40.22627;18.46748,40.18967;18.50286,40.14616;18.50713,40.10205;18.46914,40.07666;18.44738,40.03449;18.41275,39.98852;18.39656,39.95465;18.39112,39.90922;18.37700,39.87712;18.37177,39.84248) (orientační) · [celá stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fcammino-del-salento%2Ftrasa.gpx) (přesná, chce přihlášení)
 
 ## Největší háčky
 
