@@ -80,17 +80,15 @@ Vzdálenosti a e-mail se mezi zdroji liší (2 km vs. 500 m). Ověř u správy p
 
 ## Mapy na mapy.com
 
-Odkazy vedou mezi body pěší trasou, kterou mapy.com naplánuje samy **(?)**. Od značené nebo doporučené cesty se mohou lišit.
+**Trasa** si cestu mezi body plánuje sama a od značené stezky se může lišit. **Stopa** je GPX z OpenStreetMap, import v mapy.com chce přihlášení. Km v tabulce jsou spočítané ze stopy.
 
-| Den / úsek | Odkud kam | Mapa | km v mapy.com |
-|---|---|---|---|
-| 1–2 | Capileira → Trevélez | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.33821,37.00613&end=-3.26660,37.00240&routeType=foot_hiking) | 13 |
-| 3 | Trevélez → Busquístar | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.26660,37.00240&end=-3.27417,36.95850&routeType=foot_hiking) | 13 |
-| 4 | Busquístar → Capileira | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.27417,36.95850&end=-3.33821,37.00613&routeType=foot_hiking) | **21** |
+| Den | Úsek | km | Trasa | Stopa |
+|---|---|---|---|---|
+| 1–2 | Capileira → Trevélez (GR240) | 19 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.35972,36.96161&end=-3.26573,37.00033&routeType=foot_hiking&waypoints=-3.35149,36.95442;-3.34286,36.95097;-3.33096,36.95809;-3.32853,36.96648;-3.32599,36.97067;-3.31434,36.97439;-3.30662,36.97127;-3.29349,36.97610;-3.29025,36.98391;-3.28825,36.99104;-3.27758,36.99245;-3.27310,37.00264) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fsierra-nevada%2Fgpx%2Fgr240.gpx) |
+| 3 | Trevélez → Busquístar (GR7) | 12 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.26770,37.00240&end=-3.29465,36.93869&routeType=foot_hiking&waypoints=-3.27370,36.99808;-3.27667,36.98854;-3.28572,36.98650;-3.28714,36.98221;-3.28747,36.97138;-3.28790,36.96223;-3.28830,36.95588;-3.28751,36.94727) | [stopa](https://mapy.com/fnc/v1/gpx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxfrm74%2Ftreky%2Fmain%2Fsierra-nevada%2Fgpx%2Fgr7-den3.gpx) |
+| 4 | Busquístar → Capileira přes vesnice | 14 | [trasa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-3.29412,36.93789&end=-3.35856,36.96136&routeType=foot_hiking&waypoints=-3.31032,36.94230;-3.32596,36.93572;-3.36155,36.93996;-3.35700,36.94885) (?) | — |
 
-Dny 1–2 mají jít po GR240 vysoko nad vesnicemi, odkaz ukazuje jen spojnici.
-
-**Pozor:** den 4 má mít 11,5 km (GR7), mapy.com vede jinudy. Dny 1–2 mají mít 19 km po GR240, odkaz ukazuje jen kratší spojnici.
+Délky dnů 1–3 v mapy.com sedí s tabulkou trasy (19 a 12 km). Den 4 nemá stopu: odkaz přes vesnice měří 14 km místo 11,5 a od GR7 se může lišit. Stopy: [OpenStreetMap](https://www.openstreetmap.org/relation/11997859), [OpenStreetMap](https://www.openstreetmap.org/relation/5172919) (ODbL).
 
 ## Zdroje
 

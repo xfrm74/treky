@@ -2,12 +2,13 @@
 <gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="treky">
 <metadata><name>FrankenwaldSteig 8</name><desc>Data: OpenStreetMap (ODbL)</desc></metadata>
 <trk><name>FrankenwaldSteig 8</name><trkseg>
+<trkpt lat="50.16131" lon="11.50497"/>
 <trkpt lat="50.16154" lon="11.50615"/>
 <trkpt lat="50.16126" lon="11.50631"/>
 <trkpt lat="50.16117" lon="11.50673"/>
 <trkpt lat="50.16121" lon="11.50773"/>
 <trkpt lat="50.16047" lon="11.50904"/>
-<trkpt lat="50.16007" lon="11.51040"/>
+<trkpt lat="50.16001" lon="11.51063"/>
 <trkpt lat="50.15992" lon="11.51186"/>
 <trkpt lat="50.15964" lon="11.51283"/>
 <trkpt lat="50.15576" lon="11.51279"/>

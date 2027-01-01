@@ -110,7 +110,7 @@ U přehledu dej odkaz ke každé variantě, u trasy ke každému dni. Dokumentac
 - Existuje-li oficiální mapa nebo GPX trasy, odkaž přednostně na ni.
 - Odkaz na trasu otevři v prohlížeči a porovnej km s etapou. Když nesedí, napiš to, nebo dej jen body.
 - Stopa z OpenStreetMap může mít mezery a odbočky, zkontroluj skoky mezi body.
-- Místo nalezené podle názvu ověř, že leží na trase (stejný název bývá i jinde).
+- Místo nalezené podle názvu ověř, že leží na trase (stejný název bývá i jinde). U obce vrací geokodér často střed katastru, vezmi bod vesnice (uzel `label` v relaci OpenStreetMap).
 - Když souřadnice nemáš, odkaz nevytvářej a napiš to.
 
 ## 8. Na závěr

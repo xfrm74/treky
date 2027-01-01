@@ -214,7 +214,7 @@ Poslední úsek Melide → Santiago (společný s Francouzskou cestou) v etapác
 
 ### B a C. Portugués
 
-Bez stopy, jen orientační trasa přes města **(?)**: [B centrální](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-8.61035,41.15022&end=-8.51930,42.90646&routeType=foot_hiking&waypoints=-8.61923,41.53145;-8.57347,41.74678;-8.60637,41.99170;-8.61634,42.27991;-8.60414,42.42806;-8.66137,42.61797;-8.62165,42.76076), [C pobřežní](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-8.61035,41.15022&end=-8.51930,42.90646&routeType=foot_hiking&waypoints=-8.74354,41.35404;-8.77925,41.53153;-8.76372,41.71814;-8.83884,41.87576;-8.84828,42.08827;-8.72796,42.19864;-8.61634,42.27991;-8.60414,42.42806;-8.66137,42.61797;-8.62165,42.76076).
+Bez stopy, jen orientační trasa přes města **(?)**: [B centrální](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-8.61035,41.15022&end=-8.54586,42.88042&routeType=foot_hiking&waypoints=-8.61923,41.53145;-8.58310,41.76750;-8.64034,42.02750;-8.60860,42.28422;-8.64316,42.43189;-8.64217,42.60411;-8.66025,42.73902), [C pobřežní](https://mapy.com/fnc/v1/route?mapset=outdoor&start=-8.61035,41.15022&end=-8.54586,42.88042&routeType=foot_hiking&waypoints=-8.74354,41.35404;-8.77925,41.53153;-8.82828,41.69351;-8.83884,41.87576;-8.85016,42.11953;-8.72472,42.23766;-8.60860,42.28422;-8.64316,42.43189;-8.64217,42.60411;-8.66025,42.73902).
 
 Zdroj stop: [OpenStreetMap](https://www.openstreetmap.org/relation/19298101) (ODbL).
 

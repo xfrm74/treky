@@ -2,10 +2,18 @@
 <gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="treky">
 <metadata><name>FrankenwaldSteig 11</name><desc>Data: OpenStreetMap (ODbL)</desc></metadata>
 <trk><name>FrankenwaldSteig 11</name><trkseg>
+<trkpt lat="50.22749" lon="11.55501"/>
+<trkpt lat="50.22773" lon="11.55480"/>
+<trkpt lat="50.22820" lon="11.55512"/>
+<trkpt lat="50.22845" lon="11.55504"/>
+<trkpt lat="50.22862" lon="11.55472"/>
+<trkpt lat="50.22865" lon="11.55414"/>
+<trkpt lat="50.22915" lon="11.55365"/>
+<trkpt lat="50.22938" lon="11.55293"/>
 <trkpt lat="50.22960" lon="11.55276"/>
 <trkpt lat="50.23009" lon="11.55268"/>
-<trkpt lat="50.23167" lon="11.55304"/>
-<trkpt lat="50.23276" lon="11.55367"/>
+<trkpt lat="50.23174" lon="11.55308"/>
+<trkpt lat="50.23279" lon="11.55373"/>
 <trkpt lat="50.23289" lon="11.55475"/>
 <trkpt lat="50.23321" lon="11.55560"/>
 <trkpt lat="50.23345" lon="11.55706"/>
