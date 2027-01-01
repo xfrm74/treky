@@ -1,6 +1,6 @@
 # Varianta F po dnech: Sölvesborg – Vittsjö – Höör
 
-Stav k 29. 12. 2026. Cca 240 km, 13 dní. SL1 etapy 1–10 a SL2 etapy 1–7. Severovýchod Skåne, méně osídlený než jih (úsudek, neměřeno).
+Stav k 31. 12. 2026. Cca 240 km, 13 dní. SL1 etapy 1–10 a SL2 etapy 1–7. Severovýchod Skåne, méně osídlený než jih (úsudek, neměřeno).
 
 | Den | Úsek | km | Celkem | Spaní | Voda | km ze stopy | Mapa |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Stav k 29. 12. 2026. Cca 240 km, 13 dní. SL1 etapy 1–10 a SL2 etapy 1–7. Se
 | 4, st 12. 5. | Brotorpet – Vesslarp | 13 | 65 | [přístřešek](https://www.skaneleden.se/en/plats/lagerplats-vesslarp) | [pumpa](https://www.skaneleden.se/en/plats/vesslarp) celoročně, upravit | 12.7 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=14.39227,56.29764&end=14.31100,56.34216&routeType=foot_hiking&waypoints=14.39814,56.30021;14.40138,56.30593;14.40432,56.31137;14.40443,56.31815;14.40410,56.32395;14.39644,56.32584;14.38649,56.32819;14.37371,56.32830;14.36711,56.33048;14.35558,56.33177;14.34690,56.32839;14.33906,56.33105;14.32975,56.33264;14.32443,56.33655;14.31724,56.34032) |
 | 5, čt 13. 5. | Vesslarp – Glimåkra | 19 | 84 | [přístřešek u koupaliště](https://www.skaneleden.se/en/plats/lagerplats-glimakra) | u koupaliště v otevírací době | 18.8 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=14.31102,56.34212&end=14.15074,56.31980&routeType=foot_hiking&waypoints=14.29920,56.34506;14.27899,56.34501;14.27188,56.34395;14.25680,56.34715;14.25407,56.35502;14.24689,56.35084;14.24251,56.34165;14.23031,56.34527;14.21716,56.34584;14.20581,56.34504;14.19276,56.34671;14.17912,56.34419;14.17160,56.33520;14.16431,56.32708;14.15588,56.32063) |
 | 6, pá 14. 5. | Glimåkra – Osby | 18 | 102 | [přístřešek u jezera](https://www.skaneleden.se/en/plats/lagerplats-osby) | [pitná duben–říjen](https://www.skaneleden.se/en/plats/osby) u klubovny | 18.8 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=14.15074,56.31980&end=14.00058,56.36659&routeType=foot_hiking&waypoints=14.14799,56.32493;14.13461,56.32644;14.12580,56.32948;14.12069,56.32641;14.11490,56.32047;14.10197,56.32746;14.09198,56.33434;14.07894,56.33143;14.06298,56.32949;14.05037,56.32990;14.04183,56.33770;14.03320,56.34511;14.01829,56.34812;14.01305,56.35495;14.00207,56.35973) |
-| 7, so 15. 5. | Osby – Verum | 24 | 126 | [přístřešek u říčky](https://www.skaneleden.se/en/plats/lagerplats-verum) | neověřeno, filtrovat z říčky | 23.9 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=14.00058,56.36659&end=13.78030,56.35964&routeType=foot_hiking&waypoints=14.00374,56.37566;13.98936,56.38127;13.96859,56.38474;13.95103,56.39082;13.94517,56.39767;13.92882,56.39994;13.90985,56.39510;13.89407,56.39114;13.88253,56.38575;13.86918,56.37926;13.85202,56.37695;13.83792,56.37518;13.82203,56.37408;13.80424,56.37208;13.79822,56.36308) |
+| 7, so 15. 5. | Osby – Verum | 24 | 126 | [přístřešek u říčky](https://www.skaneleden.se/en/plats/lagerplats-verum) | pumpovací domek ve vsi Verum (komentář návštěvníka 7/2024); jinak filtrovat z říčky | 23.9 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=14.00058,56.36659&end=13.78030,56.35964&routeType=foot_hiking&waypoints=14.00374,56.37566;13.98936,56.38127;13.96859,56.38474;13.95103,56.39082;13.94517,56.39767;13.92882,56.39994;13.90985,56.39510;13.89407,56.39114;13.88253,56.38575;13.86918,56.37926;13.85202,56.37695;13.83792,56.37518;13.82203,56.37408;13.80424,56.37208;13.79822,56.36308) |
 | 8, ne 16. 5. | Verum – Vittsjö – Hårsjö | 20 | 146 | [přístřešek](https://www.skaneleden.se/en/plats/lagerplats-harsjo) | kohoutek u školy celoročně | 19.7 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.78050,56.35926&end=13.58162,56.31306&routeType=foot_hiking&waypoints=13.76438,56.36228;13.74731,56.36257;13.73481,56.35747;13.71688,56.35822;13.69977,56.35831;13.69885,56.34977;13.68445,56.34883;13.68594,56.33990;13.67050,56.33828;13.65702,56.33626;13.64733,56.32935;13.63511,56.32110;13.61961,56.32104;13.60758,56.31402;13.59520,56.31560) |
 | 9, po 17. 5. | Hårsjö – Hillarp – Vedema | 20 | 166 | [chaty na přespání](https://www.skaneleden.se/en/plats/lagerplats-vedema) | [Hillarp](https://www.skaneleden.se/en/plats/lagerplats-hillarp) u stáje; Vedema kohoutek od 15. 4. (z vyhledávání) | 16.8 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.58162,56.31306&end=13.62587,56.21502&routeType=foot_hiking&waypoints=13.58840,56.30788;13.59812,56.30285;13.61161,56.30027;13.61686,56.29189;13.62958,56.29106;13.63764,56.28416;13.63928,56.27602;13.63655,56.26731;13.63609,56.26187;13.63718,56.25372;13.64357,56.24515;13.64929,56.23634;13.63926,56.23370;13.63759,56.22677;13.63815,56.21853) |
 | 10, út 18. 5. | Vedema – Hässleholm – Göingeåsen | 34,5 | 200,5 | [přístřešek](https://www.skaneleden.se/en/plats/lagerplats-goingeasen), WC | naber v Hässleholmu na večer i ráno | 34.2 | [mapa](https://mapy.com/fnc/v1/route?mapset=outdoor&start=13.62587,56.21502&end=13.75444,56.10015&routeType=foot_hiking&waypoints=13.64293,56.20606;13.64768,56.19436;13.64826,56.18316;13.66331,56.17145;13.69352,56.17029;13.70601,56.16010;13.71215,56.14329;13.73534,56.13799;13.73536,56.15116;13.76151,56.15658;13.76707,56.14927;13.76363,56.13799;13.76997,56.13112;13.74948,56.12359;13.75090,56.11276) |
@@ -41,12 +41,14 @@ Adresy jsou z vyhledávání, otevírací dobu ověř. Zdroje se u některých l
 
 ## Voda
 
-Neověřené: Verum (den 7) a Göingeåsen (den 10). Filtr s sebou.
+- **Verum (den 7):** pitná voda je podle komentáře návštěvníka (červenec 2024) na [stránce etapy](https://www.skaneleden.se/en/etapp/8-osby-verum) v pumpovacím domku naproti kavárně, na křižovatce ve vsi. Kohout na zdi není označený. Vzdálenost od přístřešku neznám.
+- **Göingeåsen (den 10):** vodu na tábořišti jsem nikde nenašel. Počítej se zásobou z Hässleholmu.
+- Filtr s sebou.
 
 ## Cesta a auto
 - pá 7. – so 8. 5.: jízda do Świnoujście a noční trajekt, ve Švédsku přejezd do Sölvesborgu.
-- so 22. 5.: vlak z Höör zpět k autu (spoj neověřen), pak na trajekt.
-- Sölvesborg: parkování zdarma do 14 dnů. Od 8. do 22. 5. je to na hraně, ověř přesná pravidla.
+- so 22. 5.: vlak z Höör zpět k autu, přes Hässleholm, odhadem 1,5–2 h (jízdní řád 2027 neověřen), pak na trajekt.
+- Sölvesborg: ne každé místo je dlouhodobé. [Obec](https://solvesborg.se/trafik-och-resor/trafik/parkering.html) rozlišuje zóny na 3 h, 24 h, 1 týden a 2 týdny. Auto nech v tmavě zelené (2 týdny) podle [mapy parkovišť](https://map.solvesborg.se/portal/apps/instant/basic/index.html?appid=fcea9a6eab714d5992fe4f49a84eb250); kde přesně leží, jsem nezjistil. Na zdarma do 14 dnů ukazuje [Visit Blekinge](https://www.visitblekinge.se/en/parking-solvesborg). Při zaparkování 9. 5. a odjezdu 22. 5. se do limitu vejdeš, od 8. 5. je to přesně na hraně.
 
 ## Spaní, hmyz a klíšťata
 
