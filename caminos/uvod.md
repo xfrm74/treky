@@ -34,7 +34,7 @@ Mapa © MapTiler © OpenStreetMap contributors. Finisterre a Muxía na ní popsa
 - **Pobřežní varianta:** podél Atlantiku, klidnější, pro milovníky přírody a oceánu.
 - Obě varianty se spojují ve Španělsku.
 - **Charakter:** druhá nejpopulárnější, poměrně rovinatá a méně náročná.
-- **Podrobně:** [Primitivo a Portugués se psem](primitivo-portugues/uvod.md)
+- **Podrobně:** [Primitivo a Portugués se psem](../camino-primitivo-portugues/uvod.md)
 
 ## 3. Camino del Norte (Severní cesta) [00:03:08]
 
@@ -57,7 +57,7 @@ Mapa © MapTiler © OpenStreetMap contributors. Finisterre a Muxía na ní popsa
 
 - **Trasa:** nejpřímější cesta z Ovieda přes Lugo; v Melide, cca 50–53 km před cílem, se napojuje na Francés. Celkem cca 310–320 km.
 - **Charakter:** původní trasa, po které šel v 9. století už král Alfonso II. Poměrně náročná (kopce, nepředvídatelné počasí), autentická, působivá krajina.
-- **Podrobně:** [Primitivo a Portugués se psem](primitivo-portugues/uvod.md)
+- **Podrobně:** [Primitivo a Portugués se psem](../camino-primitivo-portugues/uvod.md)
 
 ## 7. Camino de Finisterre a Muxía [00:06:28]
 
